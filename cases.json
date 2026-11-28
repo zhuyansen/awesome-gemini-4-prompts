@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-11-27T01:29:29.242Z",
- "updated_at": "2026-11-27T01:43:28.278Z",
+ "stats_checked_at": "2026-11-28T01:32:05.719Z",
+ "updated_at": "2026-11-28T01:36:26.687Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -12729,6 +12729,44 @@
    "views_checked_at": "2026-11-18T08:55:04.095Z",
    "tools_reported": [
     "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126100769808257294",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "164 年间 17547 份菜单探索应用",
+    "en": "Explorer of 17,547 menus across 164 years"
+   },
+   "creator": {
+    "handle": "alexanderchen",
+    "name": "Alexander Chen"
+   },
+   "original_post_url": "https://x.com/alexanderchen/status/2126100769808257294",
+   "posted_at": "2026-11-26T23:48:19.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1440,
+     "duration_seconds": 131,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126096909630578689/img/-359DOkLZr2Zi0s4.jpg"
+    }
+   ],
+   "views": 5440,
+   "likes": 161,
+   "bookmarks": 95,
+   "views_checked_at": "2026-11-28T01:32:05.719Z",
+   "tools_reported": [
+    "Antigravity"
    ],
    "reference_assets": false,
    "prompt": null,

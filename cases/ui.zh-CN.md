@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 33 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 34 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -37,3 +37,4 @@
 | [多模型编程效果同屏对比](https://x.com/DavidOndrej1/status/2124147232635035902) | Gemini 4 | Claude, GPT | [@DavidOndrej1](https://x.com/DavidOndrej1) | — |
 | [交互式源码与动态状态机可视化页面](https://x.com/antiAIvo/status/2124028084022353961) | Gemini 4 | — | [@antiAIvo](https://x.com/antiAIvo) | — |
 | [不同模型版本的前端页面](https://x.com/Lentils80/status/2121868841345237315) | Argon / Carbon / Krypton | — | [@Lentils80](https://x.com/Lentils80) | — |
+| [164 年间 17547 份菜单探索应用](https://x.com/alexanderchen/status/2126100769808257294) | Gemini 4 | — | [@alexanderchen](https://x.com/alexanderchen) | — |

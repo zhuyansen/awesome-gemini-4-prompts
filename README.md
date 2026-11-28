@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **299** works, each with 5,000+ views on the original post (16,424,632 in total); **203** are same-prompt comparisons against Claude, GPT and others, and **70** include the prompt the creator shared (26 full prompts). Updated daily (last update: 2026-11-27).
+What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **300** works, each with 5,000+ views on the original post (16,430,072 in total); **203** are same-prompt comparisons against Claude, GPT and others, and **70** include the prompt the creator shared (26 full prompts). Updated daily (last update: 2026-11-28).
 
 Browse with playable videos, one-click copy and filters by version and rival model: **[jasonzhu.ai/en/prompts/gemini-4](https://jasonzhu.ai/en/prompts/gemini-4)**
 
@@ -21,9 +21,9 @@ Browse with playable videos, one-click copy and filters by version and rival mod
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (122) · [Physics & materials](#physics--materials) (25) · [Machines & cutaways](#machines--cutaways) (19) · [Games](#games) (22) · [Simulations](#simulations) (10) · [Websites & UI](#websites--ui) (33) · [SVG drawings](#svg-drawings) (16) · [Animation](#animation) (52)
+[3D scenes](#3d-scenes) (122) · [Physics & materials](#physics--materials) (25) · [Machines & cutaways](#machines--cutaways) (19) · [Games](#games) (22) · [Simulations](#simulations) (10) · [Websites & UI](#websites--ui) (34) · [SVG drawings](#svg-drawings) (16) · [Animation](#animation) (52)
 
-- **Versions** (a post naming several counts for each): Gemini 4 112 · Argon 111 · Carbon 55 · Hydrogen 31 · Krypton 10 · Pro 4
+- **Versions** (a post naming several counts for each): Gemini 4 113 · Argon 111 · Carbon 55 · Hydrogen 31 · Krypton 10 · Pro 4
 - **Compared with**: Claude 181 · GPT 85 · DeepSeek 15 · Grok 11 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
 
 ## 3D scenes
@@ -103,7 +103,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Websites & UI
 
-33 works · [full list](cases/ui.md)
+34 works · [full list](cases/ui.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -148,7 +148,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## What gets included
 
-- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-11-27).
+- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-11-28).
 - The creator's own text says Gemini 4 made it; a mention only inside a quoted post doesn't count. Only things Gemini 4 built in code are listed; images and clips straight out of Nano Banana, Imagen or Veo are left out. Same-prompt comparisons are included.
 - Versions follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.
