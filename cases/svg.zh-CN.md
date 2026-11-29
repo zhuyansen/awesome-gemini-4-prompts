@@ -1,6 +1,6 @@
 # SVG 绘图
 
-共 16 个作品，其中 2 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 17 个作品，其中 2 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 | [鹈鹕矢量插画](https://x.com/simonw/status/2124217876777464269) | Hydrogen | — | [@simonw](https://x.com/simonw) | — |
 | [SVG骑车鹈鹕：Gemini 4 与 Opus 5.5 对比](https://x.com/LuminaBench/status/2106130557310468364) | Argon | Claude | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [绘制草莓对比测试](https://x.com/AIMind_Ai/status/2123816445180088544) | Carbon | Claude | [@AIMind_Ai](https://x.com/AIMind_Ai) | — |
+| [确定性 Python 代码生成海报](https://x.com/_philschmid/status/2126383425858789528) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | — |
 | [SVG 绘制的 GTA VI 游戏画面](https://x.com/lyraxana/status/2121694698267976039) | Argon / Carbon / Krypton | — | [@lyraxana](https://x.com/lyraxana) | — |
 | [代码绘制插画延时展示](https://x.com/chetaslua/status/2123895603973537832) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [SVG 插画演示](https://x.com/Angaisb_/status/2122762815757017410) | Carbon | GPT | [@Angaisb_](https://x.com/Angaisb_) | — |

@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **300** works, each with 5,000+ views on the original post (16,430,072 in total); **203** are same-prompt comparisons against Claude, GPT and others, and **70** include the prompt the creator shared (26 full prompts). Updated daily (last update: 2026-11-28).
+What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **314** works, each with 5,000+ views on the original post (17,495,597 in total); **207** are same-prompt comparisons against Claude, GPT and others, and **71** include the prompt the creator shared (27 full prompts). Updated daily (last update: 2026-11-29).
 
 Browse with playable videos, one-click copy and filters by version and rival model: **[jasonzhu.ai/en/prompts/gemini-4](https://jasonzhu.ai/en/prompts/gemini-4)**
 
@@ -21,14 +21,14 @@ Browse with playable videos, one-click copy and filters by version and rival mod
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (122) · [Physics & materials](#physics--materials) (25) · [Machines & cutaways](#machines--cutaways) (19) · [Games](#games) (22) · [Simulations](#simulations) (10) · [Websites & UI](#websites--ui) (34) · [SVG drawings](#svg-drawings) (16) · [Animation](#animation) (52)
+[3D scenes](#3d-scenes) (128) · [Physics & materials](#physics--materials) (26) · [Machines & cutaways](#machines--cutaways) (20) · [Games](#games) (23) · [Simulations](#simulations) (10) · [Websites & UI](#websites--ui) (35) · [SVG drawings](#svg-drawings) (17) · [Animation](#animation) (55)
 
-- **Versions** (a post naming several counts for each): Gemini 4 113 · Argon 111 · Carbon 55 · Hydrogen 31 · Krypton 10 · Pro 4
-- **Compared with**: Claude 181 · GPT 85 · DeepSeek 15 · Grok 11 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
+- **Versions** (a post naming several counts for each): Gemini 4 127 · Argon 111 · Carbon 55 · Hydrogen 31 · Krypton 10 · Pro 4
+- **Compared with**: Claude 185 · GPT 86 · DeepSeek 15 · Grok 11 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
 
 ## 3D scenes
 
-122 works · [full list](cases/scene3d.md)
+128 works · [full list](cases/scene3d.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Physics & materials
 
-25 works · [full list](cases/physics.md)
+26 works · [full list](cases/physics.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Machines & cutaways
 
-19 works · [full list](cases/mechanics.md)
+20 works · [full list](cases/mechanics.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Games
 
-22 works · [full list](cases/game.md)
+23 works · [full list](cases/game.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -103,7 +103,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Websites & UI
 
-34 works · [full list](cases/ui.md)
+35 works · [full list](cases/ui.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## SVG drawings
 
-16 works · [full list](cases/svg.md)
+17 works · [full list](cases/svg.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -129,11 +129,11 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 | [Pelican vector drawing](https://x.com/simonw/status/2124217876777464269) | Hydrogen | — | [@simonw](https://x.com/simonw) | — |
 | [SVG Pelican on Bike: Gemini 4 vs Opus 5.5](https://x.com/LuminaBench/status/2106130557310468364) | Argon | Claude | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [Drawing a strawberry comparison](https://x.com/AIMind_Ai/status/2123816445180088544) | Carbon | Claude | [@AIMind_Ai](https://x.com/AIMind_Ai) | — |
-| [GTA VI gameplay in SVG](https://x.com/lyraxana/status/2121694698267976039) | Argon / Carbon / Krypton | — | [@lyraxana](https://x.com/lyraxana) | — |
+| [Deterministic Python code-generated posters](https://x.com/_philschmid/status/2126383425858789528) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | — |
 
 ## Animation
 
-52 works · [full list](cases/motion.md)
+55 works · [full list](cases/motion.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -143,12 +143,12 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 | [Zombie hand model comparison](https://x.com/noclipepe/status/2116445289468850366) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116445289468850366) |
 | [64KB single-file code demo with generated music](https://x.com/Avenoxai/status/2123782371505999968) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123782371505999968) |
 | [Coded music video 'The Current Thing'](https://x.com/anabology/status/2124322570652528876) | Gemini 4 | — | [@anabology](https://x.com/anabology) | — |
+| [J-Horror MiniDV train short film](https://x.com/teddyaisi/status/2126184852148138338) | Gemini 4 | Claude, GPT | [@teddyaisi](https://x.com/teddyaisi) | — |
 | [Model comparison video generation](https://x.com/EnvolDev/status/2111175666398048620) | Argon | Claude, GPT | [@EnvolDev](https://x.com/EnvolDev) | — |
-| [Code-driven animations exported as GIFs](https://x.com/aiiii498/status/2123324330172129294) | Gemini 4 | — | [@aiiii498](https://x.com/aiiii498) | — |
 
 ## What gets included
 
-- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-11-28).
+- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-11-29).
 - The creator's own text says Gemini 4 made it; a mention only inside a quoted post doesn't count. Only things Gemini 4 built in code are listed; images and clips straight out of Nano Banana, Imagen or Veo are left out. Same-prompt comparisons are included.
 - Versions follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.

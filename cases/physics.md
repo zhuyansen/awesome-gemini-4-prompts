@@ -1,10 +1,11 @@
 # Physics & materials
 
-25 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+26 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Gummy bear soft-body physics scene](https://x.com/semichenkko/status/2110131790136401989) | Argon | Claude | [@semichenkko](https://x.com/semichenkko) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110131790136401989) |
+| [Interactive magnetic singularity lab](https://x.com/sonuv_dev/status/2126265633151353004) | Gemini 4 | — | [@sonuv_dev](https://x.com/sonuv_dev) | — |
 | [Floatplane physics: Gemini vs Opus](https://x.com/AI_Screening/status/2103730716853117183) | Pro | Claude | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [Frozen strawberry melting simulation](https://x.com/lemomo_ai/status/2123305001804333337) | Gemini 4 | Claude, GPT | [@lemomo_ai](https://x.com/lemomo_ai) | — |
 | [Margarita sloshing effect model comparison](https://x.com/ann_nnng/status/2110234900616126769) | Argon | Claude, GPT, Meta Muse | [@ann_nnng](https://x.com/ann_nnng) | — |

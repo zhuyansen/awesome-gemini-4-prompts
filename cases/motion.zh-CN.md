@@ -1,10 +1,11 @@
 # 动画短片
 
-共 52 个作品，其中 5 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 55 个作品，其中 5 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [编程生成的《The Current Thing》音乐视频](https://x.com/anabology/status/2124322570652528876) | Gemini 4 | — | [@anabology](https://x.com/anabology) | — |
+| [日式恐怖夜间末班车短片](https://x.com/teddyaisi/status/2126184852148138338) | Gemini 4 | Claude, GPT | [@teddyaisi](https://x.com/teddyaisi) | — |
 | [多模型视频生成对比](https://x.com/EnvolDev/status/2111175666398048620) | Argon | Claude, GPT | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [代码动画转制的 GIF 动图](https://x.com/aiiii498/status/2123324330172129294) | Gemini 4 | — | [@aiiii498](https://x.com/aiiii498) | — |
 | [同一素材的视频剪辑结果](https://x.com/motion_so/status/2123554016663834933) | Gemini 4 | Claude, GPT | [@motion_so](https://x.com/motion_so) | — |
@@ -34,8 +35,10 @@
 | [微型角色动画对比](https://x.com/0xPorterio/status/2116108534051905642) | Carbon | Claude | [@0xPorterio](https://x.com/0xPorterio) | — |
 | [水墨风格动画对比](https://x.com/renoiseai/status/2110290068514762969) | Argon | Claude | [@renoiseai](https://x.com/renoiseai) | — |
 | [全息 3D 视差收藏闪卡动画](https://x.com/DeepBlueX0/status/2124148150525128836) | Gemini 4 | GPT, Grok | [@DeepBlueX0](https://x.com/DeepBlueX0) | — |
+| [带文字与动画效果的预告视频](https://x.com/Saboo_Shubham_/status/2126204647845335270) | Gemini 4 | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
 | [以火柴人演绎的 AI 实验室对决](https://x.com/chetaslua/status/2123517124169834605) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [水墨风格动画镜头对比](https://x.com/higgsfield_ai/status/2110530184550236232) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
+| [动效制作展示](https://x.com/shenfanlaogou/status/2126259162061631516) | Gemini 4 | — | [@shenfanlaogou](https://x.com/shenfanlaogou) | — |
 | [知识科普动画视频](https://x.com/GeekCatX/status/2124175490516918376) | Gemini 4 | Claude | [@GeekCatX](https://x.com/GeekCatX) | — |
 | [松鼠视角的世界动画](https://x.com/DanielZambrini/status/2123832990598045903) | Gemini 4 | — | [@DanielZambrini](https://x.com/DanielZambrini) | — |
 | [4K 纯 ASCII 字符版钢铁侠画面](https://x.com/lyraxana/status/2125671539463078081) | Gemini 4 | — | [@lyraxana](https://x.com/lyraxana) | — |

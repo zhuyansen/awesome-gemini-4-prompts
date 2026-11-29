@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 122 个作品，其中 36 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 128 个作品，其中 37 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [Opus 5.5对比Gemini 4与GPT 6](https://x.com/rubenssoto_ai/status/2110192618269221048) | Argon | Claude, GPT | [@rubenssoto_ai](https://x.com/rubenssoto_ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110192618269221048) |
 | [多模型复刻1996年巴黎对比](https://x.com/RafaCrackYT/status/2111861310619029557) | Argon | Claude, DeepSeek, Grok | [@RafaCrackYT](https://x.com/RafaCrackYT) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2111861310619029557) |
 | [小鸡过马路测试](https://x.com/whydeso/status/2110251841439084738) | Argon | Claude | [@whydeso](https://x.com/whydeso) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110251841439084738) |
+| [二十种三维游戏法术特效演示](https://x.com/majidmanzarpour/status/2126145225965863286) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [鲸鱼跃出水面场景对比](https://x.com/Bhavani_00007/status/2113727486580449755) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2113727486580449755) |
 | [四模型竞技场对比](https://x.com/Haleeeemahh/status/2113360370811470100) | Argon / Carbon | Claude, Kimi, Qwen | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [四款模型生成效果对比](https://x.com/jony_palino/status/2123889278501495127) | Gemini 4 | Claude, GPT, DeepSeek | [@jony_palino](https://x.com/jony_palino) | — |
@@ -49,11 +50,13 @@
 | [3D西瓜毛发渲染对比](https://x.com/vib3coded/status/2111501344750059978) | Argon | Claude | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2111501344750059978) |
 | [两款AI模型视觉效果对比](https://x.com/HarshithLucky3/status/2103821120009048245) | Pro | Claude | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
 | [雨夜涨潮中的严岛神社大鸟居](https://x.com/mizugame_22/status/2125587499431100527) | Gemini 4 | GPT | [@mizugame_22](https://x.com/mizugame_22) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2125587499431100527) |
+| [1940 年代潜水头盔 3D 建模](https://x.com/0xRhinoX/status/2126374228475723924) | Gemini 4 | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [萤火虫罐场景对比](https://x.com/0xRhinoX/status/2110382089476407630) | Argon | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [机械手三维建模与动画](https://x.com/AmirMushich/status/2125635764029370722) | Gemini 4 | Claude, GPT | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [冰雕大象](https://x.com/kinderlayer/status/2122290663643353165) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2122290663643353165) |
 | [夜间飞机起飞场景](https://x.com/SamgreyAi/status/2123898746329071698) | Gemini 4 | Claude, GPT | [@SamgreyAi](https://x.com/SamgreyAi) | — |
 | [宫殿中破石而出的翡翠黑豹](https://x.com/kinderlayer/status/2125605969799365018) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
+| [1650 年瘟疫医生面具 3D 模型](https://x.com/0xOrionVega/status/2126387773015810285) | Gemini 4 | Claude | [@0xOrionVega](https://x.com/0xOrionVega) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2126387773015810285) |
 | [阿尔卑斯山 3D 影片](https://x.com/EnvolDev/status/2124238419140444661) | Argon | Claude, GPT | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [埃菲尔铁塔建造模型基准对比](https://x.com/EnvolDev/status/2111580341626687586) | Argon | Claude, DeepSeek, Meta Muse | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [日漫风格路边篮球场箱庭场景](https://x.com/mhgd3250905/status/2124884267436228885) | Gemini 4 | — | [@mhgd3250905](https://x.com/mhgd3250905) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2124884267436228885) |
@@ -80,11 +83,14 @@
 | [迭代生成的 Three.js 三维场景](https://x.com/thtbee_/status/2125628756694106485) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [Blender 构建的氛围感三维场景](https://x.com/KanaWorks_AI/status/2123950255389749729) | Gemini 4 | — | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
 | [四模型鹈鹕一次性任务对比](https://x.com/VulKan42069/status/2111793164474634612) | Argon | Claude, GPT, DeepSeek | [@VulKan42069](https://x.com/VulKan42069) | — |
+| [逼真的 3D 枪械模型](https://x.com/thebuggeddev/status/2126275772466000281) | Gemini 4 | Claude | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [特斯拉跑车驾驶效果对比](https://x.com/RafaCrackYT/status/2112247645955895455) | Argon | Claude, DeepSeek, MiniMax | [@RafaCrackYT](https://x.com/RafaCrackYT) | — |
+| [《渴望冒险》3D 场景](https://x.com/xikhar/status/2126400569577525646) | Gemini 4 | — | [@xikhar](https://x.com/xikhar) | — |
 | [死星三维场景](https://x.com/lyraxana/status/2121705327632511240) | Argon / Carbon / Krypton | — | [@lyraxana](https://x.com/lyraxana) | — |
 | [Gemini与GPT、Claude模型对比评测](https://x.com/masahirochaen/status/2110305558100128164) | Argon | Claude, GPT | [@masahirochaen](https://x.com/masahirochaen) | — |
 | [极光雪林中的狼](https://x.com/0xRhinoX/status/2122387800762810870) | Krypton | Claude, DeepSeek | [@0xRhinoX](https://x.com/0xRhinoX) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2122387800762810870) |
 | [雨后清晨京都千本鸟居与竹林漫步](https://x.com/teddyaisi/status/2123627618146959641) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2123627618146959641) |
+| [3D 胶片相机收藏建模](https://x.com/trondw/status/2126375249201783194) | Gemini 4 | — | [@trondw](https://x.com/trondw) | — |
 | [战斗机3D建模对比](https://x.com/higgsfield_ai/status/2110416198085345694) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [三维世界场景生成](https://x.com/thebuggeddev/status/2124109788883853698) | Gemini 4 | Claude | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [Blender Q 版低多边形人体素模](https://x.com/fe_yukichi/status/2124470064422527151) | Gemini 4 | — | [@fe_yukichi](https://x.com/fe_yukichi) | — |

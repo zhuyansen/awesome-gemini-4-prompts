@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-11-28T01:32:05.719Z",
- "updated_at": "2026-11-28T01:36:26.687Z",
+ "stats_checked_at": "2026-11-29T01:29:18.780Z",
+ "updated_at": "2026-11-29T01:39:09.299Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -263,6 +263,91 @@
    "bookmarks": 1098,
    "views_checked_at": "2026-11-24T11:11:12.811Z",
    "tools_reported": [
+    "Fable"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126265633151353004",
+   "category": "physics",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式磁性奇点实验室",
+    "en": "Interactive magnetic singularity lab"
+   },
+   "creator": {
+    "handle": "sonuv_dev",
+    "name": "sou | Ai & Tech"
+   },
+   "original_post_url": "https://x.com/sonuv_dev/status/2126265633151353004",
+   "posted_at": "2026-11-27T10:43:25.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 810,
+     "duration_seconds": 35,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115193549310578688/img/AIxjiyZUYsgMWj3i.jpg"
+    }
+   ],
+   "views": 296224,
+   "likes": 185,
+   "bookmarks": 5,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126184852148138338",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt"
+   ],
+   "title": {
+    "zh": "日式恐怖夜间末班车短片",
+    "en": "J-Horror MiniDV train short film"
+   },
+   "creator": {
+    "handle": "teddyaisi",
+    "name": "Teddy"
+   },
+   "original_post_url": "https://x.com/teddyaisi/status/2126184852148138338",
+   "posted_at": "2026-11-27T05:22:26.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2560,
+     "height": 1440,
+     "duration_seconds": 45,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126179747235524608/img/VnBHx2T2sfwed7QE.jpg"
+    }
+   ],
+   "views": 274406,
+   "likes": 693,
+   "bookmarks": 662,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [
+    "Three.js",
+    "GPT Astra 6.2",
+    "Claude Opus 5.5",
+    "ElevenLabs",
+    "FFmpeg",
+    "Codex",
     "Fable"
    ],
    "reference_assets": false,
@@ -1666,6 +1751,42 @@
    "resources": []
   },
   {
+   "id": "2126206684221841801",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "钢笔画风格图像重绘工具",
+    "en": "Pen-drawing style image converter tool"
+   },
+   "creator": {
+    "handle": "kiyoshi_shin",
+    "name": "新清士@AIコンテンツ開発者"
+   },
+   "original_post_url": "https://x.com/kiyoshi_shin/status/2126206684221841801",
+   "posted_at": "2026-11-27T06:49:11.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 21,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126205538765811712/img/G-Ebhjw51LcQxDtF.jpg"
+    }
+   ],
+   "views": 103615,
+   "likes": 702,
+   "bookmarks": 503,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2123168299890704735",
    "category": "game",
    "versions": [
@@ -1787,6 +1908,47 @@
     "GPT 6.1 Sol"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126145225965863286",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "二十种三维游戏法术特效演示",
+    "en": "Twenty 3D game spell VFX effects"
+   },
+   "creator": {
+    "handle": "majidmanzarpour",
+    "name": "Majid Manzarpour"
+   },
+   "original_post_url": "https://x.com/majidmanzarpour/status/2126145225965863286",
+   "posted_at": "2026-11-27T02:44:58.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3024,
+     "height": 1964,
+     "duration_seconds": 158,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126145009820811264/img/SMkrlXKafnP6VJgb.jpg"
+    }
+   ],
+   "views": 96633,
+   "likes": 1626,
+   "bookmarks": 1267,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [
+    "Three.js",
+    "Customuse",
+    "Tripo AI",
+    "ElevenLabs"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -4788,6 +4950,47 @@
    "resources": []
   },
   {
+   "id": "2126374228475723924",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "1940 年代潜水头盔 3D 建模",
+    "en": "1940s diving helmet 3D model"
+   },
+   "creator": {
+    "handle": "0xRhinoX",
+    "name": "Rhino"
+   },
+   "original_post_url": "https://x.com/0xRhinoX/status/2126374228475723924",
+   "posted_at": "2026-11-27T17:54:56.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1204,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126343422474596352/img/5jPUMbSr-5vDTS9w.jpg"
+    }
+   ],
+   "views": 43285,
+   "likes": 223,
+   "bookmarks": 296,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [
+    "Claude Opus 5.6",
+    "Blender"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2123565303384932712",
    "category": "ui",
    "versions": [
@@ -5088,6 +5291,44 @@
    "resources": []
   },
   {
+   "id": "2126178640488730692",
+   "category": "mechanics",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "V8 发动机拆解演示",
+    "en": "V8 engine teardown"
+   },
+   "creator": {
+    "handle": "ZryMiller",
+    "name": "Zach"
+   },
+   "original_post_url": "https://x.com/ZryMiller/status/2126178640488730692",
+   "posted_at": "2026-11-27T04:57:45.000Z",
+   "language": "et",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1350,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126178392664068096/img/7WrgC0KtYOihwfXH.jpg"
+    }
+   ],
+   "views": 39753,
+   "likes": 840,
+   "bookmarks": 319,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [
+    "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2119927838321328577",
    "category": "game",
    "versions": [
@@ -5250,6 +5491,53 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126387773015810285",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "1650 年瘟疫医生面具 3D 模型",
+    "en": "1650 plague doctor mask 3D model"
+   },
+   "creator": {
+    "handle": "0xOrionVega",
+    "name": "Orion"
+   },
+   "original_post_url": "https://x.com/0xOrionVega/status/2126387773015810285",
+   "posted_at": "2026-11-27T18:48:46.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1156,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126343646152642560/img/OFwEGUs3rNmlRi0J.jpg"
+    }
+   ],
+   "views": 38870,
+   "likes": 281,
+   "bookmarks": 344,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [
+    "Opus 5.6",
+    "Blender"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/0xOrionVega/status/2126387776581144797",
+    "length": 314,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2126387773015810285"
+   },
    "resources": []
   },
   {
@@ -6208,6 +6496,44 @@
    "resources": []
   },
   {
+   "id": "2126204647845335270",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "带文字与动画效果的预告视频",
+    "en": "Teaser video with text and animations"
+   },
+   "creator": {
+    "handle": "Saboo_Shubham_",
+    "name": "Shubham Saboo"
+   },
+   "original_post_url": "https://x.com/Saboo_Shubham_/status/2126204647845335270",
+   "posted_at": "2026-11-27T06:41:05.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 34,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126204593000636416/img/91vSauJ-iiKhEmEO.jpg"
+    }
+   ],
+   "views": 31176,
+   "likes": 413,
+   "bookmarks": 295,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [
+    "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2110073840424358377",
    "category": "scene3d",
    "versions": [
@@ -6650,6 +6976,42 @@
    "resources": []
   },
   {
+   "id": "2126259162061631516",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "动效制作展示",
+    "en": "Motion graphics demonstration"
+   },
+   "creator": {
+    "handle": "shenfanlaogou",
+    "name": "神烦老狗"
+   },
+   "original_post_url": "https://x.com/shenfanlaogou/status/2126259162061631516",
+   "posted_at": "2026-11-27T10:17:42.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 4096,
+     "height": 2120,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYH8-upbwAAeB11?format=jpg&name=small"
+    }
+   ],
+   "views": 28954,
+   "likes": 106,
+   "bookmarks": 123,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118415577299460432",
    "category": "physics",
    "versions": [
@@ -6971,6 +7333,42 @@
     "Higgsfield",
     "Gemini 4 Argon"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126186809902440836",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "龙珠红绸军同人游戏演示片段",
+    "en": "Dragon Ball Red Ribbon fan game clip"
+   },
+   "creator": {
+    "handle": "aniketjart",
+    "name": "Aniket J"
+   },
+   "original_post_url": "https://x.com/aniketjart/status/2126186809902440836",
+   "posted_at": "2026-11-27T05:30:12.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 960,
+     "height": 720,
+     "duration_seconds": 40,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126184564901199872/img/MfDM1-XP1V6_fbcl.jpg"
+    }
+   ],
+   "views": 27286,
+   "likes": 498,
+   "bookmarks": 209,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -7777,6 +8175,51 @@
    "resources": []
   },
   {
+   "id": "2126275772466000281",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "逼真的 3D 枪械模型",
+    "en": "Realistic 3D gun model"
+   },
+   "creator": {
+    "handle": "thebuggeddev",
+    "name": "The Bugged Dev"
+   },
+   "original_post_url": "https://x.com/thebuggeddev/status/2126275772466000281",
+   "posted_at": "2026-11-27T11:23:43.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2828,
+     "height": 1840,
+     "duration_seconds": 68,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126275262186950656/img/ZewNf0MIji7gBM7L.jpg"
+    }
+   ],
+   "views": 24339,
+   "likes": 384,
+   "bookmarks": 263,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [
+    "Antigravity",
+    "Opus 5.6",
+    "ChatGPT",
+    "Blender",
+    "Three.js",
+    "bpy"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124352577852821919",
    "category": "ui",
    "versions": [
@@ -8081,6 +8524,44 @@
    "bookmarks": 143,
    "views_checked_at": "2026-11-26T01:28:05.076Z",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126400569577525646",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "《渴望冒险》3D 场景",
+    "en": "Yearning for Adventure 3D scene"
+   },
+   "creator": {
+    "handle": "xikhar",
+    "name": "Shikhar"
+   },
+   "original_post_url": "https://x.com/xikhar/status/2126400569577525646",
+   "posted_at": "2026-11-27T19:39:37.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 45,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126398811530784768/img/0Wz9H-z4iAsfsjy4.jpg"
+    }
+   ],
+   "views": 22443,
+   "likes": 305,
+   "bookmarks": 188,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [
+    "Three.js"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -8464,6 +8945,45 @@
    "views_checked_at": "2026-11-22T01:28:17.734Z",
    "tools_reported": [
     "GPT-6.2 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126375249201783194",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "3D 胶片相机收藏建模",
+    "en": "3D film camera collection"
+   },
+   "creator": {
+    "handle": "trondw",
+    "name": "Trond Wuellner"
+   },
+   "original_post_url": "https://x.com/trondw/status/2126375249201783194",
+   "posted_at": "2026-11-27T17:59:00.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 385,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126373244697743360/img/FQ7CUbODrxifURCl.jpg"
+    }
+   ],
+   "views": 20034,
+   "likes": 423,
+   "bookmarks": 310,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [
+    "Three.js",
+    "Antigravity"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -8974,6 +9494,65 @@
     "length": 2130,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2121965512364331497"
    },
+   "resources": []
+  },
+  {
+   "id": "2126383425858789528",
+   "category": "svg",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "确定性 Python 代码生成海报",
+    "en": "Deterministic Python code-generated posters"
+   },
+   "creator": {
+    "handle": "_philschmid",
+    "name": "Philipp Schmid"
+   },
+   "original_post_url": "https://x.com/_philschmid/status/2126383425858789528",
+   "posted_at": "2026-11-27T18:31:29.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1600,
+     "height": 2400,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYJte65XkAImY0x?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1600,
+     "height": 2400,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYJuE-DX0AEti7d?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1600,
+     "height": 2400,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYJuGSEWkAA_2M-?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1600,
+     "height": 2400,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYJuHpyXwAACAIo?format=jpg&name=small"
+    }
+   ],
+   "views": 18507,
+   "likes": 501,
+   "bookmarks": 211,
+   "views_checked_at": "2026-11-29T01:29:18.780Z",
+   "tools_reported": [
+    "Python"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {

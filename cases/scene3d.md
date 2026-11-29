@@ -1,6 +1,6 @@
 # 3D scenes
 
-122 works, 36 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+128 works, 37 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [Opus 5.5 vs Gemini 4 vs GPT 6 comparison](https://x.com/rubenssoto_ai/status/2110192618269221048) | Argon | Claude, GPT | [@rubenssoto_ai](https://x.com/rubenssoto_ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110192618269221048) |
 | [Multi-model Paris 1996 recreation comparison](https://x.com/RafaCrackYT/status/2111861310619029557) | Argon | Claude, DeepSeek, Grok | [@RafaCrackYT](https://x.com/RafaCrackYT) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2111861310619029557) |
 | [Chicken crossing the road test](https://x.com/whydeso/status/2110251841439084738) | Argon | Claude | [@whydeso](https://x.com/whydeso) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110251841439084738) |
+| [Twenty 3D game spell VFX effects](https://x.com/majidmanzarpour/status/2126145225965863286) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [Whale breaching scene comparison](https://x.com/Bhavani_00007/status/2113727486580449755) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2113727486580449755) |
 | [Four-model arena comparison](https://x.com/Haleeeemahh/status/2113360370811470100) | Argon / Carbon | Claude, Kimi, Qwen | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [Four-model output comparison](https://x.com/jony_palino/status/2123889278501495127) | Gemini 4 | Claude, GPT, DeepSeek | [@jony_palino](https://x.com/jony_palino) | — |
@@ -49,11 +50,13 @@
 | [3D watermelon fur render comparison](https://x.com/vib3coded/status/2111501344750059978) | Argon | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2111501344750059978) |
 | [Visual quality comparison between two AI models](https://x.com/HarshithLucky3/status/2103821120009048245) | Pro | Claude | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
 | [Itsukushima Great Torii gate in rain at night](https://x.com/mizugame_22/status/2125587499431100527) | Gemini 4 | GPT | [@mizugame_22](https://x.com/mizugame_22) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2125587499431100527) |
+| [1940s diving helmet 3D model](https://x.com/0xRhinoX/status/2126374228475723924) | Gemini 4 | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [Firefly jar scene comparison](https://x.com/0xRhinoX/status/2110382089476407630) | Argon | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [3D robotic hand modeling and animation](https://x.com/AmirMushich/status/2125635764029370722) | Gemini 4 | Claude, GPT | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Elephant sculpted from ice](https://x.com/kinderlayer/status/2122290663643353165) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2122290663643353165) |
 | [Airplane taking off at night](https://x.com/SamgreyAi/status/2123898746329071698) | Gemini 4 | Claude, GPT | [@SamgreyAi](https://x.com/SamgreyAi) | — |
 | [Emerald panther emerging in palace](https://x.com/kinderlayer/status/2125605969799365018) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
+| [1650 plague doctor mask 3D model](https://x.com/0xOrionVega/status/2126387773015810285) | Gemini 4 | Claude | [@0xOrionVega](https://x.com/0xOrionVega) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2126387773015810285) |
 | [Alpine mountain 3D film](https://x.com/EnvolDev/status/2124238419140444661) | Argon | Claude, GPT | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Eiffel Tower build benchmark across models](https://x.com/EnvolDev/status/2111580341626687586) | Argon | Claude, DeepSeek, Meta Muse | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Anime roadside basketball court diorama](https://x.com/mhgd3250905/status/2124884267436228885) | Gemini 4 | — | [@mhgd3250905](https://x.com/mhgd3250905) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2124884267436228885) |
@@ -80,11 +83,14 @@
 | [Iterative Three.js 3D visual scene](https://x.com/thtbee_/status/2125628756694106485) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [Atmospheric 3D scene built in Blender](https://x.com/KanaWorks_AI/status/2123950255389749729) | Gemini 4 | — | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
 | [Pelican stunt one-shot model comparison](https://x.com/VulKan42069/status/2111793164474634612) | Argon | Claude, GPT, DeepSeek | [@VulKan42069](https://x.com/VulKan42069) | — |
+| [Realistic 3D gun model](https://x.com/thebuggeddev/status/2126275772466000281) | Gemini 4 | Claude | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [Tesla Roadster drive comparison](https://x.com/RafaCrackYT/status/2112247645955895455) | Argon | Claude, DeepSeek, MiniMax | [@RafaCrackYT](https://x.com/RafaCrackYT) | — |
+| [Yearning for Adventure 3D scene](https://x.com/xikhar/status/2126400569577525646) | Gemini 4 | — | [@xikhar](https://x.com/xikhar) | — |
 | [Death Star scene](https://x.com/lyraxana/status/2121705327632511240) | Argon / Carbon / Krypton | — | [@lyraxana](https://x.com/lyraxana) | — |
 | [Gemini vs GPT vs Claude model comparison](https://x.com/masahirochaen/status/2110305558100128164) | Argon | Claude, GPT | [@masahirochaen](https://x.com/masahirochaen) | — |
 | [Wolf in a snowy aurora forest](https://x.com/0xRhinoX/status/2122387800762810870) | Krypton | Claude, DeepSeek | [@0xRhinoX](https://x.com/0xRhinoX) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2122387800762810870) |
 | [Dawn walk through Kyoto Torii path and bamboo grove](https://x.com/teddyaisi/status/2123627618146959641) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2123627618146959641) |
+| [3D film camera collection](https://x.com/trondw/status/2126375249201783194) | Gemini 4 | — | [@trondw](https://x.com/trondw) | — |
 | [3D fighter jet model comparison](https://x.com/higgsfield_ai/status/2110416198085345694) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [3D world generation](https://x.com/thebuggeddev/status/2124109788883853698) | Gemini 4 | Claude | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [Chibi low-poly base body mesh in Blender](https://x.com/fe_yukichi/status/2124470064422527151) | Gemini 4 | — | [@fe_yukichi](https://x.com/fe_yukichi) | — |
