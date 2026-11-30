@@ -1,6 +1,6 @@
 # Games
 
-23 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+24 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@
 | [Voxel-stacked sailing game](https://x.com/chetaslua/status/2122264764319666388) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Shader-rendered browser game in one HTML file](https://x.com/kevin_t_ngo/status/2125001629850345678) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [Cyberpunk game dev comparison](https://x.com/higgsfield_ai/status/2110417458846916697) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
+| [Playable web game generated from video](https://x.com/thebuggeddev/status/2126560362988527728) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [3D endurance racing game](https://x.com/vamsibatchuk/status/2124254359831691388) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [GTA-style open-world city game](https://x.com/ivanainai/status/2124273127614017837) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |
 | [Minecraft house and llama build comparison](https://x.com/nik_akki/status/2110807768550764628) | Argon | Claude | [@nik_akki](https://x.com/nik_akki) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110807768550764628) |

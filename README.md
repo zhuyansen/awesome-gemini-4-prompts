@@ -2,33 +2,33 @@
 
 English | [简体中文](README.zh-CN.md)
 
-What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **314** works, each with 5,000+ views on the original post (17,495,597 in total); **207** are same-prompt comparisons against Claude, GPT and others, and **71** include the prompt the creator shared (27 full prompts). Updated daily (last update: 2026-11-29).
+What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **327** works, each with 5,000+ views on the original post (18,277,528 in total); **210** are same-prompt comparisons against Claude, GPT and others, and **76** include the prompt the creator shared (29 full prompts). Updated daily (last update: 2026-11-30).
 
 Browse with playable videos, one-click copy and filters by version and rival model: **[jasonzhu.ai/en/prompts/gemini-4](https://jasonzhu.ai/en/prompts/gemini-4)**
 
 <table>
   <tr>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gemini-4/2110131790136401989"><img src="https://pbs.twimg.com/amplify_video_thumb/2110131742086500352/img/g1OYPRpR370-gIrm.jpg" width="200" alt="Gummy bear soft-body physics scene"></a><br><sub>Gummy bear soft-body physics scene</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gemini-4/2126656628292505653"><img src="https://pbs.twimg.com/amplify_video_thumb/2126656075533524992/img/P-P6vuyAddlpcvVF.jpg" width="200" alt="Interactive 2D canvas ASCII portrait playground"></a><br><sub>Interactive 2D canvas ASCII portrait playground</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gemini-4/2110065587279798719"><img src="https://pbs.twimg.com/amplify_video_thumb/2110065442639228928/img/4e4zETqvMxZMmGnU.jpg" width="200" alt="Electric motor animation model comparison"></a><br><sub>Electric motor animation model comparison</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gemini-4/2110136719827747181"><img src="https://pbs.twimg.com/amplify_video_thumb/2110136618275233792/img/1zIXiXzSRLDCwIIm.jpg" width="200" alt="Voxel ship in a bottle"></a><br><sub>Voxel ship in a bottle</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gemini-4/2117276551247278264"><img src="https://pbs.twimg.com/amplify_video_thumb/2117276182257553408/img/GidNEbWi_hca4iM_.jpg" width="200" alt="Giant Robot Anime Scene Model Comparison"></a><br><sub>Giant Robot Anime Scene Model Comparison</sub></td>
   </tr>
   <tr>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gemini-4/2117276551247278264"><img src="https://pbs.twimg.com/amplify_video_thumb/2117276182257553408/img/GidNEbWi_hca4iM_.jpg" width="200" alt="Giant Robot Anime Scene Model Comparison"></a><br><sub>Giant Robot Anime Scene Model Comparison</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gemini-4/2116606788241969445"><img src="https://pbs.twimg.com/amplify_video_thumb/2116604145687818240/img/LRu0KWixYUeTJFXD.jpg" width="200" alt="Radial engine animation comparison"></a><br><sub>Radial engine animation comparison</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gemini-4/2110442447495127067"><img src="https://pbs.twimg.com/amplify_video_thumb/2110442137024131072/img/d8juT3iFpz9ALThF.jpg" width="200" alt="Gemini 4 Argon vs Opus 5.5 task comparison"></a><br><sub>Gemini 4 Argon vs Opus 5.5 task comparison</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gemini-4/2122221106304352257"><img src="https://pbs.twimg.com/amplify_video_thumb/2122218654523887617/img/fiXKOEozYPu62OdX.jpg" width="200" alt="Electric motor cutaway animation"></a><br><sub>Electric motor cutaway animation</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/en/prompts/gemini-4/2111501344750059978"><img src="https://pbs.twimg.com/amplify_video_thumb/2111501172259401728/img/ie1WUG426dYfuoTw.jpg" width="200" alt="3D watermelon fur render comparison"></a><br><sub>3D watermelon fur render comparison</sub></td>
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (128) · [Physics & materials](#physics--materials) (26) · [Machines & cutaways](#machines--cutaways) (20) · [Games](#games) (23) · [Simulations](#simulations) (10) · [Websites & UI](#websites--ui) (35) · [SVG drawings](#svg-drawings) (17) · [Animation](#animation) (55)
+[3D scenes](#3d-scenes) (130) · [Physics & materials](#physics--materials) (26) · [Machines & cutaways](#machines--cutaways) (20) · [Games](#games) (24) · [Simulations](#simulations) (11) · [Websites & UI](#websites--ui) (40) · [SVG drawings](#svg-drawings) (17) · [Animation](#animation) (59)
 
-- **Versions** (a post naming several counts for each): Gemini 4 127 · Argon 111 · Carbon 55 · Hydrogen 31 · Krypton 10 · Pro 4
-- **Compared with**: Claude 185 · GPT 86 · DeepSeek 15 · Grok 11 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
+- **Versions** (a post naming several counts for each): Gemini 4 138 · Argon 111 · Carbon 57 · Hydrogen 32 · Krypton 10 · Pro 4
+- **Compared with**: Claude 188 · GPT 86 · DeepSeek 15 · Grok 11 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
 
 ## 3D scenes
 
-128 works · [full list](cases/scene3d.md)
+130 works · [full list](cases/scene3d.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Games
 
-23 works · [full list](cases/game.md)
+24 works · [full list](cases/game.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -88,33 +88,33 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Simulations
 
-10 works · [full list](cases/sim.md)
+11 works · [full list](cases/sim.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Traffic simulation model cost comparison](https://x.com/kinderlayer/status/2110405479658631361) | Argon | Claude, GPT, Kimi | [@kinderlayer](https://x.com/kinderlayer) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110405479658631361) |
+| [Subsea cable outage traffic simulation](https://x.com/uixninja/status/2126764139125121102) | Gemini 4 | — | [@uixninja](https://x.com/uixninja) | — |
 | [Nuclear strike simulation comparison](https://x.com/RafaCrackYT/status/2113418364353912861) | Argon | Claude, DeepSeek, MiniMax | [@RafaCrackYT](https://x.com/RafaCrackYT) | — |
 | [San Francisco hydrological model](https://x.com/DanielleFong/status/2125051736406770029) | Gemini 4 | — | [@DanielleFong](https://x.com/DanielleFong) | — |
 | [Interactive systems visualization](https://x.com/alexanderchen/status/2125022994263392260) | Gemini 4 | — | [@alexanderchen](https://x.com/alexanderchen) | — |
 | [Chip fab strategy sim comparison](https://x.com/anxuanng/status/2112583451958538598) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
 | [Live air traffic control comparison](https://x.com/anxuanng/status/2112249972850917704) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
 | [Live 3D satellite orbital tracker](https://x.com/DynamicWebPaige/status/2124698835801031129) | Gemini 4 | — | [@DynamicWebPaige](https://x.com/DynamicWebPaige) | — |
-| [Airline disruption flight map](https://x.com/SidraMiconi/status/2122766829550764271) | Hydrogen | — | [@SidraMiconi](https://x.com/SidraMiconi) | — |
 
 ## Websites & UI
 
-35 works · [full list](cases/ui.md)
+40 works · [full list](cases/ui.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
+| [Interactive 2D canvas ASCII portrait playground](https://x.com/sonuv_dev/status/2126656628292505653) | Gemini 4 | — | [@sonuv_dev](https://x.com/sonuv_dev) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2126656628292505653) |
 | [Dolomites alpine wildflowers web essay](https://x.com/_philschmid/status/2125206633722601572) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2125206633722601572) |
 | [Retro operating system redesign comparison](https://x.com/AIMind_Ai/status/2116908645845741618) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116908645845741618) |
+| [Illustrated web essay on Dolomites wildflowers](https://x.com/xueyu1125/status/2126688791985533215) | Gemini 4 | — | [@xueyu1125](https://x.com/xueyu1125) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126688791985533215) |
 | [Nokia 3310 redesign comparison](https://x.com/AIMind_Ai/status/2117595286109315107) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2117595286109315107) |
 | [Galerie Nocturne CSS 3D museum walkthrough](https://x.com/MiaAI_lab/status/2110385278246654052) | Argon | Claude | [@MiaAI_lab](https://x.com/MiaAI_lab) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110385278246654052) |
 | [Animated HTML and CSS test landing page](https://x.com/niachito/status/2124558621782495548) | Gemini 4 | — | [@niachito](https://x.com/niachito) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124558621782495548) |
 | [Haunted house website comparison](https://x.com/keydol123/status/2116556350130163783) | Carbon | Claude | [@keydol123](https://x.com/keydol123) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116556350130163783) |
-| [Frontend recreation comparison](https://x.com/fiapp_pro/status/2122014257667846338) | Hydrogen | GPT | [@fiapp_pro](https://x.com/fiapp_pro) | — |
-| [AI-built interface comparison](https://x.com/lengs4189/status/2122349952403927401) | Carbon | GPT | [@lengs4189](https://x.com/lengs4189) | — |
 
 ## SVG drawings
 
@@ -133,7 +133,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Animation
 
-55 works · [full list](cases/motion.md)
+59 works · [full list](cases/motion.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -141,14 +141,14 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 | [Singing ASCII art animation in pure code](https://x.com/chetaslua/status/2124460788501106722) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124460788501106722) |
 | [Claude vs Gemini roast battle](https://x.com/whydeso/status/2110649723497394405) | Argon | Claude | [@whydeso](https://x.com/whydeso) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110649723497394405) |
 | [Zombie hand model comparison](https://x.com/noclipepe/status/2116445289468850366) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116445289468850366) |
+| [Cinematic film for a camera lens](https://x.com/karankendre/status/2126591745131786427) | Carbon / Hydrogen | — | [@karankendre](https://x.com/karankendre) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126591745131786427) |
 | [64KB single-file code demo with generated music](https://x.com/Avenoxai/status/2123782371505999968) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123782371505999968) |
+| [Code-driven 20-second product launch film](https://x.com/shmidtqq/status/2126744146434269381) | Gemini 4 | — | [@shmidtqq](https://x.com/shmidtqq) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2126744146434269381) |
 | [Coded music video 'The Current Thing'](https://x.com/anabology/status/2124322570652528876) | Gemini 4 | — | [@anabology](https://x.com/anabology) | — |
-| [J-Horror MiniDV train short film](https://x.com/teddyaisi/status/2126184852148138338) | Gemini 4 | Claude, GPT | [@teddyaisi](https://x.com/teddyaisi) | — |
-| [Model comparison video generation](https://x.com/EnvolDev/status/2111175666398048620) | Argon | Claude, GPT | [@EnvolDev](https://x.com/EnvolDev) | — |
 
 ## What gets included
 
-- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-11-29).
+- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-11-30).
 - The creator's own text says Gemini 4 made it; a mention only inside a quoted post doesn't count. Only things Gemini 4 built in code are listed; images and clips straight out of Nano Banana, Imagen or Veo are left out. Same-prompt comparisons are included.
 - Versions follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.

@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-11-29T01:29:18.780Z",
- "updated_at": "2026-11-29T01:39:09.299Z",
+ "stats_checked_at": "2026-11-30T01:31:54.267Z",
+ "updated_at": "2026-11-30T01:44:38.159Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -101,6 +101,48 @@
     "source_url": "https://x.com/semichenkko/status/2110132313182851407",
     "length": 2123,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2110131790136401989"
+   },
+   "resources": []
+  },
+  {
+   "id": "2126656628292505653",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 ASCII 肖像特效网页",
+    "en": "Interactive 2D canvas ASCII portrait playground"
+   },
+   "creator": {
+    "handle": "sonuv_dev",
+    "name": "sou | Ai & Tech"
+   },
+   "original_post_url": "https://x.com/sonuv_dev/status/2126656628292505653",
+   "posted_at": "2026-11-28T12:37:06.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 24,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126656075533524992/img/P-P6vuyAddlpcvVF.jpg"
+    }
+   ],
+   "views": 434696,
+   "likes": 218,
+   "bookmarks": 3,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/sonuv_dev/status/2126659332221919343",
+    "length": 3872,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2126656628292505653"
    },
    "resources": []
   },
@@ -1702,6 +1744,42 @@
     "length": 29,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2111861310619029557"
    },
+   "resources": []
+  },
+  {
+   "id": "2126764139125121102",
+   "category": "sim",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "海底光缆中断流量模拟",
+    "en": "Subsea cable outage traffic simulation"
+   },
+   "creator": {
+    "handle": "uixninja",
+    "name": "uixNinja"
+   },
+   "original_post_url": "https://x.com/uixninja/status/2126764139125121102",
+   "posted_at": "2026-11-28T19:44:18.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126763899630272512/img/m8EjZ0fsCRXA_cZC.jpg"
+    }
+   ],
+   "views": 106826,
+   "likes": 2009,
+   "bookmarks": 1713,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -6290,6 +6368,46 @@
    "resources": []
   },
   {
+   "id": "2126704447086563461",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "模型能力展示作品",
+    "en": "Capability showcase build"
+   },
+   "creator": {
+    "handle": "PromptLLM",
+    "name": "Prompter"
+   },
+   "original_post_url": "https://x.com/PromptLLM/status/2126704447086563461",
+   "posted_at": "2026-11-28T15:47:07.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1258,
+     "height": 1502,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYOSWnhWoAAKlgd?format=jpg&name=small"
+    }
+   ],
+   "views": 32983,
+   "likes": 168,
+   "bookmarks": 171,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [
+    "Claude Opus 5.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2105711106983694560",
    "category": "physics",
    "versions": [
@@ -7101,6 +7219,42 @@
    "resources": []
   },
   {
+   "id": "2126701842809995634",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "可切换像素风的水彩小生物动画",
+    "en": "Animated watercolor creatures with pixel-art toggle"
+   },
+   "creator": {
+    "handle": "thebuggeddev",
+    "name": "The Bugged Dev"
+   },
+   "original_post_url": "https://x.com/thebuggeddev/status/2126701842809995634",
+   "posted_at": "2026-11-28T15:36:46.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2828,
+     "height": 1840,
+     "duration_seconds": 62,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126700456856748032/img/WuAsQJzXSN6SOUT5.jpg"
+    }
+   ],
+   "views": 28133,
+   "likes": 648,
+   "bookmarks": 484,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124408795334119710",
    "category": "ui",
    "versions": [
@@ -7709,6 +7863,50 @@
    "resources": []
   },
   {
+   "id": "2126688791985533215",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "多洛米蒂山脉高山野花图文网页随笔",
+    "en": "Illustrated web essay on Dolomites wildflowers"
+   },
+   "creator": {
+    "handle": "xueyu1125",
+    "name": "雪瑜"
+   },
+   "original_post_url": "https://x.com/xueyu1125/status/2126688791985533215",
+   "posted_at": "2026-11-28T14:44:54.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 2520,
+     "height": 1358,
+     "duration_seconds": 21,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126688743189065728/img/3Hj48Nl3fyAlW84n.jpg"
+    }
+   ],
+   "views": 26317,
+   "likes": 349,
+   "bookmarks": 416,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [
+    "Nano Banana"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/xueyu1125/status/2126688791985533215",
+    "length": 41,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2126688791985533215"
+   },
+   "resources": []
+  },
+  {
    "id": "2117595286109315107",
    "category": "ui",
    "versions": [
@@ -8093,6 +8291,51 @@
    "resources": []
   },
   {
+   "id": "2126657872981549292",
+   "category": "scene3d",
+   "versions": [
+    "carbon"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "雨夜威尼斯运河三维场景",
+    "en": "Rainy night canal in Venice"
+   },
+   "creator": {
+    "handle": "mizugame_22",
+    "name": "MizuGame｜無駄にガチなAI使い"
+   },
+   "original_post_url": "https://x.com/mizugame_22/status/2126657872981549292",
+   "posted_at": "2026-11-28T12:42:02.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1200,
+     "height": 1406,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126657691129192448/img/L-6MUN_4cZvAaDNM.jpg"
+    }
+   ],
+   "views": 24946,
+   "likes": 179,
+   "bookmarks": 110,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [
+    "Blender",
+    "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/mizugame_22/status/2126657872981549292",
+    "length": 37,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2126657872981549292"
+   },
+   "resources": []
+  },
+  {
    "id": "2123950255389749729",
    "category": "scene3d",
    "versions": [
@@ -8216,6 +8459,42 @@
     "bpy"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126670631014199513",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式桌面悬浮工具",
+    "en": "Interactive desktop overlay tool"
+   },
+   "creator": {
+    "handle": "Natadec11606572",
+    "name": "シアラ"
+   },
+   "original_post_url": "https://x.com/Natadec11606572/status/2126670631014199513",
+   "posted_at": "2026-11-28T13:32:44.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 75,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126669960592461824/img/KifqIWujEo2wS21X.jpg"
+    }
+   ],
+   "views": 24046,
+   "likes": 122,
+   "bookmarks": 56,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -8834,6 +9113,48 @@
    "resources": []
   },
   {
+   "id": "2126684564907003995",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "运动动作分析与视频叠加 HUD",
+    "en": "Exercise technique analysis video overlay HUD"
+   },
+   "creator": {
+    "handle": "bynia_m",
+    "name": "Marta Byczek"
+   },
+   "original_post_url": "https://x.com/bynia_m/status/2126684564907003995",
+   "posted_at": "2026-11-28T14:28:06.000Z",
+   "language": "pl",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1920,
+     "duration_seconds": 17,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126684207556579329/img/-d8OLsJr4lpoQ4Rl.jpg"
+    }
+   ],
+   "views": 21017,
+   "likes": 323,
+   "bookmarks": 314,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [
+    "Opus 5.5",
+    "GLM 5.3",
+    "Mistral Large 4"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124572099750891577",
    "category": "motion",
    "versions": [
@@ -9150,6 +9471,45 @@
    "resources": []
   },
   {
+   "id": "2126538306292720039",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "纯代码编写的 WebGPU 视听场景",
+    "en": "Code-built WebGPU audiovisual scene"
+   },
+   "creator": {
+    "handle": "ivanfioravanti",
+    "name": "Ivan Fioravanti"
+   },
+   "original_post_url": "https://x.com/ivanfioravanti/status/2126538306292720039",
+   "posted_at": "2026-11-28T04:46:56.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 55,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126537884941307904/img/6PuQ_-LNfsr53nvn.jpg"
+    }
+   ],
+   "views": 19665,
+   "likes": 109,
+   "bookmarks": 34,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [
+    "Opus 5.6",
+    "DeepSeek V4.1"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124470064422527151",
    "category": "scene3d",
    "versions": [
@@ -9290,6 +9650,42 @@
     "length": 29,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2124130234454938102"
    },
+   "resources": []
+  },
+  {
+   "id": "2126560362988527728",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "根据参考视频生成的网页小游戏",
+    "en": "Playable web game generated from video"
+   },
+   "creator": {
+    "handle": "thebuggeddev",
+    "name": "The Bugged Dev"
+   },
+   "original_post_url": "https://x.com/thebuggeddev/status/2126560362988527728",
+   "posted_at": "2026-11-28T06:14:34.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2828,
+     "height": 1840,
+     "duration_seconds": 52,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126559691723730944/img/vl7lCKS2buoMds0m.jpg"
+    }
+   ],
+   "views": 19408,
+   "likes": 456,
+   "bookmarks": 246,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -10160,6 +10556,49 @@
    "tools_reported": [],
    "reference_assets": true,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2126591745131786427",
+   "category": "motion",
+   "versions": [
+    "carbon",
+    "hydrogen"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "相机镜头宣传短片",
+    "en": "Cinematic film for a camera lens"
+   },
+   "creator": {
+    "handle": "karankendre",
+    "name": "Karan"
+   },
+   "original_post_url": "https://x.com/karankendre/status/2126591745131786427",
+   "posted_at": "2026-11-28T08:19:16.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1920,
+     "duration_seconds": 40,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126590942027333632/img/IBo0BwqlsffnMHy7.jpg"
+    }
+   ],
+   "views": 17319,
+   "likes": 291,
+   "bookmarks": 26,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/karankendre/status/2126591745131786427",
+    "length": 39,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2126591745131786427"
+   },
    "resources": []
   },
   {
@@ -11138,6 +11577,50 @@
    "resources": []
   },
   {
+   "id": "2126614550221062304",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "莫奈睡莲名画可交互 3D 世界",
+    "en": "Playable 3D world from Monet water lilies painting"
+   },
+   "creator": {
+    "handle": "tigerjpeg",
+    "name": "Tiger"
+   },
+   "original_post_url": "https://x.com/tigerjpeg/status/2126614550221062304",
+   "posted_at": "2026-11-28T09:49:54.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 53,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126612219907723264/img/yzUlWZzya0gO6x26.jpg"
+    }
+   ],
+   "views": 13497,
+   "likes": 137,
+   "bookmarks": 49,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [
+    "Antigravity",
+    "Three.js",
+    "TypeScript",
+    "GLSL",
+    "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124190810900140286",
    "category": "scene3d",
    "versions": [
@@ -11181,6 +11664,51 @@
     "source_url": "https://x.com/teddyaisi/status/2124190810900140286",
     "length": 80,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2124190810900140286"
+   },
+   "resources": []
+  },
+  {
+   "id": "2126744146434269381",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "代码驱动的 20 秒产品发布短片",
+    "en": "Code-driven 20-second product launch film"
+   },
+   "creator": {
+    "handle": "shmidtqq",
+    "name": "shmidt"
+   },
+   "original_post_url": "https://x.com/shmidtqq/status/2126744146434269381",
+   "posted_at": "2026-11-28T18:24:52.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1440,
+     "duration_seconds": 34,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126743752232316929/img/nAyvMbZXafDBMRuw.jpg"
+    }
+   ],
+   "views": 13078,
+   "likes": 240,
+   "bookmarks": 285,
+   "views_checked_at": "2026-11-30T01:31:54.267Z",
+   "tools_reported": [
+    "Playwright",
+    "FFmpeg"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/shmidtqq/status/2126744150779273322",
+    "length": 1924,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2126744146434269381"
    },
    "resources": []
   },

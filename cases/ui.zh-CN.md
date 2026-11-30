@@ -1,9 +1,10 @@
 # 网页与界面
 
-共 35 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 40 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
+| [交互式 ASCII 肖像特效网页](https://x.com/sonuv_dev/status/2126656628292505653) | Gemini 4 | — | [@sonuv_dev](https://x.com/sonuv_dev) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2126656628292505653) |
 | [多洛米蒂高山野花网页长文](https://x.com/_philschmid/status/2125206633722601572) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2125206633722601572) |
 | [复古操作系统重制对比](https://x.com/AIMind_Ai/status/2116908645845741618) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2116908645845741618) |
 | [前端页面复刻对比](https://x.com/fiapp_pro/status/2122014257667846338) | Hydrogen | GPT | [@fiapp_pro](https://x.com/fiapp_pro) | — |
@@ -18,15 +19,19 @@
 | [程序化法线贴图与 PBR 材质生成器](https://x.com/WrongNebula/status/2124037902594387991) | Gemini 4 | — | [@WrongNebula](https://x.com/WrongNebula) | — |
 | [双指缩放调整文字详略](https://x.com/illscience/status/2123565303384932712) | Gemini 4 | — | [@illscience](https://x.com/illscience) | — |
 | [preStep 工作流程交互式可视化](https://x.com/antiAIvo/status/2122886670240669809) | Hydrogen | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |
+| [模型能力展示作品](https://x.com/PromptLLM/status/2126704447086563461) | Gemini 4 | Claude | [@PromptLLM](https://x.com/PromptLLM) | — |
 | [基于物理的胶片渲染与扫描模拟器](https://x.com/WrongNebula/status/2124083607635718386) | Gemini 4 | — | [@WrongNebula](https://x.com/WrongNebula) | — |
 | [智能体循环架构交互式网页](https://x.com/antiAIvo/status/2124408795334119710) | Gemini 4 | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |
+| [多洛米蒂山脉高山野花图文网页随笔](https://x.com/xueyu1125/status/2126688791985533215) | Gemini 4 | — | [@xueyu1125](https://x.com/xueyu1125) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2126688791985533215) |
 | [诺基亚3310重设计对比](https://x.com/AIMind_Ai/status/2117595286109315107) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2117595286109315107) |
 | [自动作曲应用](https://x.com/Awed_Urshy/status/2122161392828727738) | Hydrogen | — | [@Awed_Urshy](https://x.com/Awed_Urshy) | — |
 | [元素生物精灵图鉴应用](https://x.com/devteamdrew/status/2125683230917484707) | Gemini 4 | — | [@devteamdrew](https://x.com/devteamdrew) | — |
 | [CSS 3D 虚拟美术馆漫游](https://x.com/MiaAI_lab/status/2110385278246654052) | Argon | Claude | [@MiaAI_lab](https://x.com/MiaAI_lab) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2110385278246654052) |
+| [交互式桌面悬浮工具](https://x.com/Natadec11606572/status/2126670631014199513) | Gemini 4 | — | [@Natadec11606572](https://x.com/Natadec11606572) | — |
 | [Pi 智能体架构交互式可视化网页](https://x.com/chasen_liao/status/2124352577852821919) | Gemini 4 | — | [@chasen_liao](https://x.com/chasen_liao) | — |
 | [类异星工厂风格的智能体工作画布](https://x.com/TheCoderBtw/status/2125272904233525667) | Gemini 4 | Claude | [@TheCoderBtw](https://x.com/TheCoderBtw) | — |
 | [使用与不使用设计技能的落地页对比](https://x.com/blueemi99/status/2125330110806888928) | Gemini 4 | Claude | [@blueemi99](https://x.com/blueemi99) | — |
+| [运动动作分析与视频叠加 HUD](https://x.com/bynia_m/status/2126684564907003995) | Gemini 4 | Claude | [@bynia_m](https://x.com/bynia_m) | — |
 | [双模型构建耗时对比](https://x.com/Dav338876/status/2123811456525459754) | Gemini 4 | GPT | [@Dav338876](https://x.com/Dav338876) | — |
 | [网页界面元素设计演示](https://x.com/csaba_kissi/status/2123727410642427904) | Gemini 4 | — | [@csaba_kissi](https://x.com/csaba_kissi) | — |
 | [双模型构建耗时与成本对比](https://x.com/ZryMiller/status/2123921248191479993) | Gemini 4 | Claude | [@ZryMiller](https://x.com/ZryMiller) | — |

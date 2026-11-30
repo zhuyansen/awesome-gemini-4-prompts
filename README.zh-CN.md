@@ -2,33 +2,33 @@
 
 [English](README.md) | 简体中文
 
-X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写代码**做出来的作品：3D 场景、物理与材质模拟、机械剖面、游戏、网页和 SVG。共 **314** 个，原帖播放都过 5,000，合计 17,495,597 次播放；其中 **207** 个是和 Claude、GPT 等模型的同题对比，**71** 个附作者公开的提示词（27 条完整提示词）。每天自动更新（最近一次：2026-11-29）。
+X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写代码**做出来的作品：3D 场景、物理与材质模拟、机械剖面、游戏、网页和 SVG。共 **327** 个，原帖播放都过 5,000，合计 18,277,528 次播放；其中 **210** 个是和 Claude、GPT 等模型的同题对比，**76** 个附作者公开的提示词（29 条完整提示词）。每天自动更新（最近一次：2026-11-30）。
 
 在线浏览（视频直接播放、提示词一键复制、按版本和对比对象筛选）：**[jasonzhu.ai/zh/prompts/gemini-4](https://jasonzhu.ai/zh/prompts/gemini-4)**
 
 <table>
   <tr>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2110131790136401989"><img src="https://pbs.twimg.com/amplify_video_thumb/2110131742086500352/img/g1OYPRpR370-gIrm.jpg" width="200" alt="软糖熊软体物理场景"></a><br><sub>软糖熊软体物理场景</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2126656628292505653"><img src="https://pbs.twimg.com/amplify_video_thumb/2126656075533524992/img/P-P6vuyAddlpcvVF.jpg" width="200" alt="交互式 ASCII 肖像特效网页"></a><br><sub>交互式 ASCII 肖像特效网页</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2110065587279798719"><img src="https://pbs.twimg.com/amplify_video_thumb/2110065442639228928/img/4e4zETqvMxZMmGnU.jpg" width="200" alt="电动机动画模型对比"></a><br><sub>电动机动画模型对比</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2110136719827747181"><img src="https://pbs.twimg.com/amplify_video_thumb/2110136618275233792/img/1zIXiXzSRLDCwIIm.jpg" width="200" alt="瓶中船体素场景"></a><br><sub>瓶中船体素场景</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2117276551247278264"><img src="https://pbs.twimg.com/amplify_video_thumb/2117276182257553408/img/GidNEbWi_hca4iM_.jpg" width="200" alt="巨型机器人动画场景模型对比"></a><br><sub>巨型机器人动画场景模型对比</sub></td>
   </tr>
   <tr>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2117276551247278264"><img src="https://pbs.twimg.com/amplify_video_thumb/2117276182257553408/img/GidNEbWi_hca4iM_.jpg" width="200" alt="巨型机器人动画场景模型对比"></a><br><sub>巨型机器人动画场景模型对比</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2116606788241969445"><img src="https://pbs.twimg.com/amplify_video_thumb/2116604145687818240/img/LRu0KWixYUeTJFXD.jpg" width="200" alt="星形发动机动画模型对比"></a><br><sub>星形发动机动画模型对比</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2110442447495127067"><img src="https://pbs.twimg.com/amplify_video_thumb/2110442137024131072/img/d8juT3iFpz9ALThF.jpg" width="200" alt="Gemini 4 Argon与Opus 5.5同任务对比测试"></a><br><sub>Gemini 4 Argon与Opus 5.5同任务对比测试</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2122221106304352257"><img src="https://pbs.twimg.com/amplify_video_thumb/2122218654523887617/img/fiXKOEozYPu62OdX.jpg" width="200" alt="电动机原理剖面动画"></a><br><sub>电动机原理剖面动画</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2111501344750059978"><img src="https://pbs.twimg.com/amplify_video_thumb/2111501172259401728/img/ie1WUG426dYfuoTw.jpg" width="200" alt="3D西瓜毛发渲染对比"></a><br><sub>3D西瓜毛发渲染对比</sub></td>
   </tr>
 </table>
 
-[3D 场景](#3d-场景)（128） · [物理与材质](#物理与材质)（26） · [机械原理](#机械原理)（20） · [游戏](#游戏)（23） · [模拟系统](#模拟系统)（10） · [网页与界面](#网页与界面)（35） · [SVG 绘图](#svg-绘图)（17） · [动画短片](#动画短片)（55）
+[3D 场景](#3d-场景)（130） · [物理与材质](#物理与材质)（26） · [机械原理](#机械原理)（20） · [游戏](#游戏)（24） · [模拟系统](#模拟系统)（11） · [网页与界面](#网页与界面)（40） · [SVG 绘图](#svg-绘图)（17） · [动画短片](#动画短片)（59）
 
-- **版本**（一个帖子写了几个版本就各算一次）：Gemini 4 127 · Argon 111 · Carbon 55 · Hydrogen 31 · Krypton 10 · Pro 4
-- **同题对比的对象**：Claude 185 · GPT 86 · DeepSeek 15 · Grok 11 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
+- **版本**（一个帖子写了几个版本就各算一次）：Gemini 4 138 · Argon 111 · Carbon 57 · Hydrogen 32 · Krypton 10 · Pro 4
+- **同题对比的对象**：Claude 188 · GPT 86 · DeepSeek 15 · Grok 11 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
 
 ## 3D 场景
 
-128 个作品 · [完整清单](cases/scene3d.zh-CN.md)
+130 个作品 · [完整清单](cases/scene3d.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 游戏
 
-23 个作品 · [完整清单](cases/game.zh-CN.md)
+24 个作品 · [完整清单](cases/game.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -88,33 +88,33 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 模拟系统
 
-10 个作品 · [完整清单](cases/sim.zh-CN.md)
+11 个作品 · [完整清单](cases/sim.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [交通模拟模型成本对比](https://x.com/kinderlayer/status/2110405479658631361) | Argon | Claude, GPT, Kimi | [@kinderlayer](https://x.com/kinderlayer) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110405479658631361) |
+| [海底光缆中断流量模拟](https://x.com/uixninja/status/2126764139125121102) | Gemini 4 | — | [@uixninja](https://x.com/uixninja) | — |
 | [核打击城市模拟对比](https://x.com/RafaCrackYT/status/2113418364353912861) | Argon | Claude, DeepSeek, MiniMax | [@RafaCrackYT](https://x.com/RafaCrackYT) | — |
 | [旧金山水文模型](https://x.com/DanielleFong/status/2125051736406770029) | Gemini 4 | — | [@DanielleFong](https://x.com/DanielleFong) | — |
 | [交互式系统可视化](https://x.com/alexanderchen/status/2125022994263392260) | Gemini 4 | — | [@alexanderchen](https://x.com/alexanderchen) | — |
 | [芯片厂模拟策略场景对比](https://x.com/anxuanng/status/2112583451958538598) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
 | [实时空中交通管制对比](https://x.com/anxuanng/status/2112249972850917704) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
 | [实时 3D 卫星轨道追踪器](https://x.com/DynamicWebPaige/status/2124698835801031129) | Gemini 4 | — | [@DynamicWebPaige](https://x.com/DynamicWebPaige) | — |
-| [航班中断地图](https://x.com/SidraMiconi/status/2122766829550764271) | Hydrogen | — | [@SidraMiconi](https://x.com/SidraMiconi) | — |
 
 ## 网页与界面
 
-35 个作品 · [完整清单](cases/ui.zh-CN.md)
+40 个作品 · [完整清单](cases/ui.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
+| [交互式 ASCII 肖像特效网页](https://x.com/sonuv_dev/status/2126656628292505653) | Gemini 4 | — | [@sonuv_dev](https://x.com/sonuv_dev) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2126656628292505653) |
 | [多洛米蒂高山野花网页长文](https://x.com/_philschmid/status/2125206633722601572) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2125206633722601572) |
 | [复古操作系统重制对比](https://x.com/AIMind_Ai/status/2116908645845741618) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2116908645845741618) |
+| [多洛米蒂山脉高山野花图文网页随笔](https://x.com/xueyu1125/status/2126688791985533215) | Gemini 4 | — | [@xueyu1125](https://x.com/xueyu1125) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2126688791985533215) |
 | [诺基亚3310重设计对比](https://x.com/AIMind_Ai/status/2117595286109315107) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2117595286109315107) |
 | [CSS 3D 虚拟美术馆漫游](https://x.com/MiaAI_lab/status/2110385278246654052) | Argon | Claude | [@MiaAI_lab](https://x.com/MiaAI_lab) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2110385278246654052) |
 | [带动画微交互的 HTML 测试落地页](https://x.com/niachito/status/2124558621782495548) | Gemini 4 | — | [@niachito](https://x.com/niachito) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124558621782495548) |
 | [闹鬼房屋网站对比](https://x.com/keydol123/status/2116556350130163783) | Carbon | Claude | [@keydol123](https://x.com/keydol123) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2116556350130163783) |
-| [前端页面复刻对比](https://x.com/fiapp_pro/status/2122014257667846338) | Hydrogen | GPT | [@fiapp_pro](https://x.com/fiapp_pro) | — |
-| [AI 制作的界面对比](https://x.com/lengs4189/status/2122349952403927401) | Carbon | GPT | [@lengs4189](https://x.com/lengs4189) | — |
 
 ## SVG 绘图
 
@@ -133,7 +133,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 动画短片
 
-55 个作品 · [完整清单](cases/motion.zh-CN.md)
+59 个作品 · [完整清单](cases/motion.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -141,14 +141,14 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 | [纯代码驱动的歌唱 ASCII 字符动画](https://x.com/chetaslua/status/2124460788501106722) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124460788501106722) |
 | [Claude与Gemini互怼对比](https://x.com/whydeso/status/2110649723497394405) | Argon | Claude | [@whydeso](https://x.com/whydeso) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110649723497394405) |
 | [丧尸手生成效果对比](https://x.com/noclipepe/status/2116445289468850366) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2116445289468850366) |
+| [相机镜头宣传短片](https://x.com/karankendre/status/2126591745131786427) | Carbon / Hydrogen | — | [@karankendre](https://x.com/karankendre) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2126591745131786427) |
 | [64KB 单文件代码生成画面与音乐](https://x.com/Avenoxai/status/2123782371505999968) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2123782371505999968) |
+| [代码驱动的 20 秒产品发布短片](https://x.com/shmidtqq/status/2126744146434269381) | Gemini 4 | — | [@shmidtqq](https://x.com/shmidtqq) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2126744146434269381) |
 | [编程生成的《The Current Thing》音乐视频](https://x.com/anabology/status/2124322570652528876) | Gemini 4 | — | [@anabology](https://x.com/anabology) | — |
-| [日式恐怖夜间末班车短片](https://x.com/teddyaisi/status/2126184852148138338) | Gemini 4 | Claude, GPT | [@teddyaisi](https://x.com/teddyaisi) | — |
-| [多模型视频生成对比](https://x.com/EnvolDev/status/2111175666398048620) | Argon | Claude, GPT | [@EnvolDev](https://x.com/EnvolDev) | — |
 
 ## 收录标准
 
-- 创作者本人的原帖，视频或图片是原帖自带的，原帖播放不低于 5,000（快照 2026-11-29）。
+- 创作者本人的原帖，视频或图片是原帖自带的，原帖播放不低于 5,000（快照 2026-11-30）。
 - 作者自己写的正文说用了 Gemini 4，只在引用别人帖子里提到的不算。只收 Gemini 4 写代码做出来的东西；Nano Banana、Imagen、Veo 直接出的图和视频不收。同题对比照收。
 - 版本按作者的写法标注。**模型归属以作者自述为准，没有逐条复现。**
 - 提示词只收作者本人公开的：原帖正文、作者自己的回复、回复里的截图、作者给的链接，原文照录。没公开提示词的作品照常收录，提示词一栏留空。

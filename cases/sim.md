@@ -1,9 +1,10 @@
 # Simulations
 
-10 works, 1 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+11 works, 1 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
+| [Subsea cable outage traffic simulation](https://x.com/uixninja/status/2126764139125121102) | Gemini 4 | — | [@uixninja](https://x.com/uixninja) | — |
 | [Nuclear strike simulation comparison](https://x.com/RafaCrackYT/status/2113418364353912861) | Argon | Claude, DeepSeek, MiniMax | [@RafaCrackYT](https://x.com/RafaCrackYT) | — |
 | [San Francisco hydrological model](https://x.com/DanielleFong/status/2125051736406770029) | Gemini 4 | — | [@DanielleFong](https://x.com/DanielleFong) | — |
 | [Interactive systems visualization](https://x.com/alexanderchen/status/2125022994263392260) | Gemini 4 | — | [@alexanderchen](https://x.com/alexanderchen) | — |
