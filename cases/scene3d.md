@@ -1,13 +1,15 @@
 # 3D scenes
 
-130 works, 38 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+138 works, 39 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
+| [Visual coding task comparison](https://x.com/Nexoxh/status/2126961099807363551) | Argon | Claude | [@Nexoxh](https://x.com/Nexoxh) | — |
 | [Gaussian splat meadow sunrise with butterfly](https://x.com/sonuv_dev/status/2124784458528420031) | Gemini 4 | — | [@sonuv_dev](https://x.com/sonuv_dev) | — |
 | [3D generation comparison against Gemini 4 Carbon](https://x.com/Mr_Salio/status/2115538112004673599) | Carbon | Claude | [@Mr_Salio](https://x.com/Mr_Salio) | — |
 | [Seaplane landing over Bora Bora in 3D](https://x.com/eliadele/status/2123878763624857693) | Gemini 4 | Claude, GPT | [@eliadele](https://x.com/eliadele) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123878763624857693) |
 | [Voxel ship in a bottle](https://x.com/vib3coded/status/2110136719827747181) | Argon | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110136719827747181) |
+| [Stylized 3D character built from a reference](https://x.com/Lumitri_x/status/2127435702652588131) | Gemini 4 | Claude | [@Lumitri_x](https://x.com/Lumitri_x) | — |
 | [Rainy night Kyoto alley 3D scene](https://x.com/mizugame_22/status/2123756243827486822) | Gemini 4 | Claude, GPT | [@mizugame_22](https://x.com/mizugame_22) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123756243827486822) |
 | [3D whale breaching scene model comparison](https://x.com/Bhavani_00007/status/2110078803297055212) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110078803297055212) |
 | [Interactive neon rain scene from a single image](https://x.com/ai_for_success/status/2123467103110078747) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
@@ -22,6 +24,7 @@
 | [Eiffel Tower build compared across models](https://x.com/AIMind_Ai/status/2111058514311336244) | Argon | Claude | [@AIMind_Ai](https://x.com/AIMind_Ai) | — |
 | [Opus 5.5 vs Gemini 4 vs GPT 6 comparison](https://x.com/AdityaJhajhar12/status/2110223026549850196) | Argon | Claude, GPT | [@AdityaJhajhar12](https://x.com/AdityaJhajhar12) | — |
 | [Gemini 4 Argon vs Opus 5.5 same-prompt test](https://x.com/Adidotdev/status/2110047989280670072) | Argon | Claude | [@Adidotdev](https://x.com/Adidotdev) | — |
+| [Tutankhamun's mask 3D model in Blender](https://x.com/0xRhinoX/status/2127113254552113269) | Gemini 4 | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [Sprite stacking 3D animation](https://x.com/_ryu15_/status/2124849481351069716) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
 | [Three.js rendering test](https://x.com/AI_Screening/status/2123164032882659819) | Carbon | Claude | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [Gemini 4 Argon vs Opus 5.5 task comparison](https://x.com/Haleeeemahh/status/2110442447495127067) | Argon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110442447495127067) |
@@ -30,9 +33,10 @@
 | [3D voxel sports car assembly animation](https://x.com/atomic_chat_hq/status/2110145714659664275) | Argon | Claude | [@atomic_chat_hq](https://x.com/atomic_chat_hq) | — |
 | [Side-by-side model output comparison](https://x.com/Haleeeemahh/status/2115819373973708975) | Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [Huge haunted vampire cathedral](https://x.com/jan_volad/status/2123205954649100424) | Gemini 4 | GPT | [@jan_volad](https://x.com/jan_volad) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123205954649100424) |
-| [Alpine Gold visual scene](https://x.com/EnvolDev/status/2122432152340209964) | Argon | Claude, GPT, Qwen | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Side-by-side model output comparison](https://x.com/xKaka1456/status/2121623349386477877) | Krypton | Claude | [@xKaka1456](https://x.com/xKaka1456) | — |
+| [Alpine Gold visual scene](https://x.com/EnvolDev/status/2122432152340209964) | Argon | Claude, GPT, Qwen | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Bluetooth electric toothbrush circuit design](https://x.com/seveibar/status/2123229845274653112) | Gemini 4 | Claude, GPT | [@seveibar](https://x.com/seveibar) | — |
+| [3D train model at dusk](https://x.com/AiNamanari33743/status/2127356821560250475) | Gemini 4 | Claude | [@AiNamanari33743](https://x.com/AiNamanari33743) | — |
 | [Code-built 3D renders](https://x.com/ivanainai/status/2123507543544680797) | Gemini 4 | Claude, GPT | [@ivanainai](https://x.com/ivanainai) | — |
 | [Interactive 3D human eye and vision model](https://x.com/thebuggeddev/status/2124508873897726028) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [Frontier model matchup](https://x.com/RoundtableSpace/status/2116383410335907989) | Carbon | Claude, GPT | [@RoundtableSpace](https://x.com/RoundtableSpace) | — |
@@ -40,6 +44,7 @@
 | [Pelican riding a bicycle side-by-side](https://x.com/leo114119/status/2116652334734332212) | Carbon | Claude | [@leo114119](https://x.com/leo114119) | — |
 | [Crocodile rising out of the dark](https://x.com/kinderlayer/status/2123010696602391001) | Carbon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [Artistic butterflies](https://x.com/thtbee_/status/2123259795172212871) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
+| [Layered shell-textured moss on rocks](https://x.com/KanaWorks_AI/status/2126986788841701500) | Carbon | — | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
 | [Three.js model comparison](https://x.com/AI_Screening/status/2115849659797373038) | Argon | Claude | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [Night train build comparison](https://x.com/EnvolDev/status/2110408289007604165) | Argon | Claude, GPT | [@EnvolDev](https://x.com/EnvolDev) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110408289007604165) |
 | [Convenience store on a rainy night](https://x.com/Super_Nius/status/2123169627815698522) | Gemini 4 | GPT | [@Super_Nius](https://x.com/Super_Nius) | — |
@@ -55,6 +60,7 @@
 | [3D robotic hand modeling and animation](https://x.com/AmirMushich/status/2125635764029370722) | Gemini 4 | Claude, GPT | [@AmirMushich](https://x.com/AmirMushich) | — |
 | [Elephant sculpted from ice](https://x.com/kinderlayer/status/2122290663643353165) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2122290663643353165) |
 | [Airplane taking off at night](https://x.com/SamgreyAi/status/2123898746329071698) | Gemini 4 | Claude, GPT | [@SamgreyAi](https://x.com/SamgreyAi) | — |
+| [Dark-fantasy clawed gauntlet in Blender](https://x.com/maxt3chno/status/2127361564760211490) | Gemini 4 | — | [@maxt3chno](https://x.com/maxt3chno) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2127361564760211490) |
 | [Emerald panther emerging in palace](https://x.com/kinderlayer/status/2125605969799365018) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [1650 plague doctor mask 3D model](https://x.com/0xOrionVega/status/2126387773015810285) | Gemini 4 | Claude | [@0xOrionVega](https://x.com/0xOrionVega) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2126387773015810285) |
 | [Alpine mountain 3D film](https://x.com/EnvolDev/status/2124238419140444661) | Argon | Claude, GPT | [@EnvolDev](https://x.com/EnvolDev) | — |
@@ -74,10 +80,10 @@
 | [3D helicopter build side-by-side comparison](https://x.com/LuminaBench/status/2113963313591705768) | Carbon | Claude | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [Three.js test across three models](https://x.com/AI_Screening/status/2113184121883435047) | Carbon | Claude, GPT | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [Multi-model cyberpunk character comparison](https://x.com/gtanczyk/status/2111932183946449162) | Argon | Claude, GPT, Grok, Meta Muse | [@gtanczyk](https://x.com/gtanczyk) | — |
+| [Up house build test across four models](https://x.com/noclipepe/status/2121326233044537688) | Carbon / Hydrogen | Claude | [@noclipepe](https://x.com/noclipepe) | — |
 | [T-rex trying to ride a bicycle](https://x.com/olezhavich/status/2116973463378248107) | Argon / Carbon | Claude, GPT | [@olezhavich](https://x.com/olezhavich) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2116973463378248107) |
 | [Baroque library synchronized walkthrough](https://x.com/teddyaisi/status/2124353151646200097) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124353151646200097) |
 | [Side-by-side model output comparison](https://x.com/Da7_Tech/status/2123712489443713478) | Gemini 4 | Claude, GPT | [@Da7_Tech](https://x.com/Da7_Tech) | — |
-| [Up house build test across four models](https://x.com/noclipepe/status/2121326233044537688) | Carbon / Hydrogen | Claude | [@noclipepe](https://x.com/noclipepe) | — |
 | [Gothic cathedral 3D walkthrough](https://x.com/teddyaisi/status/2123993556419264532) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123993556419264532) |
 | [Norse war-king throne built in Blender](https://x.com/maxt3chno/status/2124625485590327733) | Gemini 4 | Claude | [@maxt3chno](https://x.com/maxt3chno) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2124625485590327733) |
 | [Iterative Three.js 3D visual scene](https://x.com/thtbee_/status/2125628756694106485) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
@@ -93,9 +99,10 @@
 | [Dawn walk through Kyoto Torii path and bamboo grove](https://x.com/teddyaisi/status/2123627618146959641) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2123627618146959641) |
 | [3D film camera collection](https://x.com/trondw/status/2126375249201783194) | Gemini 4 | — | [@trondw](https://x.com/trondw) | — |
 | [3D fighter jet model comparison](https://x.com/higgsfield_ai/status/2110416198085345694) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
+| [Plague doctor 3D model in Blender](https://x.com/Marlenuii/status/2127096953678840159) | Gemini 4 | Claude | [@Marlenuii](https://x.com/Marlenuii) | — |
 | [3D world generation](https://x.com/thebuggeddev/status/2124109788883853698) | Gemini 4 | Claude | [@thebuggeddev](https://x.com/thebuggeddev) | — |
-| [Chibi low-poly base body mesh in Blender](https://x.com/fe_yukichi/status/2124470064422527151) | Gemini 4 | — | [@fe_yukichi](https://x.com/fe_yukichi) | — |
 | [Da Vinci workshop 3D build: Gemini vs Opus](https://x.com/techhalla/status/2110121002332295599) | Argon | Claude | [@techhalla](https://x.com/techhalla) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110121002332295599) |
+| [Chibi low-poly base body mesh in Blender](https://x.com/fe_yukichi/status/2124470064422527151) | Gemini 4 | — | [@fe_yukichi](https://x.com/fe_yukichi) | — |
 | [Single-HTML Three.js 3D showcase](https://x.com/lucian__03/status/2124130234454938102) | Gemini 4 | — | [@lucian__03](https://x.com/lucian__03) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124130234454938102) |
 | [Lighthouse scene built by four models](https://x.com/EnvolDev/status/2112995029337936362) | Argon | Claude, GPT, DeepSeek, MiniMax | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Low-poly 3D Blue Archive Chokmah scene](https://x.com/_ryu15_/status/2125453436590432292) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
@@ -123,14 +130,15 @@
 | [Vehicle build with synthesized engine sound](https://x.com/HarshithLucky3/status/2124205275272097970) | Gemini 4 | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
 | [Same-prompt one-shot model comparison](https://x.com/Haleeeemahh/status/2113243268569870459) | Argon / Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [Castle benchmark 3D scene](https://x.com/nemumusitocha/status/2121848375998063012) | Hydrogen | — | [@nemumusitocha](https://x.com/nemumusitocha) | — |
-| [Same prompt, four models side by side](https://x.com/hsprafrique/status/2112184729307091130) | Argon | Claude, GPT | [@hsprafrique](https://x.com/hsprafrique) | — |
 | [Low-poly Japanese railway station diorama](https://x.com/vib3coded/status/2111965632338292943) | Argon | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2111965632338292943) |
+| [Same prompt, four models side by side](https://x.com/hsprafrique/status/2112184729307091130) | Argon | Claude, GPT | [@hsprafrique](https://x.com/hsprafrique) | — |
 | [3D render comparison Gemini vs Opus](https://x.com/xikhar/status/2110525248257089589) | Argon | Claude | [@xikhar](https://x.com/xikhar) | — |
-| [Victorian glass botanical conservatory walk](https://x.com/teddyaisi/status/2124721602856354005) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124721602856354005) |
 | [Marine lagoon browser scene, model comparison](https://x.com/vib3coded/status/2111888587360792982) | Argon | Claude, GPT | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2111888587360792982) |
+| [Victorian glass botanical conservatory walk](https://x.com/teddyaisi/status/2124721602856354005) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124721602856354005) |
 | [Pelican carrying a miniature world](https://x.com/chetaslua/status/2122357141889777713) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Voxel floating kingdom comparison](https://x.com/marcthecreatorr/status/2120479775764459951) | Carbon | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [3D scene built in Blender via MCP](https://x.com/HarshithLucky3/status/2122297342350995697) | Carbon | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
+| [Interactive 3D historical sailing ship](https://x.com/abhinavflac/status/2127409136543703086) | Carbon | — | [@abhinavflac](https://x.com/abhinavflac) | — |
 | [Eiffel Tower in Three.js](https://x.com/Bhavani_00007/status/2124203254011854973) | Gemini 4 | Claude, GPT | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124203254011854973) |
 | [Model comparison on a shared task](https://x.com/Haleeeemahh/status/2114392673947709526) | Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [Blender 3D modeling piece](https://x.com/SPAC89/status/2122424240641376674) | Hydrogen / Krypton | — | [@SPAC89](https://x.com/SPAC89) | — |

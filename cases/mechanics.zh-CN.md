@@ -1,6 +1,6 @@
 # 机械原理
 
-共 20 个作品，其中 7 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 21 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@
 | [手压泵物理效果对比](https://x.com/kinderlayer/status/2116857033659949157) | Argon | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [星形发动机动画模型对比](https://x.com/olezhavich/status/2116606788241969445) | Argon / Carbon | Claude, GPT | [@olezhavich](https://x.com/olezhavich) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2116606788241969445) |
 | [电动机原理剖面动画](https://x.com/analogalok/status/2122221106304352257) | Hydrogen | Qwen | [@analogalok](https://x.com/analogalok) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2122221106304352257) |
+| [同一提示词生成的四种发动机](https://x.com/kinderlayer/status/2126996434817781889) | Gemini 4 | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2126996434817781889) |
 | [喷气发动机模型](https://x.com/ivanainai/status/2123406931075441111) | Gemini 4 | GPT | [@ivanainai](https://x.com/ivanainai) | — |
 | [V8 发动机拆解演示](https://x.com/ZryMiller/status/2126178640488730692) | Gemini 4 | — | [@ZryMiller](https://x.com/ZryMiller) | — |
 | [3D V12 发动机模型](https://x.com/thtbee_/status/2123843882937155607) | Hydrogen / Krypton | — | [@thtbee_](https://x.com/thtbee_) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2123843882937155607) |

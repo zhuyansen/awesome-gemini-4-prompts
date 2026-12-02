@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **327** works, each with 5,000+ views on the original post (18,277,528 in total); **210** are same-prompt comparisons against Claude, GPT and others, and **76** include the prompt the creator shared (29 full prompts). Updated daily (last update: 2026-11-30).
+What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **347** works, each with 5,000+ views on the original post (19,768,108 in total); **219** are same-prompt comparisons against Claude, GPT and others, and **78** include the prompt the creator shared (30 full prompts). Updated daily (last update: 2026-12-01).
 
 Browse with playable videos, one-click copy and filters by version and rival model: **[jasonzhu.ai/en/prompts/gemini-4](https://jasonzhu.ai/en/prompts/gemini-4)**
 
@@ -21,14 +21,14 @@ Browse with playable videos, one-click copy and filters by version and rival mod
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (130) · [Physics & materials](#physics--materials) (26) · [Machines & cutaways](#machines--cutaways) (20) · [Games](#games) (24) · [Simulations](#simulations) (11) · [Websites & UI](#websites--ui) (40) · [SVG drawings](#svg-drawings) (17) · [Animation](#animation) (59)
+[3D scenes](#3d-scenes) (138) · [Physics & materials](#physics--materials) (26) · [Machines & cutaways](#machines--cutaways) (21) · [Games](#games) (26) · [Simulations](#simulations) (11) · [Websites & UI](#websites--ui) (48) · [SVG drawings](#svg-drawings) (17) · [Animation](#animation) (60)
 
-- **Versions** (a post naming several counts for each): Gemini 4 138 · Argon 111 · Carbon 57 · Hydrogen 32 · Krypton 10 · Pro 4
-- **Compared with**: Claude 188 · GPT 86 · DeepSeek 15 · Grok 11 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
+- **Versions** (a post naming several counts for each): Gemini 4 153 · Argon 113 · Carbon 60 · Hydrogen 33 · Krypton 10 · Pro 4
+- **Compared with**: Claude 196 · GPT 88 · DeepSeek 16 · Grok 12 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
 
 ## 3D scenes
 
-130 works · [full list](cases/scene3d.md)
+138 works · [full list](cases/scene3d.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Machines & cutaways
 
-20 works · [full list](cases/mechanics.md)
+21 works · [full list](cases/mechanics.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -67,13 +67,13 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 | [Armored monster truck engineering simulation](https://x.com/thebuggeddev/status/2125157673448677586) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2125157673448677586) |
 | [Radial engine animation comparison](https://x.com/olezhavich/status/2116606788241969445) | Argon / Carbon | Claude, GPT | [@olezhavich](https://x.com/olezhavich) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2116606788241969445) |
 | [Electric motor cutaway animation](https://x.com/analogalok/status/2122221106304352257) | Hydrogen | Qwen | [@analogalok](https://x.com/analogalok) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2122221106304352257) |
+| [Four engine designs from one prompt](https://x.com/kinderlayer/status/2126996434817781889) | Gemini 4 | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126996434817781889) |
 | [Interactive 3D V12 engine model](https://x.com/thtbee_/status/2123843882937155607) | Hydrogen / Krypton | — | [@thtbee_](https://x.com/thtbee_) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123843882937155607) |
 | [Alpine waterwheel sawmill and trip-hammer forge](https://x.com/ai_for_success/status/2121965512364331497) | Carbon | — | [@ai_for_success](https://x.com/ai_for_success) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2121965512364331497) |
-| [Water pump mechanism built by four models](https://x.com/kinderlayer/status/2113937338938150958) | Argon | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
 
 ## Games
 
-24 works · [full list](cases/game.md)
+26 works · [full list](cases/game.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -103,15 +103,15 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Websites & UI
 
-40 works · [full list](cases/ui.md)
+48 works · [full list](cases/ui.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Interactive 2D canvas ASCII portrait playground](https://x.com/sonuv_dev/status/2126656628292505653) | Gemini 4 | — | [@sonuv_dev](https://x.com/sonuv_dev) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2126656628292505653) |
 | [Dolomites alpine wildflowers web essay](https://x.com/_philschmid/status/2125206633722601572) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2125206633722601572) |
 | [Retro operating system redesign comparison](https://x.com/AIMind_Ai/status/2116908645845741618) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116908645845741618) |
-| [Illustrated web essay on Dolomites wildflowers](https://x.com/xueyu1125/status/2126688791985533215) | Gemini 4 | — | [@xueyu1125](https://x.com/xueyu1125) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126688791985533215) |
 | [Nokia 3310 redesign comparison](https://x.com/AIMind_Ai/status/2117595286109315107) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2117595286109315107) |
+| [Illustrated web essay on Dolomites wildflowers](https://x.com/xueyu1125/status/2126688791985533215) | Gemini 4 | — | [@xueyu1125](https://x.com/xueyu1125) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126688791985533215) |
 | [Galerie Nocturne CSS 3D museum walkthrough](https://x.com/MiaAI_lab/status/2110385278246654052) | Argon | Claude | [@MiaAI_lab](https://x.com/MiaAI_lab) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110385278246654052) |
 | [Animated HTML and CSS test landing page](https://x.com/niachito/status/2124558621782495548) | Gemini 4 | — | [@niachito](https://x.com/niachito) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124558621782495548) |
 | [Haunted house website comparison](https://x.com/keydol123/status/2116556350130163783) | Carbon | Claude | [@keydol123](https://x.com/keydol123) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116556350130163783) |
@@ -133,7 +133,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Animation
 
-59 works · [full list](cases/motion.md)
+60 works · [full list](cases/motion.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -148,7 +148,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## What gets included
 
-- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-11-30).
+- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-12-01).
 - The creator's own text says Gemini 4 made it; a mention only inside a quoted post doesn't count. Only things Gemini 4 built in code are listed; images and clips straight out of Nano Banana, Imagen or Veo are left out. Same-prompt comparisons are included.
 - Versions follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.

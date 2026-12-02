@@ -1,6 +1,6 @@
 # Animation
 
-59 works, 7 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+60 works, 7 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -45,6 +45,7 @@
 | [4K pure 7-bit ASCII Iron Man scene](https://x.com/lyraxana/status/2125671539463078081) | Gemini 4 | — | [@lyraxana](https://x.com/lyraxana) | — |
 | [Animated Gojo domain expansion sketch](https://x.com/notjazii/status/2124917188742242616) | Gemini 4 | — | [@notjazii](https://x.com/notjazii) | — |
 | [News documentary short on Jensen Huang](https://x.com/369Serena/status/2125137350590374110) | Gemini 4 | — | [@369Serena](https://x.com/369Serena) | — |
+| [Colorful train 3D animation](https://x.com/lemomo_ai/status/2126969055055888486) | Gemini 4 | — | [@lemomo_ai](https://x.com/lemomo_ai) | — |
 | [Image-to-3D motion teaser](https://x.com/ai_for_success/status/2124572099750891577) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [Code-built WebGPU audiovisual scene](https://x.com/ivanfioravanti/status/2126538306292720039) | Gemini 4 | — | [@ivanfioravanti](https://x.com/ivanfioravanti) | — |
 | [Ink-style animation storytelling comparison](https://x.com/higgsfield_ai/status/2110436743589876093) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
@@ -54,8 +55,8 @@
 | [Cinematic film for a camera lens](https://x.com/karankendre/status/2126591745131786427) | Carbon / Hydrogen | — | [@karankendre](https://x.com/karankendre) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126591745131786427) |
 | [Promotional video style animation](https://x.com/hernes_vr/status/2123941250797908029) | Gemini 4 | — | [@hernes_vr](https://x.com/hernes_vr) | — |
 | [64KB single-file code demo with generated music](https://x.com/Avenoxai/status/2123782371505999968) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123782371505999968) |
-| [Rhino image comparison: Gemini vs Opus](https://x.com/kinderlayer/status/2112514831362175151) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [Motion graphics model comparison](https://x.com/deweytn/status/2118809236046246316) | Hydrogen | Claude | [@deweytn](https://x.com/deweytn) | — |
+| [Rhino image comparison: Gemini vs Opus](https://x.com/kinderlayer/status/2112514831362175151) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [60-second conceptual promo film](https://x.com/likka_ailive/status/2123978932336881882) | Gemini 4 | DeepSeek | [@likka_ailive](https://x.com/likka_ailive) | — |
 | [Code-driven 20-second product launch film](https://x.com/shmidtqq/status/2126744146434269381) | Gemini 4 | — | [@shmidtqq](https://x.com/shmidtqq) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2126744146434269381) |
 | [Animated puffin hat sequence](https://x.com/vamsibatchuk/status/2121846407950639541) | Hydrogen | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |

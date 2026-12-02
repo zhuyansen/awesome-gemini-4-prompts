@@ -1,6 +1,6 @@
 # Machines & cutaways
 
-20 works, 7 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+21 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -12,6 +12,7 @@
 | [Hand pump physics comparison](https://x.com/kinderlayer/status/2116857033659949157) | Argon | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [Radial engine animation comparison](https://x.com/olezhavich/status/2116606788241969445) | Argon / Carbon | Claude, GPT | [@olezhavich](https://x.com/olezhavich) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2116606788241969445) |
 | [Electric motor cutaway animation](https://x.com/analogalok/status/2122221106304352257) | Hydrogen | Qwen | [@analogalok](https://x.com/analogalok) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2122221106304352257) |
+| [Four engine designs from one prompt](https://x.com/kinderlayer/status/2126996434817781889) | Gemini 4 | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126996434817781889) |
 | [Jet engine model](https://x.com/ivanainai/status/2123406931075441111) | Gemini 4 | GPT | [@ivanainai](https://x.com/ivanainai) | — |
 | [V8 engine teardown](https://x.com/ZryMiller/status/2126178640488730692) | Gemini 4 | — | [@ZryMiller](https://x.com/ZryMiller) | — |
 | [Interactive 3D V12 engine model](https://x.com/thtbee_/status/2123843882937155607) | Hydrogen / Krypton | — | [@thtbee_](https://x.com/thtbee_) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123843882937155607) |
