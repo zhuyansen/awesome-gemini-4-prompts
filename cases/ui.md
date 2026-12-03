@@ -1,10 +1,11 @@
 # Websites & UI
 
-48 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+49 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Interactive 2D canvas ASCII portrait playground](https://x.com/sonuv_dev/status/2126656628292505653) | Gemini 4 | — | [@sonuv_dev](https://x.com/sonuv_dev) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2126656628292505653) |
+| [Interactive fashion runway shopping website](https://x.com/AjeboDanny/status/2127735564656840924) | Gemini 4 | — | [@AjeboDanny](https://x.com/AjeboDanny) | — |
 | [Dolomites alpine wildflowers web essay](https://x.com/_philschmid/status/2125206633722601572) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2125206633722601572) |
 | [Retro operating system redesign comparison](https://x.com/AIMind_Ai/status/2116908645845741618) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116908645845741618) |
 | [Frontend recreation comparison](https://x.com/fiapp_pro/status/2122014257667846338) | Hydrogen | GPT | [@fiapp_pro](https://x.com/fiapp_pro) | — |

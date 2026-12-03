@@ -1,6 +1,6 @@
 # 游戏
 
-共 26 个作品，其中 2 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 31 个作品，其中 2 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -19,14 +19,19 @@
 | [塔防游戏](https://x.com/DeryaTR_/status/2123276863481254210) | Gemini 4 | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [龙珠红绸军同人游戏演示片段](https://x.com/aniketjart/status/2126186809902440836) | Gemini 4 | — | [@aniketjart](https://x.com/aniketjart) | — |
 | [动漫格斗游戏开发对比测试](https://x.com/higgsfield_ai/status/2110449758439723292) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
+| [可玩小游戏原型](https://x.com/PlayAstrocade/status/2127837074363674715) | Gemini 4 | Claude, GPT | [@PlayAstrocade](https://x.com/PlayAstrocade) | — |
 | [体素堆叠帆船游戏](https://x.com/chetaslua/status/2122264764319666388) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [单个 HTML 文件的着色器渲染网页游戏](https://x.com/kevin_t_ngo/status/2125001629850345678) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [赛博朋克游戏开发对比](https://x.com/higgsfield_ai/status/2110417458846916697) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [根据参考视频生成的网页小游戏](https://x.com/thebuggeddev/status/2126560362988527728) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
+| [带转场效果的 3D 汽车驾驶场景](https://x.com/thtbee_/status/2127809818425704522) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [3D 耐力赛车游戏](https://x.com/vamsibatchuk/status/2124254359831691388) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [GTA 风格开放世界城市游戏](https://x.com/ivanainai/status/2124273127614017837) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |
 | [Minecraft房屋与羊驼搭建对比](https://x.com/nik_akki/status/2110807768550764628) | Argon | Claude | [@nik_akki](https://x.com/nik_akki) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2110807768550764628) |
+| [双浏览器窗口 Chrome 恐龙改版游戏](https://x.com/LOOKMOM/status/2127839456808071490) | Gemini 4 | — | [@LOOKMOM](https://x.com/LOOKMOM) | — |
+| [本土风情的牧场物语风格农场游戏](https://x.com/pensiunanpemuda/status/2127604554539905401) | Gemini 4 | Claude | [@pensiunanpemuda](https://x.com/pensiunanpemuda) | — |
 | [ASCII 字符版我的世界](https://x.com/chetaslua/status/2127145676379500950) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Three.js 动作游戏特效演示片段](https://x.com/majidmanzarpour/status/2127380436171035107) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [Unity 机甲动作连招原型](https://x.com/ShadeLurk/status/2124017427914911930) | Carbon | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
+| [受 GTA 启发的浏览器开放世界游戏](https://x.com/btn0s/status/2127595681909186616) | Gemini 4 | — | [@btn0s](https://x.com/btn0s) | — |
 | [二维沙盒村庄游戏](https://x.com/marcthecreatorr/status/2122266495216459841) | Hydrogen | Qwen | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |

@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **347** works, each with 5,000+ views on the original post (19,768,108 in total); **219** are same-prompt comparisons against Claude, GPT and others, and **78** include the prompt the creator shared (30 full prompts). Updated daily (last update: 2026-12-01).
+What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **357** works, each with 5,000+ views on the original post (20,680,341 in total); **223** are same-prompt comparisons against Claude, GPT and others, and **78** include the prompt the creator shared (30 full prompts). Updated daily (last update: 2026-12-03).
 
 Browse with playable videos, one-click copy and filters by version and rival model: **[jasonzhu.ai/en/prompts/gemini-4](https://jasonzhu.ai/en/prompts/gemini-4)**
 
@@ -21,14 +21,14 @@ Browse with playable videos, one-click copy and filters by version and rival mod
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (138) · [Physics & materials](#physics--materials) (26) · [Machines & cutaways](#machines--cutaways) (21) · [Games](#games) (26) · [Simulations](#simulations) (11) · [Websites & UI](#websites--ui) (48) · [SVG drawings](#svg-drawings) (17) · [Animation](#animation) (60)
+[3D scenes](#3d-scenes) (139) · [Physics & materials](#physics--materials) (26) · [Machines & cutaways](#machines--cutaways) (22) · [Games](#games) (31) · [Simulations](#simulations) (11) · [Websites & UI](#websites--ui) (49) · [SVG drawings](#svg-drawings) (17) · [Animation](#animation) (62)
 
-- **Versions** (a post naming several counts for each): Gemini 4 153 · Argon 113 · Carbon 60 · Hydrogen 33 · Krypton 10 · Pro 4
-- **Compared with**: Claude 196 · GPT 88 · DeepSeek 16 · Grok 12 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
+- **Versions** (a post naming several counts for each): Gemini 4 163 · Argon 113 · Carbon 60 · Hydrogen 33 · Krypton 10 · Pro 4
+- **Compared with**: Claude 200 · GPT 90 · DeepSeek 16 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
 
 ## 3D scenes
 
-138 works · [full list](cases/scene3d.md)
+139 works · [full list](cases/scene3d.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Machines & cutaways
 
-21 works · [full list](cases/mechanics.md)
+22 works · [full list](cases/mechanics.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Games
 
-26 works · [full list](cases/game.md)
+31 works · [full list](cases/game.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -103,7 +103,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Websites & UI
 
-48 works · [full list](cases/ui.md)
+49 works · [full list](cases/ui.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -133,7 +133,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Animation
 
-60 works · [full list](cases/motion.md)
+62 works · [full list](cases/motion.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -148,7 +148,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## What gets included
 
-- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-12-01).
+- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-12-02).
 - The creator's own text says Gemini 4 made it; a mention only inside a quoted post doesn't count. Only things Gemini 4 built in code are listed; images and clips straight out of Nano Banana, Imagen or Veo are left out. Same-prompt comparisons are included.
 - Versions follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.

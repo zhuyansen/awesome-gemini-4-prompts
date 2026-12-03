@@ -1,6 +1,6 @@
 # 动画短片
 
-共 60 个作品，其中 7 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 62 个作品，其中 7 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@
 | [代码生成的自我介绍动态图形](https://x.com/chetaslua/status/2123219124260315301) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [骑自行车的鹈鹕动画](https://x.com/chetaslua/status/2121885449509851415) | Carbon / Hydrogen | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [纯代码驱动的歌唱 ASCII 字符动画](https://x.com/chetaslua/status/2124460788501106722) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124460788501106722) |
+| [纯代码生成视频效果对比](https://x.com/SUOHA_AI/status/2127671743905231056) | Gemini 4 | Claude | [@SUOHA_AI](https://x.com/SUOHA_AI) | — |
 | [鹈鹕主题产品动态设计](https://x.com/chetaslua/status/2123184113561817370) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [ASCII 字符画骑自行车的鹈鹕](https://x.com/chetaslua/status/2123831991061840145) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [四模型动画效果对比](https://x.com/higgsfield_ai/status/2111526194248286413) | Argon | Claude, GPT, DeepSeek | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
@@ -51,6 +52,7 @@
 | [水墨风格叙事动画对比](https://x.com/higgsfield_ai/status/2110436743589876093) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [基于录音生成的动态图形短视频](https://x.com/Avenoxai/status/2124525907113361657) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | — |
 | [火柴人战斗动画序列](https://x.com/chetaslua/status/2123720700670398680) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
+| [《疯狂山脉》动态漫剧](https://x.com/op7418/status/2127721859643003234) | Gemini 4 | — | [@op7418](https://x.com/op7418) | — |
 | [单次生成发布宣传动画序列](https://x.com/liu8in/status/2123948163539329148) | Gemini 4 | Claude | [@liu8in](https://x.com/liu8in) | — |
 | [相机镜头宣传短片](https://x.com/karankendre/status/2126591745131786427) | Carbon / Hydrogen | — | [@karankendre](https://x.com/karankendre) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2126591745131786427) |
 | [宣传片风格动画](https://x.com/hernes_vr/status/2123941250797908029) | Gemini 4 | — | [@hernes_vr](https://x.com/hernes_vr) | — |

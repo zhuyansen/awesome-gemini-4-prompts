@@ -1,10 +1,11 @@
 # 网页与界面
 
-共 48 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 49 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [交互式 ASCII 肖像特效网页](https://x.com/sonuv_dev/status/2126656628292505653) | Gemini 4 | — | [@sonuv_dev](https://x.com/sonuv_dev) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2126656628292505653) |
+| [交互式时装秀购物网站](https://x.com/AjeboDanny/status/2127735564656840924) | Gemini 4 | — | [@AjeboDanny](https://x.com/AjeboDanny) | — |
 | [多洛米蒂高山野花网页长文](https://x.com/_philschmid/status/2125206633722601572) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2125206633722601572) |
 | [复古操作系统重制对比](https://x.com/AIMind_Ai/status/2116908645845741618) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2116908645845741618) |
 | [前端页面复刻对比](https://x.com/fiapp_pro/status/2122014257667846338) | Hydrogen | GPT | [@fiapp_pro](https://x.com/fiapp_pro) | — |

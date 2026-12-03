@@ -1,6 +1,6 @@
 # Animation
 
-60 works, 7 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+62 works, 7 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@
 | [Code-driven self-introduction motion graphics](https://x.com/chetaslua/status/2123219124260315301) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Pelican riding a bicycle animation](https://x.com/chetaslua/status/2121885449509851415) | Carbon / Hydrogen | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Singing ASCII art animation in pure code](https://x.com/chetaslua/status/2124460788501106722) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124460788501106722) |
+| [Pure-code video generation comparison](https://x.com/SUOHA_AI/status/2127671743905231056) | Gemini 4 | Claude | [@SUOHA_AI](https://x.com/SUOHA_AI) | — |
 | [Motion design for a pelican product](https://x.com/chetaslua/status/2123184113561817370) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [ASCII pelican riding a bicycle](https://x.com/chetaslua/status/2123831991061840145) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Four-model animation benchmark](https://x.com/higgsfield_ai/status/2111526194248286413) | Argon | Claude, GPT, DeepSeek | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
@@ -51,6 +52,7 @@
 | [Ink-style animation storytelling comparison](https://x.com/higgsfield_ai/status/2110436743589876093) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Motion graphics Reels from audio recording](https://x.com/Avenoxai/status/2124525907113361657) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | — |
 | [Stickman war fight sequence](https://x.com/chetaslua/status/2123720700670398680) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
+| [At the Mountains of Madness motion comic](https://x.com/op7418/status/2127721859643003234) | Gemini 4 | — | [@op7418](https://x.com/op7418) | — |
 | [One-shot model debut motion sequence](https://x.com/liu8in/status/2123948163539329148) | Gemini 4 | Claude | [@liu8in](https://x.com/liu8in) | — |
 | [Cinematic film for a camera lens](https://x.com/karankendre/status/2126591745131786427) | Carbon / Hydrogen | — | [@karankendre](https://x.com/karankendre) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126591745131786427) |
 | [Promotional video style animation](https://x.com/hernes_vr/status/2123941250797908029) | Gemini 4 | — | [@hernes_vr](https://x.com/hernes_vr) | — |

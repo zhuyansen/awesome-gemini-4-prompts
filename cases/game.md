@@ -1,6 +1,6 @@
 # Games
 
-26 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+31 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -19,14 +19,19 @@
 | [Tower defense game](https://x.com/DeryaTR_/status/2123276863481254210) | Gemini 4 | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [Dragon Ball Red Ribbon fan game clip](https://x.com/aniketjart/status/2126186809902440836) | Gemini 4 | — | [@aniketjart](https://x.com/aniketjart) | — |
 | [Anime combat game dev comparison](https://x.com/higgsfield_ai/status/2110449758439723292) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
+| [Interactive game prototype](https://x.com/PlayAstrocade/status/2127837074363674715) | Gemini 4 | Claude, GPT | [@PlayAstrocade](https://x.com/PlayAstrocade) | — |
 | [Voxel-stacked sailing game](https://x.com/chetaslua/status/2122264764319666388) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Shader-rendered browser game in one HTML file](https://x.com/kevin_t_ngo/status/2125001629850345678) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [Cyberpunk game dev comparison](https://x.com/higgsfield_ai/status/2110417458846916697) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Playable web game generated from video](https://x.com/thebuggeddev/status/2126560362988527728) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
+| [Interactive 3D car driving scene with transitions](https://x.com/thtbee_/status/2127809818425704522) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [3D endurance racing game](https://x.com/vamsibatchuk/status/2124254359831691388) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [GTA-style open-world city game](https://x.com/ivanainai/status/2124273127614017837) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |
 | [Minecraft house and llama build comparison](https://x.com/nik_akki/status/2110807768550764628) | Argon | Claude | [@nik_akki](https://x.com/nik_akki) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110807768550764628) |
+| [Chrome Dino remix across two browser windows](https://x.com/LOOKMOM/status/2127839456808071490) | Gemini 4 | — | [@LOOKMOM](https://x.com/LOOKMOM) | — |
+| [Harvest Moon style farming game with local flavor](https://x.com/pensiunanpemuda/status/2127604554539905401) | Gemini 4 | Claude | [@pensiunanpemuda](https://x.com/pensiunanpemuda) | — |
 | [Minecraft rendered in ASCII](https://x.com/chetaslua/status/2127145676379500950) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Three.js action game vertical slice with VFX](https://x.com/majidmanzarpour/status/2127380436171035107) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [Mecha action combat prototype in Unity](https://x.com/ShadeLurk/status/2124017427914911930) | Carbon | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
+| [Browser open-world game inspired by GTA](https://x.com/btn0s/status/2127595681909186616) | Gemini 4 | — | [@btn0s](https://x.com/btn0s) | — |
 | [2D sandbox village game](https://x.com/marcthecreatorr/status/2122266495216459841) | Hydrogen | Qwen | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |

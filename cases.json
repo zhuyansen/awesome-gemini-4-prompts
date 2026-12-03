@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-01T17:28:30.765Z",
- "updated_at": "2026-12-01T17:33:39.274Z",
+ "stats_checked_at": "2026-12-02T22:54:17.106Z",
+ "updated_at": "2026-12-03T01:18:14.963Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -269,6 +269,42 @@
    "resources": []
   },
   {
+   "id": "2127735564656840924",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式时装秀购物网站",
+    "en": "Interactive fashion runway shopping website"
+   },
+   "creator": {
+    "handle": "AjeboDanny",
+    "name": "Danny Walter 🧸"
+   },
+   "original_post_url": "https://x.com/AjeboDanny/status/2127735564656840924",
+   "posted_at": "2026-12-01T12:04:24.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 36,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127735380375937024/img/rZVzJOJodv8J7plS.jpg"
+    }
+   ],
+   "views": 414053,
+   "likes": 13191,
+   "bookmarks": 4362,
+   "views_checked_at": "2026-12-02T22:54:17.106Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2125206633722601572",
    "category": "ui",
    "versions": [
@@ -311,6 +347,50 @@
     "length": 113,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2125206633722601572"
    },
+   "resources": []
+  },
+  {
+   "id": "2127729955609936008",
+   "category": "mechanics",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt",
+    "grok"
+   ],
+   "title": {
+    "zh": "双紫叶转子泵输送青色流体",
+    "en": "Rotary lobe pump pushing cyan fluid"
+   },
+   "creator": {
+    "handle": "kinderlayer",
+    "name": "Kinder"
+   },
+   "original_post_url": "https://x.com/kinderlayer/status/2127729955609936008",
+   "posted_at": "2026-12-01T11:42:07.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 1280,
+     "duration_seconds": 13,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127729906721165313/img/Ifzt4KA2KzWh9_z-.jpg"
+    }
+   ],
+   "views": 305495,
+   "likes": 161,
+   "bookmarks": 136,
+   "views_checked_at": "2026-12-02T22:54:17.106Z",
+   "tools_reported": [
+    "Claude Fable 5.2",
+    "GPT-6.2 Astra",
+    "Grok 4.7"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -2789,6 +2869,46 @@
    "views_checked_at": "2026-11-30T13:01:42.614Z",
    "tools_reported": [
     "Gemini 4 Argon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127671743905231056",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "纯代码生成视频效果对比",
+    "en": "Pure-code video generation comparison"
+   },
+   "creator": {
+    "handle": "SUOHA_AI",
+    "name": "梭哈.AI"
+   },
+   "original_post_url": "https://x.com/SUOHA_AI/status/2127671743905231056",
+   "posted_at": "2026-12-01T07:50:48.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 2160,
+     "duration_seconds": 61,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127670365652398080/img/Z8dYG3QqD3-gtffB.jpg"
+    }
+   ],
+   "views": 79274,
+   "likes": 446,
+   "bookmarks": 440,
+   "views_checked_at": "2026-12-02T22:54:17.106Z",
+   "tools_reported": [
+    "Claude Opus 5.5"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -8240,6 +8360,48 @@
    "resources": []
   },
   {
+   "id": "2127837074363674715",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt"
+   ],
+   "title": {
+    "zh": "可玩小游戏原型",
+    "en": "Interactive game prototype"
+   },
+   "creator": {
+    "handle": "PlayAstrocade",
+    "name": "Astrocade"
+   },
+   "original_post_url": "https://x.com/PlayAstrocade/status/2127837074363674715",
+   "posted_at": "2026-12-01T18:47:46.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 12,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127836810621378560/img/8MxQAzsJrQzRRf_1.jpg"
+    }
+   ],
+   "views": 26420,
+   "likes": 239,
+   "bookmarks": 102,
+   "views_checked_at": "2026-12-02T22:54:17.106Z",
+   "tools_reported": [
+    "Claude Opus 5.5",
+    "GPT-6 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2117595286109315107",
    "category": "ui",
    "versions": [
@@ -10786,6 +10948,42 @@
    "resources": []
   },
   {
+   "id": "2127809818425704522",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "带转场效果的 3D 汽车驾驶场景",
+    "en": "Interactive 3D car driving scene with transitions"
+   },
+   "creator": {
+    "handle": "thtbee_",
+    "name": "Bee"
+   },
+   "original_post_url": "https://x.com/thtbee_/status/2127809818425704522",
+   "posted_at": "2026-12-01T16:59:28.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 38,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127806622148005890/img/sy6-m7pzpGhtZ1GK.jpg"
+    }
+   ],
+   "views": 18178,
+   "likes": 392,
+   "bookmarks": 107,
+   "views_checked_at": "2026-12-02T22:54:17.106Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2121694698267976039",
    "category": "svg",
    "versions": [
@@ -10989,6 +11187,45 @@
    "tools_reported": [
     "Three.js",
     "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127721859643003234",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "《疯狂山脉》动态漫剧",
+    "en": "At the Mountains of Madness motion comic"
+   },
+   "creator": {
+    "handle": "op7418",
+    "name": "歸藏(guizang.ai)"
+   },
+   "original_post_url": "https://x.com/op7418/status/2127721859643003234",
+   "posted_at": "2026-12-01T11:09:57.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 347,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127720807006896128/img/HinyeVgRcMFhT_Al.jpg"
+    }
+   ],
+   "views": 17937,
+   "likes": 106,
+   "bookmarks": 138,
+   "views_checked_at": "2026-12-02T22:54:17.106Z",
+   "tools_reported": [
+    "Seed Audio 1.5",
+    "Seedream 5.5"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -12228,6 +12465,45 @@
    "resources": []
   },
   {
+   "id": "2127795005586845900",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "视频录制 3D 工作室",
+    "en": "3D video recording studio"
+   },
+   "creator": {
+    "handle": "ai_for_success",
+    "name": "AshutoshShrivastava"
+   },
+   "original_post_url": "https://x.com/ai_for_success/status/2127795005586845900",
+   "posted_at": "2026-12-01T16:00:36.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 44,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127794044659240960/img/bHvXGSQhV7Tfy0o-.jpg"
+    }
+   ],
+   "views": 13669,
+   "likes": 255,
+   "bookmarks": 242,
+   "views_checked_at": "2026-12-02T22:54:17.106Z",
+   "tools_reported": [
+    "Google Antigravity",
+    "Blender MCP"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2122105333887934810",
    "category": "scene3d",
    "versions": [
@@ -12317,6 +12593,45 @@
    "resources": []
   },
   {
+   "id": "2127839456808071490",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "双浏览器窗口 Chrome 恐龙改版游戏",
+    "en": "Chrome Dino remix across two browser windows"
+   },
+   "creator": {
+    "handle": "LOOKMOM",
+    "name": "lookmom"
+   },
+   "original_post_url": "https://x.com/LOOKMOM/status/2127839456808071490",
+   "posted_at": "2026-12-01T18:57:14.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 33,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127836014186262528/img/gk_TSskZsfLm0Yo4.jpg"
+    }
+   ],
+   "views": 13409,
+   "likes": 228,
+   "bookmarks": 130,
+   "views_checked_at": "2026-12-02T22:54:17.106Z",
+   "tools_reported": [
+    "Canvas 2D",
+    "WebGL2"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124190810900140286",
    "category": "scene3d",
    "versions": [
@@ -12361,6 +12676,55 @@
     "length": 80,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2124190810900140286"
    },
+   "resources": []
+  },
+  {
+   "id": "2127604554539905401",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "本土风情的牧场物语风格农场游戏",
+    "en": "Harvest Moon style farming game with local flavor"
+   },
+   "creator": {
+    "handle": "pensiunanpemuda",
+    "name": "Pemuda Pensiun"
+   },
+   "original_post_url": "https://x.com/pensiunanpemuda/status/2127604554539905401",
+   "posted_at": "2026-12-01T03:23:49.000Z",
+   "language": "in",
+   "media": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 1280,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127604464152727553/img/9LahKvGlgniP5Yjs.jpg"
+    },
+    {
+     "type": "video",
+     "width": 720,
+     "height": 1280,
+     "duration_seconds": 14,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127604523359416320/img/n4PSlLVO_4dYPaOC.jpg"
+    }
+   ],
+   "views": 13178,
+   "likes": 312,
+   "bookmarks": 152,
+   "views_checked_at": "2026-12-02T22:54:17.106Z",
+   "tools_reported": [
+    "Antigravity",
+    "Three.js",
+    "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -13086,6 +13450,42 @@
    "likes": 290,
    "bookmarks": 53,
    "views_checked_at": "2026-11-23T01:34:45.555Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2127595681909186616",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "受 GTA 启发的浏览器开放世界游戏",
+    "en": "Browser open-world game inspired by GTA"
+   },
+   "creator": {
+    "handle": "btn0s",
+    "name": "bt norris"
+   },
+   "original_post_url": "https://x.com/btn0s/status/2127595681909186616",
+   "posted_at": "2026-12-01T02:48:34.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127595279046381568/img/kvWQmPHUZAaO6A_e.jpg"
+    }
+   ],
+   "views": 10620,
+   "likes": 119,
+   "bookmarks": 78,
+   "views_checked_at": "2026-12-02T22:54:17.106Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
