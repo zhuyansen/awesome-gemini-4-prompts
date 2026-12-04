@@ -1,6 +1,6 @@
 # Websites & UI
 
-49 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+51 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [Interactive fashion runway shopping website](https://x.com/AjeboDanny/status/2127735564656840924) | Gemini 4 | — | [@AjeboDanny](https://x.com/AjeboDanny) | — |
 | [Dolomites alpine wildflowers web essay](https://x.com/_philschmid/status/2125206633722601572) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2125206633722601572) |
 | [Retro operating system redesign comparison](https://x.com/AIMind_Ai/status/2116908645845741618) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116908645845741618) |
+| [Visual design showcase](https://x.com/ianneo_ai/status/2128079101349224843) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
 | [Frontend recreation comparison](https://x.com/fiapp_pro/status/2122014257667846338) | Hydrogen | GPT | [@fiapp_pro](https://x.com/fiapp_pro) | — |
 | [AI-built interface comparison](https://x.com/lengs4189/status/2122349952403927401) | Carbon | GPT | [@lengs4189](https://x.com/lengs4189) | — |
 | [Financial terminal UI recreation with live charts](https://x.com/carm1nee/status/2126861887430099262) | Gemini 4 | — | [@carm1nee](https://x.com/carm1nee) | — |
@@ -42,6 +43,7 @@
 | [Side-by-side build time comparison](https://x.com/Dav338876/status/2123811456525459754) | Gemini 4 | GPT | [@Dav338876](https://x.com/Dav338876) | — |
 | [Interactive web UI elements demo](https://x.com/csaba_kissi/status/2123727410642427904) | Gemini 4 | — | [@csaba_kissi](https://x.com/csaba_kissi) | — |
 | [Side-by-side build time and cost comparison](https://x.com/ZryMiller/status/2123921248191479993) | Gemini 4 | Claude | [@ZryMiller](https://x.com/ZryMiller) | — |
+| [Interactive UI design with micro-animations](https://x.com/ianneo_ai/status/2128141346666099153) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
 | [Visual design aesthetic showcase](https://x.com/DDdxx666/status/2123854659513454740) | Gemini 4 | — | [@DDdxx666](https://x.com/DDdxx666) | — |
 | [Animated HTML and CSS test landing page](https://x.com/niachito/status/2124558621782495548) | Gemini 4 | — | [@niachito](https://x.com/niachito) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124558621782495548) |
 | [Browser screenshot feature with SVG export](https://x.com/steren/status/2126896729647981004) | Gemini 4 | — | [@steren](https://x.com/steren) | — |

@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 139 个作品，其中 39 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 141 个作品，其中 39 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@
 | [Opus 5.5对比Gemini 4 Argon灯光效果](https://x.com/anxuanng/status/2110357629159854196) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
 | [灯光效果对比：Gemini 4 Argon对比Claude Haiku 5.5](https://x.com/Da7_Tech/status/2110073840424358377) | Argon | Claude | [@Da7_Tech](https://x.com/Da7_Tech) | — |
 | [体素宝塔：Gemini 4 Argon 与 Opus 5.5 对比](https://x.com/LuminaBench/status/2106156060163620924) | Argon | Claude | [@LuminaBench](https://x.com/LuminaBench) | — |
+| [黄昏电车与广阔背景 3D 场景建模](https://x.com/AiNamanari33743/status/2128232741754097700) | Gemini 4 | — | [@AiNamanari33743](https://x.com/AiNamanari33743) | — |
 | [由二维画作转换的三维鹈鹕](https://x.com/chetaslua/status/2122705177203642485) | Carbon / Hydrogen | Claude | [@chetaslua](https://x.com/chetaslua) | — |
 | [《飞屋环游记》房屋三维场景对比](https://x.com/noclipepe/status/2121890724136227182) | Carbon / Hydrogen / Krypton | — | [@noclipepe](https://x.com/noclipepe) | — |
 | [多模型卡带3D效果测试](https://x.com/ann_nnng/status/2110345498028810390) | Argon | Claude, GPT, Meta Muse | [@ann_nnng](https://x.com/ann_nnng) | — |
@@ -97,6 +98,7 @@
 | [Gemini与GPT、Claude模型对比评测](https://x.com/masahirochaen/status/2110305558100128164) | Argon | Claude, GPT | [@masahirochaen](https://x.com/masahirochaen) | — |
 | [极光雪林中的狼](https://x.com/0xRhinoX/status/2122387800762810870) | Krypton | Claude, DeepSeek | [@0xRhinoX](https://x.com/0xRhinoX) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2122387800762810870) |
 | [雨后清晨京都千本鸟居与竹林漫步](https://x.com/teddyaisi/status/2123627618146959641) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2123627618146959641) |
+| [贝克街 221B 号纸艺风格 3D 场景](https://x.com/xikhar/status/2128263478398095670) | Gemini 4 | — | [@xikhar](https://x.com/xikhar) | — |
 | [3D 胶片相机收藏建模](https://x.com/trondw/status/2126375249201783194) | Gemini 4 | — | [@trondw](https://x.com/trondw) | — |
 | [战斗机3D建模对比](https://x.com/higgsfield_ai/status/2110416198085345694) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Blender 瘟疫医生 3D 建模对比](https://x.com/Marlenuii/status/2127096953678840159) | Gemini 4 | Claude | [@Marlenuii](https://x.com/Marlenuii) | — |

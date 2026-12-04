@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-02T22:54:17.106Z",
- "updated_at": "2026-12-03T01:18:14.963Z",
+ "stats_checked_at": "2026-12-04T01:28:57.955Z",
+ "updated_at": "2026-12-04T01:36:32.907Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -604,6 +604,42 @@
     "Grok 4.7",
     "Gemini 4 Argon"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128079101349224843",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "视觉审美设计作品展示",
+    "en": "Visual design showcase"
+   },
+   "creator": {
+    "handle": "ianneo_ai",
+    "name": "Ian (伊恩)"
+   },
+   "original_post_url": "https://x.com/ianneo_ai/status/2128079101349224843",
+   "posted_at": "2026-12-02T10:49:30.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 2880,
+     "height": 2160,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HYh0LO8b0AEKmHA?format=jpg&name=small"
+    }
+   ],
+   "views": 219690,
+   "likes": 2371,
+   "bookmarks": 1193,
+   "views_checked_at": "2026-12-04T01:28:57.955Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -7350,6 +7386,46 @@
    "resources": []
   },
   {
+   "id": "2128232741754097700",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "黄昏电车与广阔背景 3D 场景建模",
+    "en": "Evening train and landscape 3D scene"
+   },
+   "creator": {
+    "handle": "AiNamanari33743",
+    "name": "なまなり あい"
+   },
+   "original_post_url": "https://x.com/AiNamanari33743/status/2128232741754097700",
+   "posted_at": "2026-12-02T21:00:00.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 188,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128195833183318016/img/J3zYu26kRVapMtnK.jpg"
+    }
+   ],
+   "views": 30646,
+   "likes": 672,
+   "bookmarks": 302,
+   "views_checked_at": "2026-12-04T01:28:57.955Z",
+   "tools_reported": [
+    "Blender",
+    "Blender MCP",
+    "MAGI-2"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2112583451958538598",
    "category": "sim",
    "versions": [
@@ -9858,6 +9934,45 @@
    "resources": []
   },
   {
+   "id": "2128263478398095670",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "贝克街 221B 号纸艺风格 3D 场景",
+    "en": "221B Baker Street papercraft 3D scene"
+   },
+   "creator": {
+    "handle": "xikhar",
+    "name": "Shikhar"
+   },
+   "original_post_url": "https://x.com/xikhar/status/2128263478398095670",
+   "posted_at": "2026-12-02T23:02:09.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 23,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128262311387467776/img/4IIm4FXb_gy0Q2Jx.jpg"
+    }
+   ],
+   "views": 21260,
+   "likes": 602,
+   "bookmarks": 479,
+   "views_checked_at": "2026-12-04T01:28:57.955Z",
+   "tools_reported": [
+    "Three.js",
+    "papercraft"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2126684564907003995",
    "category": "ui",
    "versions": [
@@ -10628,6 +10743,42 @@
    "tools_reported": [
     "Fable 5.2"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2128141346666099153",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "带微动效的网页界面设计",
+    "en": "Interactive UI design with micro-animations"
+   },
+   "creator": {
+    "handle": "ianneo_ai",
+    "name": "Ian (伊恩)"
+   },
+   "original_post_url": "https://x.com/ianneo_ai/status/2128141346666099153",
+   "posted_at": "2026-12-02T14:56:50.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 2840,
+     "height": 2124,
+     "duration_seconds": 16,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128140971615653890/img/_MPi1R44zVorwEyw.jpg"
+    }
+   ],
+   "views": 18708,
+   "likes": 121,
+   "bookmarks": 90,
+   "views_checked_at": "2026-12-04T01:28:57.955Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []

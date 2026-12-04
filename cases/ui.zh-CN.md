@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 49 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 51 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [交互式时装秀购物网站](https://x.com/AjeboDanny/status/2127735564656840924) | Gemini 4 | — | [@AjeboDanny](https://x.com/AjeboDanny) | — |
 | [多洛米蒂高山野花网页长文](https://x.com/_philschmid/status/2125206633722601572) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2125206633722601572) |
 | [复古操作系统重制对比](https://x.com/AIMind_Ai/status/2116908645845741618) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2116908645845741618) |
+| [视觉审美设计作品展示](https://x.com/ianneo_ai/status/2128079101349224843) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
 | [前端页面复刻对比](https://x.com/fiapp_pro/status/2122014257667846338) | Hydrogen | GPT | [@fiapp_pro](https://x.com/fiapp_pro) | — |
 | [AI 制作的界面对比](https://x.com/lengs4189/status/2122349952403927401) | Carbon | GPT | [@lengs4189](https://x.com/lengs4189) | — |
 | [带实时图表的金融终端界面复刻](https://x.com/carm1nee/status/2126861887430099262) | Gemini 4 | — | [@carm1nee](https://x.com/carm1nee) | — |
@@ -42,6 +43,7 @@
 | [双模型构建耗时对比](https://x.com/Dav338876/status/2123811456525459754) | Gemini 4 | GPT | [@Dav338876](https://x.com/Dav338876) | — |
 | [网页界面元素设计演示](https://x.com/csaba_kissi/status/2123727410642427904) | Gemini 4 | — | [@csaba_kissi](https://x.com/csaba_kissi) | — |
 | [双模型构建耗时与成本对比](https://x.com/ZryMiller/status/2123921248191479993) | Gemini 4 | Claude | [@ZryMiller](https://x.com/ZryMiller) | — |
+| [带微动效的网页界面设计](https://x.com/ianneo_ai/status/2128141346666099153) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
 | [界面视觉审美效果展示](https://x.com/DDdxx666/status/2123854659513454740) | Gemini 4 | — | [@DDdxx666](https://x.com/DDdxx666) | — |
 | [带动画微交互的 HTML 测试落地页](https://x.com/niachito/status/2124558621782495548) | Gemini 4 | — | [@niachito](https://x.com/niachito) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124558621782495548) |
 | [支持导出 SVG 的网页截图功能](https://x.com/steren/status/2126896729647981004) | Gemini 4 | — | [@steren](https://x.com/steren) | — |
