@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **361** works, each with 5,000+ views on the original post (20,970,645 in total); **223** are same-prompt comparisons against Claude, GPT and others, and **78** include the prompt the creator shared (30 full prompts). Updated daily (last update: 2026-12-04).
+What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **361** works, each with 5,000+ views on the original post (20,970,645 in total); **223** are same-prompt comparisons against Claude, GPT and others, and **78** include the prompt the creator shared (30 full prompts). Updated daily (last update: 2026-12-05).
 
 Browse with playable videos, one-click copy and filters by version and rival model: **[jasonzhu.ai/en/prompts/gemini-4](https://jasonzhu.ai/en/prompts/gemini-4)**
 
