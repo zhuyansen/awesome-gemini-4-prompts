@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-04T01:28:57.955Z",
- "updated_at": "2026-12-07T01:28:03.366Z",
+ "stats_checked_at": "2026-12-07T12:48:01.531Z",
+ "updated_at": "2026-12-08T01:30:57.729Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -127,10 +127,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110131742086500352/img/g1OYPRpR370-gIrm.jpg"
     }
    ],
-   "views": 634248,
-   "likes": 3948,
-   "bookmarks": 1193,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 634499,
+   "likes": 3938,
+   "bookmarks": 1192,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js"
    ],
@@ -217,10 +217,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113937290183544832/img/tMW1RAGCVVsorSfK.jpg"
     }
    ],
-   "views": 433245,
-   "likes": 363,
-   "bookmarks": 387,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 433266,
+   "likes": 362,
+   "bookmarks": 383,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT-6 Astra",
@@ -546,10 +546,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116908516107591680/img/0XIIiOrKFwnGjvXf.jpg"
     }
    ],
-   "views": 243943,
-   "likes": 1387,
+   "views": 244033,
+   "likes": 1384,
    "bookmarks": 503,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT-6.1 Terra"
@@ -595,10 +595,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2114312405362655232/img/MFUwS_kic6PhFuEZ.jpg"
     }
    ],
-   "views": 230445,
-   "likes": 242,
+   "views": 230453,
+   "likes": 240,
    "bookmarks": 163,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "GPT-6 Astra",
     "Grok 4.7",
@@ -674,10 +674,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111175360448696320/img/buen_LfPjkmalmmp.jpg"
     }
    ],
-   "views": 217280,
-   "likes": 1226,
+   "views": 217452,
+   "likes": 1219,
    "bookmarks": 327,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js",
     "FFmpeg"
@@ -715,10 +715,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103730502557745152/img/WEKSkoO3GrgrRfaB.jpg"
     }
    ],
-   "views": 207396,
-   "likes": 972,
+   "views": 208364,
+   "likes": 976,
    "bookmarks": 150,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -803,10 +803,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115537804901933056/img/bu_AMXXFA2B1Pkw_.jpg"
     }
    ],
-   "views": 198926,
-   "likes": 2004,
-   "bookmarks": 390,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 199077,
+   "likes": 1997,
+   "bookmarks": 391,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon"
    ],
@@ -843,10 +843,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110065442639228928/img/4e4zETqvMxZMmGnU.jpg"
     }
    ],
-   "views": 196799,
-   "likes": 2136,
-   "bookmarks": 632,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 196860,
+   "likes": 2133,
+   "bookmarks": 629,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js",
     "Gemini 4 Argon"
@@ -988,10 +988,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110136618275233792/img/1zIXiXzSRLDCwIIm.jpg"
     }
    ],
-   "views": 160964,
-   "likes": 1575,
-   "bookmarks": 588,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 161068,
+   "likes": 1570,
+   "bookmarks": 582,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "WebGL"
    ],
@@ -1123,10 +1123,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2121475910901841920/img/wrYF-a81VM_5OH-o.jpg"
     }
    ],
-   "views": 148038,
+   "views": 148269,
    "likes": 344,
-   "bookmarks": 185,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 183,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js"
    ],
@@ -1308,10 +1308,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110078141389828096/img/-OwYuBX4lBaubMrO.jpg"
     }
    ],
-   "views": 130739,
-   "likes": 712,
-   "bookmarks": 158,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 130766,
+   "likes": 711,
+   "bookmarks": 157,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT 6 Astra",
@@ -1356,10 +1356,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2117276182257553408/img/GidNEbWi_hca4iM_.jpg"
     }
    ],
-   "views": 129667,
-   "likes": 1403,
+   "views": 129713,
+   "likes": 1398,
    "bookmarks": 393,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": {
@@ -1539,10 +1539,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110029451736264704/img/uYjPzqQjzJILQXe3.jpg"
     }
    ],
-   "views": 122729,
-   "likes": 1228,
+   "views": 122759,
+   "likes": 1229,
    "bookmarks": 165,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -1668,10 +1668,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112887268285272064/img/3FFPsXZ6R-KAfbYi.jpg"
     }
    ],
-   "views": 120720,
+   "views": 120849,
    "likes": 138,
    "bookmarks": 105,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -1748,10 +1748,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111760408763584512/img/r9i-OlEbYyJsBg5c.jpg"
     }
    ],
-   "views": 117443,
-   "likes": 235,
-   "bookmarks": 178,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 117473,
+   "likes": 236,
+   "bookmarks": 176,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -1789,10 +1789,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110178014185041922/img/tMMJdHFu-SzuM6bB.jpg"
     }
    ],
-   "views": 115525,
+   "views": 115564,
    "likes": 645,
-   "bookmarks": 92,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 91,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT 6.1 Sol",
@@ -1881,10 +1881,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115953743229222912/img/RCCfXn-Npg54kX9K.jpg"
     }
    ],
-   "views": 113657,
-   "likes": 568,
-   "bookmarks": 151,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 113703,
+   "likes": 567,
+   "bookmarks": 153,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon",
     "GPT-6.1 Terra",
@@ -1966,10 +1966,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111861133535567872/img/mt7higf76X_fqFLn.jpg"
     }
    ],
-   "views": 109584,
+   "views": 109632,
    "likes": 1001,
    "bookmarks": 323,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "DeepSeek Flash 1017",
@@ -2050,10 +2050,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110247729695805440/img/3p7zX1JF1q2gJ_VC.jpg"
     }
    ],
-   "views": 105558,
+   "views": 105570,
    "likes": 495,
    "bookmarks": 168,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -2173,10 +2173,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116857010553569281/img/jZMaG953owbHmy0p.jpg"
     }
    ],
-   "views": 98963,
-   "likes": 186,
-   "bookmarks": 90,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 98981,
+   "likes": 184,
+   "bookmarks": 89,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "GPT-6 Astra",
     "Grok 4.7",
@@ -2216,10 +2216,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110154327218147329/img/qQMK1AxdQ6rmSH4a.jpg"
     }
    ],
-   "views": 97270,
-   "likes": 872,
-   "bookmarks": 191,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 97315,
+   "likes": 867,
+   "bookmarks": 188,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT 6.1 Sol"
@@ -2270,56 +2270,6 @@
    "resources": []
   },
   {
-   "id": "2113727486580449755",
-   "category": "scene3d",
-   "versions": [
-    "argon"
-   ],
-   "compared_with": [
-    "claude",
-    "gpt",
-    "kimi"
-   ],
-   "title": {
-    "zh": "鲸鱼跃出水面场景对比",
-    "en": "Whale breaching scene comparison"
-   },
-   "creator": {
-    "handle": "Bhavani_00007",
-    "name": "Bhavy☄️"
-   },
-   "original_post_url": "https://x.com/Bhavani_00007/status/2113727486580449755",
-   "posted_at": "2026-10-23T20:21:18.000Z",
-   "language": "en",
-   "media": [
-    {
-     "type": "video",
-     "width": 720,
-     "height": 720,
-     "duration_seconds": 20,
-     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113727359480393728/img/69jKhU8HUMP5blPn.jpg"
-    }
-   ],
-   "views": 96056,
-   "likes": 1091,
-   "bookmarks": 230,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
-   "tools_reported": [
-    "Kimi K3.1",
-    "GPT-6 Astra",
-    "Gemini 4 Argon"
-   ],
-   "reference_assets": false,
-   "prompt": {
-    "kind": "brief",
-    "source": "post",
-    "source_url": "https://x.com/Bhavani_00007/status/2113727486580449755",
-    "length": 30,
-    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2113727486580449755"
-   },
-   "resources": []
-  },
-  {
    "id": "2110234900616126769",
    "category": "physics",
    "versions": [
@@ -2350,10 +2300,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110232579509227520/img/w2c0R7ECo4TZYO6-.jpg"
     }
    ],
-   "views": 95911,
-   "likes": 1059,
-   "bookmarks": 366,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 96213,
+   "likes": 1055,
+   "bookmarks": 365,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "Muse Wonder",
@@ -2365,6 +2315,56 @@
    "resources": [
     "https://cloud.typingmind.com/share/778ad886-772a-4e2d-955d-97ba32fcdc48"
    ]
+  },
+  {
+   "id": "2113727486580449755",
+   "category": "scene3d",
+   "versions": [
+    "argon"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt",
+    "kimi"
+   ],
+   "title": {
+    "zh": "鲸鱼跃出水面场景对比",
+    "en": "Whale breaching scene comparison"
+   },
+   "creator": {
+    "handle": "Bhavani_00007",
+    "name": "Bhavy☄️"
+   },
+   "original_post_url": "https://x.com/Bhavani_00007/status/2113727486580449755",
+   "posted_at": "2026-10-23T20:21:18.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 720,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113727359480393728/img/69jKhU8HUMP5blPn.jpg"
+    }
+   ],
+   "views": 96101,
+   "likes": 1090,
+   "bookmarks": 229,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
+   "tools_reported": [
+    "Kimi K3.1",
+    "GPT-6 Astra",
+    "Gemini 4 Argon"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/Bhavani_00007/status/2113727486580449755",
+    "length": 30,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2113727486580449755"
+   },
+   "resources": []
   },
   {
    "id": "2115891194383200515",
@@ -2395,10 +2395,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115890626784813056/img/HCUNWk9MNqR_3Cg-.jpg"
     }
    ],
-   "views": 95050,
-   "likes": 967,
-   "bookmarks": 226,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 95140,
+   "likes": 968,
+   "bookmarks": 227,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon"
    ],
@@ -2480,10 +2480,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110426116154695680/img/-qNjc0Hq1mR6CPnO.jpg"
     }
    ],
-   "views": 93494,
-   "likes": 1101,
-   "bookmarks": 314,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 93598,
+   "likes": 1099,
+   "bookmarks": 315,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -2560,10 +2560,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116604145687818240/img/LRu0KWixYUeTJFXD.jpg"
     }
    ],
-   "views": 88236,
+   "views": 88288,
    "likes": 337,
-   "bookmarks": 89,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 88,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js"
    ],
@@ -2609,10 +2609,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113360316046135296/img/_lZkHSfDhpVF1sib.jpg"
     }
    ],
-   "views": 87897,
-   "likes": 278,
-   "bookmarks": 50,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 87943,
+   "likes": 277,
+   "bookmarks": 48,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon",
     "Gemini 4 Argon",
@@ -2779,10 +2779,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110349415919632385/img/Clsc7hkM-brFwATH.jpg"
     }
    ],
-   "views": 85252,
-   "likes": 202,
-   "bookmarks": 96,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 85260,
+   "likes": 201,
+   "bookmarks": 97,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT-6 Astra"
@@ -2859,10 +2859,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111058399886503936/img/bzmPjbxWr5kJuGtc.jpg"
     }
    ],
-   "views": 81364,
-   "likes": 296,
+   "views": 81369,
+   "likes": 295,
    "bookmarks": 116,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini"
    ],
@@ -2899,10 +2899,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110049906429689856/img/jVQLQc7Kq60cHc7o.jpg"
     }
    ],
-   "views": 79651,
-   "likes": 1250,
+   "views": 79837,
+   "likes": 1251,
    "bookmarks": 79,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -2980,10 +2980,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110221532215791616/img/BhyIHgzlMnWrmb9Y.jpg"
     }
    ],
-   "views": 77914,
-   "likes": 495,
+   "views": 77924,
+   "likes": 496,
    "bookmarks": 95,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "Gpt 6.1 Sol",
@@ -3022,10 +3022,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110047947220221952/img/xPDgcTz604S6eSIG.jpg"
     }
    ],
-   "views": 77081,
-   "likes": 429,
+   "views": 77089,
+   "likes": 428,
    "bookmarks": 121,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -3225,10 +3225,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110442137024131072/img/d8juT3iFpz9ALThF.jpg"
     }
    ],
-   "views": 68489,
-   "likes": 634,
-   "bookmarks": 180,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 68507,
+   "likes": 633,
+   "bookmarks": 179,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js",
     "Gemini 4 Argon"
@@ -3272,10 +3272,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110146934837235712/img/3zYdylleJG_NRARR.jpg"
     }
    ],
-   "views": 67529,
-   "likes": 331,
+   "views": 67533,
+   "likes": 330,
    "bookmarks": 96,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -3351,10 +3351,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110144789559562241/img/WgpCnuTlEj3sz4fX.jpg"
     }
    ],
-   "views": 65532,
+   "views": 65547,
    "likes": 318,
    "bookmarks": 107,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -3435,10 +3435,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115819047853940737/img/dFBCS9p6HkhXPdH0.jpg"
     }
    ],
-   "views": 64333,
-   "likes": 1133,
+   "views": 64456,
+   "likes": 1132,
    "bookmarks": 138,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon"
    ],
@@ -3575,6 +3575,46 @@
    "resources": []
   },
   {
+   "id": "2121623349386477877",
+   "category": "scene3d",
+   "versions": [
+    "krypton"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "模型输出并排对比",
+    "en": "Side-by-side model output comparison"
+   },
+   "creator": {
+    "handle": "xKaka1456",
+    "name": "卡卡"
+   },
+   "original_post_url": "https://x.com/xKaka1456/status/2121623349386477877",
+   "posted_at": "2026-11-14T15:16:39.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 972,
+     "duration_seconds": 12,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2121620876638703616/img/lpTt70njVWQ-QB6K.jpg"
+    }
+   ],
+   "views": 63382,
+   "likes": 543,
+   "bookmarks": 95,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
+   "tools_reported": [
+    "Gemini 4 Krypton"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2111526194248286413",
    "category": "motion",
    "versions": [
@@ -3605,52 +3645,12 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111524851727114240/img/LAfKa84WU-uVz7VI.jpg"
     }
    ],
-   "views": 63240,
+   "views": 63303,
    "likes": 574,
-   "bookmarks": 176,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 175,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Higgsfield"
-   ],
-   "reference_assets": false,
-   "prompt": null,
-   "resources": []
-  },
-  {
-   "id": "2121623349386477877",
-   "category": "scene3d",
-   "versions": [
-    "krypton"
-   ],
-   "compared_with": [
-    "claude"
-   ],
-   "title": {
-    "zh": "模型输出并排对比",
-    "en": "Side-by-side model output comparison"
-   },
-   "creator": {
-    "handle": "xKaka1456",
-    "name": "卡卡"
-   },
-   "original_post_url": "https://x.com/xKaka1456/status/2121623349386477877",
-   "posted_at": "2026-11-14T15:16:39.000Z",
-   "language": "ja",
-   "media": [
-    {
-     "type": "video",
-     "width": 720,
-     "height": 972,
-     "duration_seconds": 12,
-     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2121620876638703616/img/lpTt70njVWQ-QB6K.jpg"
-    }
-   ],
-   "views": 62664,
-   "likes": 542,
-   "bookmarks": 96,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
-   "tools_reported": [
-    "Gemini 4 Krypton"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -3731,10 +3731,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110648334289448960/img/GiTvBWG8VaJgMEya.jpg"
     }
    ],
-   "views": 62095,
+   "views": 62106,
    "likes": 301,
-   "bookmarks": 130,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 129,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -4031,10 +4031,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116368946857115648/img/BeoFS-BiPQHnWUAv.jpg"
     }
    ],
-   "views": 56869,
-   "likes": 101,
+   "views": 56886,
+   "likes": 100,
    "bookmarks": 15,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -4154,10 +4154,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116651814292430850/img/tvmLGDRKg9hw1JL4.jpg"
     }
    ],
-   "views": 54641,
+   "views": 54683,
    "likes": 160,
    "bookmarks": 26,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon"
    ],
@@ -4196,10 +4196,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113418074816724992/img/2CZKGzz9WaNkTo0V.jpg"
     }
    ],
-   "views": 54066,
+   "views": 54088,
    "likes": 288,
    "bookmarks": 108,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "DeepSeek V4.1",
@@ -4486,10 +4486,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116442127278198785/img/gq3wCT3NSt4VdImQ.jpg"
     }
    ],
-   "views": 52089,
+   "views": 52137,
    "likes": 175,
    "bookmarks": 63,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon",
     "GPT-6 Astra"
@@ -4533,10 +4533,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115849523096637441/img/TCMeP5TM0cgp0hhY.jpg"
     }
    ],
-   "views": 52013,
+   "views": 52047,
    "likes": 314,
    "bookmarks": 46,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js",
     "Gemini 4 Argon"
@@ -4574,10 +4574,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2120956511706820608/img/--IRgcT_lAngEvPo.jpg"
     }
    ],
-   "views": 51594,
-   "likes": 383,
-   "bookmarks": 101,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 51704,
+   "likes": 382,
+   "bookmarks": 100,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Hydrogen",
     "Claude Code",
@@ -4653,10 +4653,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110407944546443264/img/RSOb0cy84eIIDenv.jpg"
     }
    ],
-   "views": 51088,
-   "likes": 342,
+   "views": 51105,
+   "likes": 339,
    "bookmarks": 109,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": {
@@ -4868,10 +4868,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110087261584834560/img/XCcTIm5TAxYcpk6M.jpg"
     }
    ],
-   "views": 47599,
-   "likes": 207,
-   "bookmarks": 54,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 47609,
+   "likes": 204,
+   "bookmarks": 53,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -4908,10 +4908,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115496768523603969/img/eO_CQhYlf5iZzbjI.jpg"
     }
    ],
-   "views": 47099,
-   "likes": 198,
+   "views": 47107,
+   "likes": 196,
    "bookmarks": 88,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -5029,10 +5029,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111501172259401728/img/ie1WUG426dYfuoTw.jpg"
     }
    ],
-   "views": 46597,
+   "views": 46653,
    "likes": 280,
    "bookmarks": 88,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js"
    ],
@@ -5230,10 +5230,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103820769495261185/img/5qlLZ8wvfTgqE0Yg.jpg"
     }
    ],
-   "views": 46157,
-   "likes": 229,
+   "views": 46162,
+   "likes": 228,
    "bookmarks": 30,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -5680,10 +5680,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116108348554649602/img/T_pDBHYziDY4bI-o.jpg"
     }
    ],
-   "views": 42541,
+   "views": 42652,
    "likes": 308,
-   "bookmarks": 62,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 64,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon"
    ],
@@ -5720,10 +5720,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110381448989401088/img/w9wCPRUUQPKJ3zhO.jpg"
     }
    ],
-   "views": 42479,
+   "views": 42485,
    "likes": 123,
    "bookmarks": 54,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -5926,10 +5926,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119923874267607040/img/3L1LL6Id1yXrKHCY.jpg"
     }
    ],
-   "views": 39624,
+   "views": 39649,
    "likes": 182,
-   "bookmarks": 95,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 94,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Fable 5.2",
     "Gemini 4 Carbon",
@@ -6182,10 +6182,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110746821240803328/img/y-pZu-KMyU0He6Xf.jpg"
     }
    ],
-   "views": 38767,
-   "likes": 374,
+   "views": 38776,
+   "likes": 375,
    "bookmarks": 131,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js"
    ],
@@ -6273,10 +6273,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110798802378534912/img/7VogbIXJIeFpxmgJ.jpg"
     }
    ],
-   "views": 38387,
+   "views": 38404,
    "likes": 128,
    "bookmarks": 47,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "ChatGPT-6 Astra",
@@ -6400,10 +6400,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2106127606571515904/img/wIge5Xkamjzt3kAb.jpg"
     }
    ],
-   "views": 37962,
-   "likes": 139,
+   "views": 37972,
+   "likes": 140,
    "bookmarks": 15,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -6440,10 +6440,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111580062806061056/img/_aLvjTlSfGM6FTqA.jpg"
     }
    ],
-   "views": 37922,
-   "likes": 222,
-   "bookmarks": 49,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 37958,
+   "likes": 221,
+   "bookmarks": 48,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -6523,10 +6523,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110289271114625025/img/-vLHDdB930-t9ugz.jpg"
     }
    ],
-   "views": 37624,
+   "views": 37639,
    "likes": 162,
    "bookmarks": 90,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Renoise CLI"
    ],
@@ -6894,10 +6894,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110501463197974528/img/IWApoMaNubi-8jZH.jpg"
     }
    ],
-   "views": 34958,
-   "likes": 390,
-   "bookmarks": 124,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 35005,
+   "likes": 388,
+   "bookmarks": 122,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Higgsfield",
     "Gemini 4 Argon"
@@ -6935,10 +6935,10 @@
      "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2110249314362765312/pu/img/msk2Ef6FnrrOUxkU.jpg"
     }
    ],
-   "views": 33501,
+   "views": 33546,
    "likes": 173,
    "bookmarks": 78,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -7013,10 +7013,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2105710903782252544/img/24GHVyULICkEjE5v.jpg"
     }
    ],
-   "views": 32736,
-   "likes": 233,
+   "views": 32750,
+   "likes": 232,
    "bookmarks": 40,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "Google Lyria 3.5"
@@ -7055,10 +7055,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115727567328051200/img/OUeAZmTZVGw7vFy8.jpg"
     }
    ],
-   "views": 32425,
+   "views": 32446,
    "likes": 344,
    "bookmarks": 103,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon",
     "GPT-6 Astra"
@@ -7176,10 +7176,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110357575376289792/img/ffNokU8APNOKZp0Z.jpg"
     }
    ],
-   "views": 31704,
+   "views": 31728,
    "likes": 455,
    "bookmarks": 186,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "Blender",
@@ -7257,10 +7257,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110071272088403969/img/lg-_W08m60zA3b_y.jpg"
     }
    ],
-   "views": 30854,
-   "likes": 410,
+   "views": 30860,
+   "likes": 409,
    "bookmarks": 61,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -7297,10 +7297,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2106153164386775041/img/SzVGT8VlWZDCOJ4H.jpg"
     }
    ],
-   "views": 30796,
+   "views": 30805,
    "likes": 284,
    "bookmarks": 37,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -7373,10 +7373,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110511322442190849/img/Sa56MrniM6RTA24X.jpg"
     }
    ],
-   "views": 30665,
-   "likes": 209,
+   "views": 30695,
+   "likes": 208,
    "bookmarks": 43,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Higgsfield",
     "Gemini 4 Argon"
@@ -7454,10 +7454,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112583320798404608/img/l_yfgPNneGXnTucU.jpg"
     }
    ],
-   "views": 29915,
+   "views": 29962,
    "likes": 722,
-   "bookmarks": 538,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 536,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Blender"
    ],
@@ -7547,6 +7547,52 @@
    "resources": []
   },
   {
+   "id": "2110345498028810390",
+   "category": "scene3d",
+   "versions": [
+    "argon"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt",
+    "muse"
+   ],
+   "title": {
+    "zh": "多模型卡带3D效果测试",
+    "en": "Multi-model cassette tape 3D effect test"
+   },
+   "creator": {
+    "handle": "ann_nnng",
+    "name": "Ann Nguyen"
+   },
+   "original_post_url": "https://x.com/ann_nnng/status/2110345498028810390",
+   "posted_at": "2026-10-14T12:22:29.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 900,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110345396547645440/img/ISOqAMtVQuw2Hr1s.jpg"
+    }
+   ],
+   "views": 29625,
+   "likes": 929,
+   "bookmarks": 426,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
+   "tools_reported": [
+    "Gemini 4 Argon",
+    "Muse Wonder",
+    "GPT 6 Astra"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": [
+    "https://cloud.typingmind.com/share/22068d58-aae2-474e-9b13-caf53804ee81"
+   ]
+  },
+  {
    "id": "2124083607635718386",
    "category": "ui",
    "versions": [
@@ -7583,52 +7629,6 @@
    "resources": []
   },
   {
-   "id": "2110345498028810390",
-   "category": "scene3d",
-   "versions": [
-    "argon"
-   ],
-   "compared_with": [
-    "claude",
-    "gpt",
-    "muse"
-   ],
-   "title": {
-    "zh": "多模型卡带3D效果测试",
-    "en": "Multi-model cassette tape 3D effect test"
-   },
-   "creator": {
-    "handle": "ann_nnng",
-    "name": "Ann Nguyen"
-   },
-   "original_post_url": "https://x.com/ann_nnng/status/2110345498028810390",
-   "posted_at": "2026-10-14T12:22:29.000Z",
-   "language": "en",
-   "media": [
-    {
-     "type": "video",
-     "width": 720,
-     "height": 900,
-     "duration_seconds": 20,
-     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110345396547645440/img/ISOqAMtVQuw2Hr1s.jpg"
-    }
-   ],
-   "views": 29481,
-   "likes": 929,
-   "bookmarks": 427,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
-   "tools_reported": [
-    "Gemini 4 Argon",
-    "Muse Wonder",
-    "GPT 6 Astra"
-   ],
-   "reference_assets": true,
-   "prompt": null,
-   "resources": [
-    "https://cloud.typingmind.com/share/22068d58-aae2-474e-9b13-caf53804ee81"
-   ]
-  },
-  {
    "id": "2113963313591705768",
    "category": "scene3d",
    "versions": [
@@ -7657,10 +7657,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113961215198212096/img/sHs44hnhRfzikIls.jpg"
     }
    ],
-   "views": 29244,
+   "views": 29270,
    "likes": 315,
    "bookmarks": 35,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Claude Code",
     "Gemini 4 Carbon"
@@ -7698,10 +7698,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110530007248642048/img/t7-54e9SVu-ZBDjV.jpg"
     }
    ],
-   "views": 29176,
-   "likes": 236,
+   "views": 29258,
+   "likes": 235,
    "bookmarks": 44,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Higgsfield",
     "Gemini 4 Argon"
@@ -7775,10 +7775,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2118366550528778241/img/mQomyrf7RGdYLYr6.jpg"
     }
    ],
-   "views": 28630,
+   "views": 28662,
    "likes": 143,
-   "bookmarks": 54,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 53,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon"
    ],
@@ -7822,10 +7822,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113183443815436288/img/tQvV-jgsCeNdHMrw.jpg"
     }
    ],
-   "views": 28245,
+   "views": 28278,
    "likes": 403,
-   "bookmarks": 65,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 64,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js",
     "Gemini 4 Carbon",
@@ -8018,10 +8018,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111930547479904257/img/wsxjnQcZi2jTf_xN.jpg"
     }
    ],
-   "views": 27513,
-   "likes": 229,
+   "views": 27528,
+   "likes": 228,
    "bookmarks": 137,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Claude Code",
     "OpenRouter",
@@ -8096,10 +8096,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110469584964968448/img/49VuQKrejwMGS-Zk.jpg"
     }
    ],
-   "views": 27391,
-   "likes": 220,
+   "views": 27422,
+   "likes": 219,
    "bookmarks": 52,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Higgsfield",
     "Gemini 4 Argon"
@@ -8174,10 +8174,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2121325889690460160/img/Ej_0aw6X-YRrAMZ9.jpg"
     }
    ],
-   "views": 27090,
+   "views": 27124,
    "likes": 147,
    "bookmarks": 43,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": true,
    "prompt": null,
@@ -8214,10 +8214,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116970661721624576/img/9J8Pax3kXnKko06G.jpg"
     }
    ],
-   "views": 27085,
-   "likes": 121,
+   "views": 27094,
+   "likes": 119,
    "bookmarks": 22,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "SVG",
     "CSS",
@@ -8423,10 +8423,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110441207944171520/img/2hFZa9n2lKoEYUSy.jpg"
     }
    ],
-   "views": 26496,
-   "likes": 211,
-   "bookmarks": 59,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 26538,
+   "likes": 209,
+   "bookmarks": 58,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Higgsfield",
     "Gemini 4 Argon"
@@ -8507,10 +8507,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2117595173412626432/img/ecEmg1rayOgqx5IH.jpg"
     }
    ],
-   "views": 26368,
-   "likes": 156,
-   "bookmarks": 65,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 26391,
+   "likes": 153,
+   "bookmarks": 64,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT-6.1 Terra"
@@ -8556,10 +8556,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116486021432901632/img/FoSRhi_RQP2Xlfr3.jpg"
     }
    ],
-   "views": 26361,
-   "likes": 117,
+   "views": 26367,
+   "likes": 115,
    "bookmarks": 45,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "GPT-6 Astra",
     "Gemini 4 Argon",
@@ -8642,10 +8642,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2117655771341066240/img/Dzyv1kebil0lJyBn.jpg"
     }
    ],
-   "views": 26113,
-   "likes": 431,
+   "views": 26162,
+   "likes": 432,
    "bookmarks": 74,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon"
    ],
@@ -8855,10 +8855,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110384917833994240/img/XnoXoDtMopEAeEdE.jpg"
     }
    ],
-   "views": 25277,
+   "views": 25292,
    "likes": 216,
    "bookmarks": 68,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -9063,10 +9063,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111784639845318656/img/-UMM30-0NWWdHB1R.jpg"
     }
    ],
-   "views": 24793,
+   "views": 24805,
    "likes": 114,
    "bookmarks": 23,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "DeepSeek",
     "Gemini",
@@ -9347,10 +9347,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2106049666899202048/img/AkmVBxaBY9AO5JFY.jpg"
     }
    ],
-   "views": 23533,
-   "likes": 159,
+   "views": 23537,
+   "likes": 158,
    "bookmarks": 44,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4",
     "Astra",
@@ -9391,10 +9391,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110405435475873792/img/CxbjLQaCRJONX88M.jpg"
     }
    ],
-   "views": 23302,
-   "likes": 109,
+   "views": 23304,
+   "likes": 106,
    "bookmarks": 48,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT-6 Astra",
@@ -9441,10 +9441,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112247157142978560/img/Cvn9QjcLBf7bvk5k.jpg"
     }
    ],
-   "views": 23105,
+   "views": 23113,
    "likes": 246,
    "bookmarks": 79,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "DeepSeek V4.1",
     "MiniMax M3.1 Flash",
@@ -9748,10 +9748,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110302479145668609/img/ee4KvRwx85Xm_Wn0.jpg"
     }
    ],
-   "views": 22342,
-   "likes": 103,
+   "views": 22358,
+   "likes": 104,
    "bookmarks": 45,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -9845,6 +9845,48 @@
    "resources": []
   },
   {
+   "id": "2112249972850917704",
+   "category": "sim",
+   "versions": [
+    "argon"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "实时空中交通管制对比",
+    "en": "Live air traffic control comparison"
+   },
+   "creator": {
+    "handle": "anxuanng",
+    "name": "An Xuan"
+   },
+   "original_post_url": "https://x.com/anxuanng/status/2112249972850917704",
+   "posted_at": "2026-10-19T18:30:11.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 810,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112249852096901120/img/kvBcF5dOmCB4HWbx.jpg"
+    }
+   ],
+   "views": 21499,
+   "likes": 457,
+   "bookmarks": 351,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
+   "tools_reported": [
+    "Gemini 4 Argon",
+    "Blender",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2123627618146959641",
    "category": "scene3d",
    "versions": [
@@ -9889,48 +9931,6 @@
     "length": 1750,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2123627618146959641"
    },
-   "resources": []
-  },
-  {
-   "id": "2112249972850917704",
-   "category": "sim",
-   "versions": [
-    "argon"
-   ],
-   "compared_with": [
-    "claude"
-   ],
-   "title": {
-    "zh": "实时空中交通管制对比",
-    "en": "Live air traffic control comparison"
-   },
-   "creator": {
-    "handle": "anxuanng",
-    "name": "An Xuan"
-   },
-   "original_post_url": "https://x.com/anxuanng/status/2112249972850917704",
-   "posted_at": "2026-10-19T18:30:11.000Z",
-   "language": "en",
-   "media": [
-    {
-     "type": "video",
-     "width": 720,
-     "height": 810,
-     "duration_seconds": 30,
-     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112249852096901120/img/kvBcF5dOmCB4HWbx.jpg"
-    }
-   ],
-   "views": 21462,
-   "likes": 457,
-   "bookmarks": 352,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
-   "tools_reported": [
-    "Gemini 4 Argon",
-    "Blender",
-    "Three.js"
-   ],
-   "reference_assets": false,
-   "prompt": null,
    "resources": []
   },
   {
@@ -10160,10 +10160,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110420431207612416/img/RJT21LyqRR1O7iS-.jpg"
     }
    ],
-   "views": 20045,
-   "likes": 154,
+   "views": 20070,
+   "likes": 153,
    "bookmarks": 29,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Higgsfield"
    ],
@@ -10239,10 +10239,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110412754549084160/img/pD2TBFu2ofirZ6bP.jpg"
     }
    ],
-   "views": 19953,
-   "likes": 318,
+   "views": 19994,
+   "likes": 317,
    "bookmarks": 90,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Higgsfield"
    ],
@@ -10279,10 +10279,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110416827285377024/img/_XAtiwwkhY69HJ65.jpg"
     }
    ],
-   "views": 19857,
-   "likes": 189,
+   "views": 19899,
+   "likes": 186,
    "bookmarks": 39,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Higgsfield"
    ],
@@ -10439,10 +10439,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110119796457033728/img/gn7uGEhyKPj8auZm.jpg"
     }
    ],
-   "views": 19538,
+   "views": 19567,
    "likes": 127,
    "bookmarks": 77,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js",
     "WebGL"
@@ -10654,10 +10654,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110435166456016896/img/WM0BQnT2j6GuxvOC.jpg"
     }
    ],
-   "views": 19152,
-   "likes": 196,
-   "bookmarks": 62,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 19194,
+   "likes": 194,
+   "bookmarks": 61,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Higgsfield",
     "Gemini 4 Argon"
@@ -10956,10 +10956,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112994531318939648/img/BrpQWjDFm8G8Ku1l.jpg"
     }
    ],
-   "views": 18403,
+   "views": 18412,
    "likes": 159,
    "bookmarks": 33,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -11079,10 +11079,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116946475099832320/img/H0bns7kuY9BtK-c0.jpg"
     }
    ],
-   "views": 18195,
+   "views": 18223,
    "likes": 154,
    "bookmarks": 38,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "DeepSeek V4.1 Flash",
     "GPT-6 Astra",
@@ -11291,10 +11291,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2114297087235850240/img/2S1ZChrPewww1eal.jpg"
     }
    ],
-   "views": 17941,
-   "likes": 108,
+   "views": 17944,
+   "likes": 104,
    "bookmarks": 29,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT-6 Astra",
@@ -11413,10 +11413,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115399408128815104/img/Pd0U5Sm2QTWFohBK.jpg"
     }
    ],
-   "views": 17840,
+   "views": 17842,
    "likes": 105,
    "bookmarks": 52,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "GPT-6 Astra",
     "Gemini 4 Argon",
@@ -11493,10 +11493,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110416590814752768/img/baWZqzdQ_Ca_g13W.jpg"
     }
    ],
-   "views": 17534,
+   "views": 17545,
    "likes": 183,
    "bookmarks": 36,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js"
    ],
@@ -11539,10 +11539,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110414744138170368/img/D4as_KLiuf9hyr5f.jpg"
     }
    ],
-   "views": 17506,
-   "likes": 219,
+   "views": 17539,
+   "likes": 218,
    "bookmarks": 42,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -11920,10 +11920,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2121221429853134848/img/tmfLYkezKWakHyki.jpg"
     }
    ],
-   "views": 16210,
-   "likes": 121,
+   "views": 16228,
+   "likes": 120,
    "bookmarks": 27,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Claude Code",
     "Cursor",
@@ -11963,10 +11963,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111365793673777152/img/kIAUgoikSRN7yXX9.jpg"
     }
    ],
-   "views": 16086,
+   "views": 16089,
    "likes": 130,
    "bookmarks": 43,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT-6 Astra"
@@ -12048,10 +12048,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110523523743813632/img/tAZUWyFzl3apHJXa.jpg"
     }
    ],
-   "views": 15687,
-   "likes": 113,
+   "views": 15717,
+   "likes": 112,
    "bookmarks": 24,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Higgsfield",
     "Gemini 4 Argon"
@@ -12091,10 +12091,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113748461871058944/img/m190G7XoSVrIp35s.jpg"
     }
    ],
-   "views": 15531,
+   "views": 15547,
    "likes": 128,
    "bookmarks": 15,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Kimi K3.1",
     "Gemini 4 Argon",
@@ -12140,10 +12140,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110329499719966720/img/ng3OjfgDWIERJp0Z.jpg"
     }
    ],
-   "views": 15372,
+   "views": 15403,
    "likes": 318,
    "bookmarks": 130,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "ChatGPT-6 Astra",
     "Gemini 4 Argon"
@@ -12227,10 +12227,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2118808656166682624/img/ufROIdABFBKkgA2d.jpg"
     }
    ],
-   "views": 14865,
+   "views": 14885,
    "likes": 166,
    "bookmarks": 58,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Hydrogen",
     "Gemini 3.8 Flash"
@@ -12268,10 +12268,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112514710453030912/img/E13x1-aM_5KEsnH-.jpg"
     }
    ],
-   "views": 14852,
-   "likes": 107,
+   "views": 14861,
+   "likes": 104,
    "bookmarks": 39,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -12349,10 +12349,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113320560168185857/img/No8sqhymrRlktf1L.jpg"
     }
    ],
-   "views": 14614,
+   "views": 14623,
    "likes": 152,
    "bookmarks": 26,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "Kimi K3.1"
@@ -12390,10 +12390,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110056309823557632/img/lMEe0EjV82CI8o4E.jpg"
     }
    ],
-   "views": 14448,
+   "views": 14455,
    "likes": 176,
-   "bookmarks": 27,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 28,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js",
     "Gemini 4 Argon"
@@ -12431,10 +12431,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110057723484069888/img/hZIVKwpdZIuVz0Hw.jpg"
     }
    ],
-   "views": 14303,
-   "likes": 130,
+   "views": 14323,
+   "likes": 129,
    "bookmarks": 46,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Devin CLI",
     "Gemini 4 Argon"
@@ -12513,10 +12513,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116556181271658496/img/Cm_tuqceX5qrbbW-.jpg"
     }
    ],
-   "views": 14117,
+   "views": 14126,
    "likes": 114,
    "bookmarks": 33,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": {
@@ -12557,10 +12557,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110800105624535040/img/Hk0Cem5ssUI3NLUn.jpg"
     }
    ],
-   "views": 14018,
+   "views": 14038,
    "likes": 123,
    "bookmarks": 40,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -12603,10 +12603,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110152630370525184/img/quBv2eAAxUrFVtmU.jpg"
     }
    ],
-   "views": 13834,
-   "likes": 120,
+   "views": 13841,
+   "likes": 119,
    "bookmarks": 45,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js",
     "Gemini 4 Argon"
@@ -12988,10 +12988,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116812685681532928/img/VhAP8kk5SIiNux-Z.jpg"
     }
    ],
-   "views": 12557,
+   "views": 12581,
    "likes": 135,
    "bookmarks": 16,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -13066,10 +13066,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113494818680954880/img/xbVzJ3Re1ZKnwRDi.jpg"
     }
    ],
-   "views": 12358,
+   "views": 12366,
    "likes": 125,
    "bookmarks": 44,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Fable 5.5",
     "Gemini 4 Carbon"
@@ -13108,10 +13108,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2103749982360891392/img/As6FzEVJxg8n5o3P.jpg"
     }
    ],
-   "views": 12181,
+   "views": 12182,
    "likes": 93,
    "bookmarks": 8,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js"
    ],
@@ -13191,10 +13191,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2105297214889492480/img/NuegqCsJ0GKEIXqc.jpg"
     }
    ],
-   "views": 11895,
+   "views": 11899,
    "likes": 105,
    "bookmarks": 26,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -13231,10 +13231,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112929348911026176/img/sNxueAKpIYcBYITV.jpg"
     }
    ],
-   "views": 11739,
+   "views": 11744,
    "likes": 113,
    "bookmarks": 40,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "DeepSeek V4.1 Flash 1017",
@@ -13276,10 +13276,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112572793585881088/img/IcfaI9qapFYg9Xo4.jpg"
     }
    ],
-   "views": 11669,
+   "views": 11671,
    "likes": 141,
    "bookmarks": 40,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "DeepSeek V4.1",
     "MiniMax M3.1 Flash",
@@ -13398,10 +13398,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115039129910018048/img/XHOBw3i2QCJr1HzG.jpg"
     }
    ],
-   "views": 11213,
+   "views": 11216,
    "likes": 102,
    "bookmarks": 61,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT-6 Astra",
@@ -13479,10 +13479,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111112145845002240/img/bod4WW3c_TIa020A.jpg"
     }
    ],
-   "views": 10920,
+   "views": 10938,
    "likes": 102,
    "bookmarks": 11,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "Muse Wonderful",
@@ -13671,10 +13671,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110484595812503552/img/Mdj2Kdczf6p4VgBu.jpg"
     }
    ],
-   "views": 10406,
+   "views": 10416,
    "likes": 121,
-   "bookmarks": 49,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "bookmarks": 47,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js",
     "Gemini 4 Argon"
@@ -13718,10 +13718,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110819651974492160/img/zR2g6u1mZ1utO7me.jpg"
     }
    ],
-   "views": 10308,
+   "views": 10318,
    "likes": 105,
    "bookmarks": 33,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Blender",
     "Three.js",
@@ -13760,10 +13760,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110780951982989312/img/7GFzjie_5Xx_x4Ey.jpg"
     }
    ],
-   "views": 10198,
-   "likes": 111,
+   "views": 10206,
+   "likes": 110,
    "bookmarks": 41,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "Fable"
@@ -13896,10 +13896,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2116148244681981952/img/xLVyvyZkK9kByxHk.jpg"
     }
    ],
-   "views": 9887,
-   "likes": 126,
-   "bookmarks": 18,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 9896,
+   "likes": 125,
+   "bookmarks": 17,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Claude Code"
    ],
@@ -13936,10 +13936,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112476512142114816/img/p0m_He2A0INNBcEm.jpg"
     }
    ],
-   "views": 9857,
+   "views": 9864,
    "likes": 112,
    "bookmarks": 53,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -14107,10 +14107,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113242600190685184/img/BDoY8pAJup9sHEDm.jpg"
     }
    ],
-   "views": 9448,
-   "likes": 128,
-   "bookmarks": 18,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 9449,
+   "likes": 127,
+   "bookmarks": 17,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon",
     "Gemini 4 Argon"
@@ -14207,10 +14207,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111428656052477952/img/DCz9xlj1bZa0pN_Z.jpg"
     }
    ],
-   "views": 9124,
+   "views": 9144,
    "likes": 135,
    "bookmarks": 42,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
    ],
@@ -14253,10 +14253,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111965538771419136/img/oiQ_idPNUC9VeYDF.jpg"
     }
    ],
-   "views": 9050,
+   "views": 9087,
    "likes": 125,
    "bookmarks": 39,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js",
     "Gemini 4 Argon"
@@ -14301,10 +14301,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2112184440973611008/img/WAekGvcIDTdjInaf.jpg"
     }
    ],
-   "views": 9042,
+   "views": 9047,
    "likes": 137,
    "bookmarks": 39,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT-6 Astra"
@@ -14348,6 +14348,48 @@
    "views_checked_at": "2026-11-18T08:55:04.095Z",
    "tools_reported": [
     "Fable 5.2 Max"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2110525248257089589",
+   "category": "scene3d",
+   "versions": [
+    "argon"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "Gemini与Opus的3D渲染对比",
+    "en": "3D render comparison Gemini vs Opus"
+   },
+   "creator": {
+    "handle": "xikhar",
+    "name": "Shikhar"
+   },
+   "original_post_url": "https://x.com/xikhar/status/2110525248257089589",
+   "posted_at": "2026-10-15T00:16:45.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110525186193883136/img/Axl_xVDcX38awL9n.jpg"
+    }
+   ],
+   "views": 8655,
+   "likes": 179,
+   "bookmarks": 43,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
+   "tools_reported": [
+    "Gemini 4 Argon",
+    "Astra",
+    "Codex"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -14406,48 +14448,6 @@
    "bookmarks": 21,
    "views_checked_at": "2026-11-16T17:58:53.900Z",
    "tools_reported": [],
-   "reference_assets": false,
-   "prompt": null,
-   "resources": []
-  },
-  {
-   "id": "2110525248257089589",
-   "category": "scene3d",
-   "versions": [
-    "argon"
-   ],
-   "compared_with": [
-    "claude"
-   ],
-   "title": {
-    "zh": "Gemini与Opus的3D渲染对比",
-    "en": "3D render comparison Gemini vs Opus"
-   },
-   "creator": {
-    "handle": "xikhar",
-    "name": "Shikhar"
-   },
-   "original_post_url": "https://x.com/xikhar/status/2110525248257089589",
-   "posted_at": "2026-10-15T00:16:45.000Z",
-   "language": "en",
-   "media": [
-    {
-     "type": "video",
-     "width": 1280,
-     "height": 720,
-     "duration_seconds": 10,
-     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110525186193883136/img/Axl_xVDcX38awL9n.jpg"
-    }
-   ],
-   "views": 8577,
-   "likes": 178,
-   "bookmarks": 42,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
-   "tools_reported": [
-    "Gemini 4 Argon",
-    "Astra",
-    "Codex"
-   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -14556,10 +14556,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2111888414630940673/img/bYsC1uWWBuFNH09f.jpg"
     }
    ],
-   "views": 8464,
+   "views": 8489,
    "likes": 137,
    "bookmarks": 43,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Three.js",
     "GPT-6.1 Sol",
@@ -14692,10 +14692,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110685732012793856/img/ktT4R_irOKG3xsND.jpg"
     }
    ],
-   "views": 7966,
+   "views": 7967,
    "likes": 109,
    "bookmarks": 26,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "GPT-6",
     "Gemini 4",
@@ -14814,10 +14814,50 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2120477994527391744/img/Xf2Zn7kQpJ1y4o3-.jpg"
     }
    ],
-   "views": 7279,
-   "likes": 109,
-   "bookmarks": 20,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views": 7295,
+   "likes": 108,
+   "bookmarks": 19,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
+   "tools_reported": [
+    "Gemini 4 Carbon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2115802517942497491",
+   "category": "mechanics",
+   "versions": [
+    "carbon"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "可透视拆解的咖啡赛车三维模型",
+    "en": "X-ray and exploded café racer 3D model"
+   },
+   "creator": {
+    "handle": "dromexa",
+    "name": "Dromexa"
+   },
+   "original_post_url": "https://x.com/dromexa/status/2115802517942497491",
+   "posted_at": "2026-10-29T13:46:44.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 29,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115800356542119936/img/SmAcA93FSyV9Pvfb.jpg"
+    }
+   ],
+   "views": 7142,
+   "likes": 130,
+   "bookmarks": 27,
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon"
    ],
@@ -14875,46 +14915,6 @@
    "tools_reported": [
     "Carbon",
     "Argon"
-   ],
-   "reference_assets": false,
-   "prompt": null,
-   "resources": []
-  },
-  {
-   "id": "2115802517942497491",
-   "category": "mechanics",
-   "versions": [
-    "carbon"
-   ],
-   "compared_with": [
-    "claude"
-   ],
-   "title": {
-    "zh": "可透视拆解的咖啡赛车三维模型",
-    "en": "X-ray and exploded café racer 3D model"
-   },
-   "creator": {
-    "handle": "dromexa",
-    "name": "Dromexa"
-   },
-   "original_post_url": "https://x.com/dromexa/status/2115802517942497491",
-   "posted_at": "2026-10-29T13:46:44.000Z",
-   "language": "en",
-   "media": [
-    {
-     "type": "video",
-     "width": 1280,
-     "height": 720,
-     "duration_seconds": 29,
-     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2115800356542119936/img/SmAcA93FSyV9Pvfb.jpg"
-    }
-   ],
-   "views": 7121,
-   "likes": 130,
-   "bookmarks": 25,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
-   "tools_reported": [
-    "Gemini 4 Carbon"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -15116,7 +15116,7 @@
    "views": 6412,
    "likes": 129,
    "bookmarks": 9,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Carbon",
     "Gemini 4 Flash"
@@ -15154,10 +15154,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110420888650952704/img/MVN8BA09pFz2lSmc.jpg"
     }
    ],
-   "views": 6264,
-   "likes": 113,
+   "views": 6265,
+   "likes": 112,
    "bookmarks": 13,
-   "views_checked_at": "2026-11-30T13:01:42.614Z",
+   "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini"
    ],
