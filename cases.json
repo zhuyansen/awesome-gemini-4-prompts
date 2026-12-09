@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-07T12:48:01.531Z",
- "updated_at": "2026-12-08T01:30:57.729Z",
+ "stats_checked_at": "2026-12-09T02:08:02.162Z",
+ "updated_at": "2026-12-09T02:20:56.782Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -56,6 +56,42 @@
     "length": 72,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2124465319087308918"
    },
+   "resources": []
+  },
+  {
+   "id": "2129195557256073463",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "脑部核磁共振切片动画",
+    "en": "Brain MRI slice animation"
+   },
+   "creator": {
+    "handle": "Legendaryy",
+    "name": "Legendary"
+   },
+   "original_post_url": "https://x.com/Legendaryy/status/2129195557256073463",
+   "posted_at": "2026-12-05T12:45:54.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 13,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129195540411723776/img/PTv1Xhjv0N2VwiBA.jpg"
+    }
+   ],
+   "views": 764043,
+   "likes": 3717,
+   "bookmarks": 1189,
+   "views_checked_at": "2026-12-09T01:42:05.409Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": null,
    "resources": []
   },
   {
@@ -142,6 +178,42 @@
     "length": 2123,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2110131790136401989"
    },
+   "resources": []
+  },
+  {
+   "id": "2129901556812435675",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "黑客帝国代码动画",
+    "en": "Matrix code animation"
+   },
+   "creator": {
+    "handle": "chetaslua",
+    "name": "Chetaslua"
+   },
+   "original_post_url": "https://x.com/chetaslua/status/2129901556812435675",
+   "posted_at": "2026-12-07T11:31:17.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 64,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129900540490555392/img/XYAfiU_qYIIHTCcC.jpg"
+    }
+   ],
+   "views": 531988,
+   "likes": 6740,
+   "bookmarks": 3922,
+   "views_checked_at": "2026-12-09T02:08:02.162Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -1274,6 +1346,42 @@
     "Claude Opus 5.5"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129487948794200520",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "替代付费订阅的自制应用",
+    "en": "App built to replace paid subscriptions"
+   },
+   "creator": {
+    "handle": "RyanSael",
+    "name": "Ryan Sael"
+   },
+   "original_post_url": "https://x.com/RyanSael/status/2129487948794200520",
+   "posted_at": "2026-12-06T08:07:45.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1024,
+     "height": 1024,
+     "duration_seconds": 48,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129486431517360128/img/Y0XREvSsewE7i5Vg.jpg"
+    }
+   ],
+   "views": 132875,
+   "likes": 2067,
+   "bookmarks": 692,
+   "views_checked_at": "2026-12-09T01:53:09.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -2994,6 +3102,42 @@
    "resources": []
   },
   {
+   "id": "2129085785773338991",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "基于 WebGPU 的虚拟化几何体引擎",
+    "en": "Virtualized geometry engine in WebGPU"
+   },
+   "creator": {
+    "handle": "ericflo",
+    "name": "Eric Florenzano"
+   },
+   "original_post_url": "https://x.com/ericflo/status/2129085785773338991",
+   "posted_at": "2026-12-05T05:29:42.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 299,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129085640264531968/img/agU76HmMS2osg6wq.jpg"
+    }
+   ],
+   "views": 77631,
+   "likes": 1065,
+   "bookmarks": 1102,
+   "views_checked_at": "2026-12-09T01:42:05.409Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2110047989280670072",
    "category": "scene3d",
    "versions": [
@@ -3483,6 +3627,55 @@
    "resources": []
   },
   {
+   "id": "2129518774395015464",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "qwen",
+    "minimax"
+   ],
+   "title": {
+    "zh": "乐高捉鬼敢死队 Ecto-1 战车模型",
+    "en": "LEGO Ghostbusters Ecto-1 car model"
+   },
+   "creator": {
+    "handle": "noclipepe",
+    "name": "noclipepe"
+   },
+   "original_post_url": "https://x.com/noclipepe/status/2129518774395015464",
+   "posted_at": "2026-12-06T10:10:15.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1200,
+     "height": 1200,
+     "duration_seconds": 39,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129518695219068928/img/48Zh-iqhGkLKYKO6.jpg"
+    }
+   ],
+   "views": 64255,
+   "likes": 270,
+   "bookmarks": 173,
+   "views_checked_at": "2026-12-09T01:53:09.088Z",
+   "tools_reported": [
+    "Qwen4-35B",
+    "MiniMax M4",
+    "Three.js"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/noclipepe/status/2129658006006845708",
+    "length": 3717,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2129518774395015464"
+   },
+   "resources": []
+  },
+  {
    "id": "2123205954649100424",
    "category": "scene3d",
    "versions": [
@@ -3876,6 +4069,45 @@
    "resources": []
   },
   {
+   "id": "2129196321680904551",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "十种环境下的鹈鹕骑自行车动画",
+    "en": "Pelican riding bicycle across ten environments"
+   },
+   "creator": {
+    "handle": "bebuu_ai",
+    "name": "bebu"
+   },
+   "original_post_url": "https://x.com/bebuu_ai/status/2129196321680904551",
+   "posted_at": "2026-12-05T12:48:56.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 34,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129194008157265920/img/TIYt3_5Lt6aX0cks.jpg"
+    }
+   ],
+   "views": 59343,
+   "likes": 471,
+   "bookmarks": 278,
+   "views_checked_at": "2026-12-09T01:42:05.409Z",
+   "tools_reported": [
+    "Qwen4-35B",
+    "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124508873897726028",
    "category": "scene3d",
    "versions": [
@@ -4080,6 +4312,46 @@
     "Antigravity"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129575728962482211",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "离线家庭医疗助手应用",
+    "en": "Offline family medical assistant app"
+   },
+   "creator": {
+    "handle": "ai_for_success",
+    "name": "AshutoshShrivastava"
+   },
+   "original_post_url": "https://x.com/ai_for_success/status/2129575728962482211",
+   "posted_at": "2026-12-06T13:56:34.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 56,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129575406428909569/img/4hpm0MD3WTV4zCaF.jpg"
+    }
+   ],
+   "views": 56456,
+   "likes": 967,
+   "bookmarks": 831,
+   "views_checked_at": "2026-12-09T01:53:09.088Z",
+   "tools_reported": [
+    "MedGemma 2",
+    "Ollama",
+    "Antigravity"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -4748,6 +5020,42 @@
    "resources": []
   },
   {
+   "id": "2129499012562919492",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "浅色液态玻璃智能家居首页布局",
+    "en": "Light liquid glass smart home UI layouts"
+   },
+   "creator": {
+    "handle": "ianneo_ai",
+    "name": "Ian (伊恩)"
+   },
+   "original_post_url": "https://x.com/ianneo_ai/status/2129499012562919492",
+   "posted_at": "2026-12-06T08:51:43.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 2880,
+     "height": 2160,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HY1_amybUAAHwfk?format=jpg&name=small"
+    }
+   ],
+   "views": 49817,
+   "likes": 370,
+   "bookmarks": 280,
+   "views_checked_at": "2026-12-09T01:53:09.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2122440859891409372",
    "category": "scene3d",
    "versions": [
@@ -5401,6 +5709,58 @@
    "tools_reported": [
     "GPT-6.2 Astra",
     "Fable 5.2"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129823579730751826",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 808 鼓机与合成器现场演出系统",
+    "en": "Interactive 808, synth, and looper live set"
+   },
+   "creator": {
+    "handle": "Kakiaraara",
+    "name": "JACKSON kaki"
+   },
+   "original_post_url": "https://x.com/Kakiaraara/status/2129823579730751826",
+   "posted_at": "2026-12-07T06:21:26.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 57,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129823327799926785/img/3RZOg-Biixm9pNUZ.jpg"
+    },
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 53,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129823327850311680/img/hvm9YMR2-dFKSVpS.jpg"
+    },
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 77,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129823327812542464/img/IYja77L8-VnCREFD.jpg"
+    }
+   ],
+   "views": 44734,
+   "likes": 435,
+   "bookmarks": 344,
+   "views_checked_at": "2026-12-09T02:08:02.162Z",
+   "tools_reported": [
+    "Antigravity"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -6535,6 +6895,44 @@
    "resources": []
   },
   {
+   "id": "2129070614455501184",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "纸上地形 3D 历史地图浏览器",
+    "en": "Paper Terrain 3D historic maps explorer"
+   },
+   "creator": {
+    "handle": "alexanderchen",
+    "name": "Alexander Chen"
+   },
+   "original_post_url": "https://x.com/alexanderchen/status/2129070614455501184",
+   "posted_at": "2026-12-05T04:29:25.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1600,
+     "height": 1200,
+     "duration_seconds": 79,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129069528487243776/img/w-iGb9MB5nUAnfQV.jpg"
+    }
+   ],
+   "views": 37556,
+   "likes": 495,
+   "bookmarks": 485,
+   "views_checked_at": "2026-12-09T01:42:05.409Z",
+   "tools_reported": [
+    "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2127180360840564938",
    "category": "ui",
    "versions": [
@@ -6907,6 +7305,47 @@
    "resources": []
   },
   {
+   "id": "2129114951222731127",
+   "category": "scene3d",
+   "versions": [
+    "krypton"
+   ],
+   "compared_with": [
+    "gpt"
+   ],
+   "title": {
+    "zh": "同提示词编程输出对比测试",
+    "en": "Side-by-side coding prompt output comparison"
+   },
+   "creator": {
+    "handle": "TimJayas",
+    "name": "Tim Jayas"
+   },
+   "original_post_url": "https://x.com/TimJayas/status/2129114951222731127",
+   "posted_at": "2026-12-05T07:25:36.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1206,
+     "height": 1514,
+     "duration_seconds": 24,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129114395599142912/img/HCl-oCSZnJWgsPQZ.jpg"
+    }
+   ],
+   "views": 34502,
+   "likes": 117,
+   "bookmarks": 27,
+   "views_checked_at": "2026-12-09T01:42:05.409Z",
+   "tools_reported": [
+    "Arena",
+    "GPT-6.2 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2110249491140071834",
    "category": "scene3d",
    "versions": [
@@ -7062,6 +7501,47 @@
    "tools_reported": [
     "Gemini 4 Carbon",
     "GPT-6 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129588817560830192",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "代码生成动画并排对比测试",
+    "en": "Code-generated animation side-by-side test"
+   },
+   "creator": {
+    "handle": "bebuu_ai",
+    "name": "bebu"
+   },
+   "original_post_url": "https://x.com/bebuu_ai/status/2129588817560830192",
+   "posted_at": "2026-12-06T14:48:34.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2560,
+     "height": 2638,
+     "duration_seconds": 38,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129585889563267072/img/UKTucOmUSrJ8wh3d.jpg"
+    }
+   ],
+   "views": 32361,
+   "likes": 285,
+   "bookmarks": 373,
+   "views_checked_at": "2026-12-09T01:53:09.088Z",
+   "tools_reported": [
+    "Qwen4-35B",
+    "Antigravity",
+    "oMLX",
+    "OpenCode"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -9318,6 +9798,45 @@
    "resources": []
   },
   {
+   "id": "2129254909304504651",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "Three.js 3D 场景渲染测试",
+    "en": "Three.js 3D scene rendering test"
+   },
+   "creator": {
+    "handle": "thtbee_",
+    "name": "Bee"
+   },
+   "original_post_url": "https://x.com/thtbee_/status/2129254909304504651",
+   "posted_at": "2026-12-05T16:41:44.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 53,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129252565863047168/img/wCrFjkl5BBGRmRi5.jpg"
+    }
+   ],
+   "views": 23556,
+   "likes": 627,
+   "bookmarks": 160,
+   "views_checked_at": "2026-12-09T01:42:05.409Z",
+   "tools_reported": [
+    "Arena",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2106050608599842846",
    "category": "mechanics",
    "versions": [
@@ -9683,6 +10202,48 @@
    "resources": []
   },
   {
+   "id": "2129300901936746853",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "纯代码像素风黑客帝国动画场景",
+    "en": "Animated pixel art Matrix scene in code"
+   },
+   "creator": {
+    "handle": "majidmanzarpour",
+    "name": "Majid Manzarpour"
+   },
+   "original_post_url": "https://x.com/majidmanzarpour/status/2129300901936746853",
+   "posted_at": "2026-12-05T19:44:30.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1616,
+     "height": 860,
+     "duration_seconds": 13,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129300685199962112/img/rrKcF3FBLKO8pqrc.jpg"
+    }
+   ],
+   "views": 22393,
+   "likes": 317,
+   "bookmarks": 183,
+   "views_checked_at": "2026-12-09T01:42:05.409Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/majidmanzarpour/status/2129300906487214288",
+    "length": 11124,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2129300901936746853"
+   },
+   "resources": []
+  },
+  {
    "id": "2122264764319666388",
    "category": "game",
    "versions": [
@@ -9973,6 +10534,44 @@
    "resources": []
   },
   {
+   "id": "2129316531108467042",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "支持手柄操作的游戏",
+    "en": "Game built with controller support"
+   },
+   "creator": {
+    "handle": "marktechson",
+    "name": "Mark Techson"
+   },
+   "original_post_url": "https://x.com/marktechson/status/2129316531108467042",
+   "posted_at": "2026-12-05T20:46:36.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 13,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129316240002854912/img/BUuj0usDlo_f9p_o.jpg"
+    }
+   ],
+   "views": 21191,
+   "likes": 501,
+   "bookmarks": 110,
+   "views_checked_at": "2026-12-09T01:42:05.409Z",
+   "tools_reported": [
+    "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2126684564907003995",
    "category": "ui",
    "versions": [
@@ -10127,6 +10726,42 @@
    "tools_reported": [
     "GPT-6.2 Astra"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129584047370150206",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "机器人工程交互式学习网站",
+    "en": "Robotics engineering interactive learning site"
+   },
+   "creator": {
+    "handle": "0xCodila",
+    "name": "codila"
+   },
+   "original_post_url": "https://x.com/0xCodila/status/2129584047370150206",
+   "posted_at": "2026-12-06T14:29:37.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3876,
+     "height": 2160,
+     "duration_seconds": 92,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129582649077301248/img/0wu41YAQBZJ9_DmA.jpg"
+    }
+   ],
+   "views": 20280,
+   "likes": 503,
+   "bookmarks": 570,
+   "views_checked_at": "2026-12-09T01:53:09.088Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -10708,6 +11343,46 @@
    "resources": []
   },
   {
+   "id": "2129762844325601517",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "《现代战争 2》Rust 地图 1v1 狙击机器人对战",
+    "en": "MW2 Rust 1v1 sniper bot match"
+   },
+   "creator": {
+    "handle": "vtroc7",
+    "name": "vtroc7"
+   },
+   "original_post_url": "https://x.com/vtroc7/status/2129762844325601517",
+   "posted_at": "2026-12-07T02:20:05.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1920,
+     "duration_seconds": 277,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129760948822974464/img/icG9RMZdQOFrE2GO.jpg"
+    }
+   ],
+   "views": 18964,
+   "likes": 123,
+   "bookmarks": 35,
+   "views_checked_at": "2026-12-09T02:08:02.162Z",
+   "tools_reported": [
+    "Claude Opus 5.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2123921248191479993",
    "category": "ui",
    "versions": [
@@ -10779,6 +11454,84 @@
    "bookmarks": 90,
    "views_checked_at": "2026-12-04T01:28:57.955Z",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130103704715976996",
+   "category": "physics",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "基于 Three.js 的软体变形物理模拟",
+    "en": "Deformable soft-body simulation in Three.js"
+   },
+   "creator": {
+    "handle": "majidmanzarpour",
+    "name": "Majid Manzarpour"
+   },
+   "original_post_url": "https://x.com/majidmanzarpour/status/2130103704715976996",
+   "posted_at": "2026-12-08T00:54:33.000Z",
+   "language": "it",
+   "media": [
+    {
+     "type": "video",
+     "width": 934,
+     "height": 636,
+     "duration_seconds": 18,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130103094247600128/img/CMk4VQSk-tTGaDhh.jpg"
+    }
+   ],
+   "views": 18657,
+   "likes": 341,
+   "bookmarks": 264,
+   "views_checked_at": "2026-12-09T02:08:02.162Z",
+   "tools_reported": [
+    "Tripo AI 3.5",
+    "NeDO",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129988435653902632",
+   "category": "scene3d",
+   "versions": [
+    "krypton"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "3D 水上飞机场景",
+    "en": "3D seaplane scene"
+   },
+   "creator": {
+    "handle": "LuminaBench",
+    "name": "Lumina"
+   },
+   "original_post_url": "https://x.com/LuminaBench/status/2129988435653902632",
+   "posted_at": "2026-12-07T17:16:30.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1942,
+     "height": 1272,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129987449862467584/img/gszbMfWjHyu5NRkY.jpg"
+    }
+   ],
+   "views": 18584,
+   "likes": 432,
+   "bookmarks": 63,
+   "views_checked_at": "2026-12-09T02:08:02.162Z",
+   "tools_reported": [
+    "Antigravity"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -11686,6 +12439,45 @@
    "resources": []
   },
   {
+   "id": "2129804659716243940",
+   "category": "motion",
+   "versions": [
+    "krypton"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "Blender 纯代码生成的 3D 火柴人打斗动画",
+    "en": "3D stickman fight animation in Blender"
+   },
+   "creator": {
+    "handle": "chetaslua",
+    "name": "Chetaslua"
+   },
+   "original_post_url": "https://x.com/chetaslua/status/2129804659716243940",
+   "posted_at": "2026-12-07T05:06:15.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 48,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129803792187281408/img/eWwMnv_5QNTVswu-.jpg"
+    }
+   ],
+   "views": 16867,
+   "likes": 234,
+   "bookmarks": 73,
+   "views_checked_at": "2026-12-09T02:08:02.162Z",
+   "tools_reported": [
+    "Blender",
+    "Higgsfield GPU"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124421508563149279",
    "category": "scene3d",
    "versions": [
@@ -11931,6 +12723,56 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129907270561468486",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt"
+   ],
+   "title": {
+    "zh": "Three.js 乐高积木版 R2-D2 建模",
+    "en": "LEGO R2-D2 build in Three.js"
+   },
+   "creator": {
+    "handle": "noclipepe",
+    "name": "noclipepe"
+   },
+   "original_post_url": "https://x.com/noclipepe/status/2129907270561468486",
+   "posted_at": "2026-12-07T11:53:59.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1200,
+     "height": 1200,
+     "duration_seconds": 43,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129906625301360640/img/xaggGYpmHCzwPuNl.jpg"
+    }
+   ],
+   "views": 16185,
+   "likes": 122,
+   "bookmarks": 55,
+   "views_checked_at": "2026-12-09T02:08:02.162Z",
+   "tools_reported": [
+    "Qwen4-35B",
+    "Opus 5.6",
+    "GPT-6.2 Astra",
+    "Three.js"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/noclipepe/status/2130016690956030398",
+    "length": 4945,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2129907270561468486"
+   },
    "resources": []
   },
   {
@@ -12319,6 +13161,54 @@
    "resources": []
   },
   {
+   "id": "2129454770297688133",
+   "category": "scene3d",
+   "versions": [
+    "carbon"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt"
+   ],
+   "title": {
+    "zh": "雨夜拉面巷实时 3D 高斯泼溅微缩场景",
+    "en": "Rainy ramen alley 3D Gaussian Splatting diorama"
+   },
+   "creator": {
+    "handle": "teddyaisi",
+    "name": "Teddy"
+   },
+   "original_post_url": "https://x.com/teddyaisi/status/2129454770297688133",
+   "posted_at": "2026-12-06T05:55:55.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1600,
+     "height": 1600,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129454542320521216/img/PLFfunVdRleOoNJn.jpg"
+    }
+   ],
+   "views": 14740,
+   "likes": 329,
+   "bookmarks": 270,
+   "views_checked_at": "2026-12-09T01:53:09.088Z",
+   "tools_reported": [
+    "Claude Opus 5.5",
+    "GPT-6.2-Astra"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/teddyaisi/status/2129454770297688133",
+    "length": 120,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2129454770297688133"
+   },
+   "resources": []
+  },
+  {
    "id": "2113321010913292308",
    "category": "scene3d",
    "versions": [
@@ -12357,6 +13247,42 @@
     "Gemini 4 Argon",
     "Kimi K3.1"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130074843793985717",
+   "category": "sim",
+   "versions": [
+    "krypton"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 3D 机器人与电路模拟器",
+    "en": "Interactive 3D robotics and circuit simulator"
+   },
+   "creator": {
+    "handle": "0xCarnagee",
+    "name": "Carnage"
+   },
+   "original_post_url": "https://x.com/0xCarnagee/status/2130074843793985717",
+   "posted_at": "2026-12-07T22:59:52.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130074679037591552/img/UDKTnx3sVBMPuwQg.jpg"
+    }
+   ],
+   "views": 14581,
+   "likes": 359,
+   "bookmarks": 338,
+   "views_checked_at": "2026-12-09T02:08:02.162Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -12526,6 +13452,42 @@
     "length": 29,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2116556350130163783"
    },
+   "resources": []
+  },
+  {
+   "id": "2129861673314037855",
+   "category": "svg",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "用提示词文本拼成的骑车鹈鹕",
+    "en": "Pelican riding a bicycle made of prompt text"
+   },
+   "creator": {
+    "handle": "chetaslua",
+    "name": "Chetaslua"
+   },
+   "original_post_url": "https://x.com/chetaslua/status/2129861673314037855",
+   "posted_at": "2026-12-07T08:52:48.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 85,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129860822059114496/img/5XvhGnBCUYh7Dliu.jpg"
+    }
+   ],
+   "views": 14097,
+   "likes": 271,
+   "bookmarks": 54,
+   "views_checked_at": "2026-12-09T02:08:02.162Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -13116,6 +14078,48 @@
     "Three.js"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130060247033401853",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "3D 小狗骨骼绑定与动作动画",
+    "en": "Rigged and animated 3D dog behavior"
+   },
+   "creator": {
+    "handle": "ziwenxu_",
+    "name": "Ziwen"
+   },
+   "original_post_url": "https://x.com/ziwenxu_/status/2130060247033401853",
+   "posted_at": "2026-12-07T22:01:52.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 43,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130060165885915136/img/k0cUuxJrSwI8g22t.jpg"
+    }
+   ],
+   "views": 11964,
+   "likes": 195,
+   "bookmarks": 192,
+   "views_checked_at": "2026-12-09T02:08:02.162Z",
+   "tools_reported": [
+    "Tripo H3.5",
+    "Blender",
+    "z-stack",
+    "Antigravity",
+    "nano bananas"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },
@@ -14039,6 +15043,42 @@
    "resources": []
   },
   {
+   "id": "2129632720112308686",
+   "category": "mechanics",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 3D 机器人工程实验室",
+    "en": "Interactive 3D robotics engineering lab"
+   },
+   "creator": {
+    "handle": "gippp69",
+    "name": "Gipp 🦅"
+   },
+   "original_post_url": "https://x.com/gippp69/status/2129632720112308686",
+   "posted_at": "2026-12-06T17:43:01.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129632248433364993/img/XnzFtaYh3lAJi6ho.jpg"
+    }
+   ],
+   "views": 9530,
+   "likes": 196,
+   "bookmarks": 175,
+   "views_checked_at": "2026-12-09T01:53:09.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2124205275272097970",
    "category": "scene3d",
    "versions": [
@@ -14114,6 +15154,51 @@
    "tools_reported": [
     "Gemini 4 Carbon",
     "Gemini 4 Argon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129286713595850935",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "结合开源库生成的流畅用户界面",
+    "en": "Smooth UI built with open-source libraries"
+   },
+   "creator": {
+    "handle": "zodchiii",
+    "name": "darkzodchi"
+   },
+   "original_post_url": "https://x.com/zodchiii/status/2129286713595850935",
+   "posted_at": "2026-12-05T18:48:07.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1440,
+     "duration_seconds": 17,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129286596415414273/img/4THL9csz576fTXNp.jpg"
+    }
+   ],
+   "views": 9302,
+   "likes": 182,
+   "bookmarks": 186,
+   "views_checked_at": "2026-12-09T01:42:05.409Z",
+   "tools_reported": [
+    "Sonner",
+    "Motion",
+    "Radix UI",
+    "React Bits",
+    "cmdk",
+    "GSAP",
+    "shadcn/ui",
+    "AutoAnimate"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -14308,6 +15393,44 @@
    "tools_reported": [
     "Gemini 4 Argon",
     "GPT-6 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129544906272334246",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "马林昆当纸艺立体微缩场景",
+    "en": "Malin Kundang paper diorama"
+   },
+   "creator": {
+    "handle": "paisalrvldo",
+    "name": "paisalrvldo.base.eth"
+   },
+   "original_post_url": "https://x.com/paisalrvldo/status/2129544906272334246",
+   "posted_at": "2026-12-06T11:54:05.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 58,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129544854229377024/img/hBYPNeUu8xgMDEMU.jpg"
+    }
+   ],
+   "views": 9038,
+   "likes": 220,
+   "bookmarks": 176,
+   "views_checked_at": "2026-12-09T01:53:09.088Z",
+   "tools_reported": [
+    "Three.js"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -15085,6 +16208,42 @@
    "resources": []
   },
   {
+   "id": "2129662227028525319",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 3D 机器人工程学习游戏",
+    "en": "Interactive 3D robotics engineering game"
+   },
+   "creator": {
+    "handle": "0xCarnagee",
+    "name": "Carnage"
+   },
+   "original_post_url": "https://x.com/0xCarnagee/status/2129662227028525319",
+   "posted_at": "2026-12-06T19:40:16.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 2700,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129590699666374656/img/MIIuEO8pm8Hc6abL.jpg"
+    }
+   ],
+   "views": 6530,
+   "likes": 135,
+   "bookmarks": 134,
+   "views_checked_at": "2026-12-09T01:53:09.088Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2114392673947709526",
    "category": "scene3d",
    "versions": [
@@ -15199,6 +16358,46 @@
    "views_checked_at": "2026-11-18T08:55:04.095Z",
    "tools_reported": [
     "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2129589293601714470",
+   "category": "sim",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "16 位像素风首尔城市模拟",
+    "en": "16-bit pixel art Seoul city simulation"
+   },
+   "creator": {
+    "handle": "dextune",
+    "name": "DEXTUNE"
+   },
+   "original_post_url": "https://x.com/dextune/status/2129589293601714470",
+   "posted_at": "2026-12-06T14:50:28.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 25,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129589123673628672/img/0XuNUGNlR8PjeLnD.jpg"
+    }
+   ],
+   "views": 5586,
+   "likes": 140,
+   "bookmarks": 103,
+   "views_checked_at": "2026-12-09T01:53:09.088Z",
+   "tools_reported": [
+    "Vanilla JavaScript",
+    "HTML5 Canvas",
+    "CSS"
    ],
    "reference_assets": false,
    "prompt": null,

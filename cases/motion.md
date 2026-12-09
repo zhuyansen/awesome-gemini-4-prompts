@@ -1,9 +1,11 @@
 # Animation
 
-62 works, 7 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+68 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
+| [Brain MRI slice animation](https://x.com/Legendaryy/status/2129195557256073463) | Gemini 4 | — | [@Legendaryy](https://x.com/Legendaryy) | — |
+| [Matrix code animation](https://x.com/chetaslua/status/2129901556812435675) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Coded music video 'The Current Thing'](https://x.com/anabology/status/2124322570652528876) | Gemini 4 | — | [@anabology](https://x.com/anabology) | — |
 | [J-Horror MiniDV train short film](https://x.com/teddyaisi/status/2126184852148138338) | Gemini 4 | Claude, GPT | [@teddyaisi](https://x.com/teddyaisi) | — |
 | [Model comparison video generation](https://x.com/EnvolDev/status/2111175666398048620) | Argon | Claude, GPT | [@EnvolDev](https://x.com/EnvolDev) | — |
@@ -23,6 +25,7 @@
 | [ASCII pelican riding a bicycle](https://x.com/chetaslua/status/2123831991061840145) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Four-model animation benchmark](https://x.com/higgsfield_ai/status/2111526194248286413) | Argon | Claude, GPT, DeepSeek | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Claude vs Gemini roast battle](https://x.com/whydeso/status/2110649723497394405) | Argon | Claude | [@whydeso](https://x.com/whydeso) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110649723497394405) |
+| [Pelican riding bicycle across ten environments](https://x.com/bebuu_ai/status/2129196321680904551) | Gemini 4 | — | [@bebuu_ai](https://x.com/bebuu_ai) | — |
 | [Launch video for a new AI model](https://x.com/whydeso/status/2123455226191691813) | Gemini 4 | Claude, GPT | [@whydeso](https://x.com/whydeso) | — |
 | [Zombie hand model comparison](https://x.com/noclipepe/status/2116445289468850366) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116445289468850366) |
 | [Sketch-style anime fight scene animation](https://x.com/WinterArc2125/status/2125304389539975350) | Gemini 4 | — | [@WinterArc2125](https://x.com/WinterArc2125) | — |
@@ -36,6 +39,7 @@
 | [Tiny character animation comparison](https://x.com/0xPorterio/status/2116108534051905642) | Carbon | Claude | [@0xPorterio](https://x.com/0xPorterio) | — |
 | [Ink style animation comparison](https://x.com/renoiseai/status/2110290068514762969) | Argon | Claude | [@renoiseai](https://x.com/renoiseai) | — |
 | [Holographic 3D parallax collectible card animation](https://x.com/DeepBlueX0/status/2124148150525128836) | Gemini 4 | GPT, Grok | [@DeepBlueX0](https://x.com/DeepBlueX0) | — |
+| [Code-generated animation side-by-side test](https://x.com/bebuu_ai/status/2129588817560830192) | Gemini 4 | — | [@bebuu_ai](https://x.com/bebuu_ai) | — |
 | [Teaser video with text and animations](https://x.com/Saboo_Shubham_/status/2126204647845335270) | Gemini 4 | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
 | [AI labs as stick figures](https://x.com/chetaslua/status/2123517124169834605) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Ink-style cinematic animation comparison](https://x.com/higgsfield_ai/status/2110530184550236232) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
@@ -46,6 +50,7 @@
 | [4K pure 7-bit ASCII Iron Man scene](https://x.com/lyraxana/status/2125671539463078081) | Gemini 4 | — | [@lyraxana](https://x.com/lyraxana) | — |
 | [Animated Gojo domain expansion sketch](https://x.com/notjazii/status/2124917188742242616) | Gemini 4 | — | [@notjazii](https://x.com/notjazii) | — |
 | [News documentary short on Jensen Huang](https://x.com/369Serena/status/2125137350590374110) | Gemini 4 | — | [@369Serena](https://x.com/369Serena) | — |
+| [Animated pixel art Matrix scene in code](https://x.com/majidmanzarpour/status/2129300901936746853) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2129300901936746853) |
 | [Colorful train 3D animation](https://x.com/lemomo_ai/status/2126969055055888486) | Gemini 4 | — | [@lemomo_ai](https://x.com/lemomo_ai) | — |
 | [Image-to-3D motion teaser](https://x.com/ai_for_success/status/2124572099750891577) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [Code-built WebGPU audiovisual scene](https://x.com/ivanfioravanti/status/2126538306292720039) | Gemini 4 | — | [@ivanfioravanti](https://x.com/ivanfioravanti) | — |
@@ -55,6 +60,7 @@
 | [At the Mountains of Madness motion comic](https://x.com/op7418/status/2127721859643003234) | Gemini 4 | — | [@op7418](https://x.com/op7418) | — |
 | [One-shot model debut motion sequence](https://x.com/liu8in/status/2123948163539329148) | Gemini 4 | Claude | [@liu8in](https://x.com/liu8in) | — |
 | [Cinematic film for a camera lens](https://x.com/karankendre/status/2126591745131786427) | Carbon / Hydrogen | — | [@karankendre](https://x.com/karankendre) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126591745131786427) |
+| [3D stickman fight animation in Blender](https://x.com/chetaslua/status/2129804659716243940) | Krypton | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Promotional video style animation](https://x.com/hernes_vr/status/2123941250797908029) | Gemini 4 | — | [@hernes_vr](https://x.com/hernes_vr) | — |
 | [64KB single-file code demo with generated music](https://x.com/Avenoxai/status/2123782371505999968) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123782371505999968) |
 | [Motion graphics model comparison](https://x.com/deweytn/status/2118809236046246316) | Hydrogen | Claude | [@deweytn](https://x.com/deweytn) | — |

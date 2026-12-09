@@ -1,6 +1,6 @@
 # Simulations
 
-11 works, 1 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+13 works, 1 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -12,6 +12,8 @@
 | [Traffic simulation model cost comparison](https://x.com/kinderlayer/status/2110405479658631361) | Argon | Claude, GPT, Kimi | [@kinderlayer](https://x.com/kinderlayer) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110405479658631361) |
 | [Live air traffic control comparison](https://x.com/anxuanng/status/2112249972850917704) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
 | [Live 3D satellite orbital tracker](https://x.com/DynamicWebPaige/status/2124698835801031129) | Gemini 4 | — | [@DynamicWebPaige](https://x.com/DynamicWebPaige) | — |
+| [Interactive 3D robotics and circuit simulator](https://x.com/0xCarnagee/status/2130074843793985717) | Krypton | — | [@0xCarnagee](https://x.com/0xCarnagee) | — |
 | [Airline disruption flight map](https://x.com/SidraMiconi/status/2122766829550764271) | Hydrogen | — | [@SidraMiconi](https://x.com/SidraMiconi) | — |
 | [Rocket launch simulation model comparison](https://x.com/RafaCrackYT/status/2112573104996089906) | Argon | Claude, DeepSeek, MiniMax | [@RafaCrackYT](https://x.com/RafaCrackYT) | — |
 | [Wind-driven explosion plume dispersion model](https://x.com/DanielleFong/status/2124678987725336848) | Gemini 4 | — | [@DanielleFong](https://x.com/DanielleFong) | — |
+| [16-bit pixel art Seoul city simulation](https://x.com/dextune/status/2129589293601714470) | Gemini 4 | — | [@dextune](https://x.com/dextune) | — |

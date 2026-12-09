@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写代码**做出来的作品：3D 场景、物理与材质模拟、机械剖面、游戏、网页和 SVG。共 **361** 个，原帖播放都过 5,000，合计 20,977,219 次播放；其中 **223** 个是和 Claude、GPT 等模型的同题对比，**78** 个附作者公开的提示词（30 条完整提示词）。每天自动更新（最近一次：2026-12-08）。
+X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写代码**做出来的作品：3D 场景、物理与材质模拟、机械剖面、游戏、网页和 SVG。共 **391** 个，原帖播放都过 5,000，合计 23,134,825 次播放；其中 **228** 个是和 Claude、GPT 等模型的同题对比，**82** 个附作者公开的提示词（33 条完整提示词）。每天自动更新（最近一次：2026-12-09）。
 
 在线浏览（视频直接播放、提示词一键复制、按版本和对比对象筛选）：**[jasonzhu.ai/zh/prompts/gemini-4](https://jasonzhu.ai/zh/prompts/gemini-4)**
 
@@ -17,18 +17,18 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2117276551247278264"><img src="https://pbs.twimg.com/amplify_video_thumb/2117276182257553408/img/GidNEbWi_hca4iM_.jpg" width="200" alt="巨型机器人动画场景模型对比"></a><br><sub>巨型机器人动画场景模型对比</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2116606788241969445"><img src="https://pbs.twimg.com/amplify_video_thumb/2116604145687818240/img/LRu0KWixYUeTJFXD.jpg" width="200" alt="星形发动机动画模型对比"></a><br><sub>星形发动机动画模型对比</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2110442447495127067"><img src="https://pbs.twimg.com/amplify_video_thumb/2110442137024131072/img/d8juT3iFpz9ALThF.jpg" width="200" alt="Gemini 4 Argon与Opus 5.5同任务对比测试"></a><br><sub>Gemini 4 Argon与Opus 5.5同任务对比测试</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2122221106304352257"><img src="https://pbs.twimg.com/amplify_video_thumb/2122218654523887617/img/fiXKOEozYPu62OdX.jpg" width="200" alt="电动机原理剖面动画"></a><br><sub>电动机原理剖面动画</sub></td>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2129518774395015464"><img src="https://pbs.twimg.com/amplify_video_thumb/2129518695219068928/img/48Zh-iqhGkLKYKO6.jpg" width="200" alt="乐高捉鬼敢死队 Ecto-1 战车模型"></a><br><sub>乐高捉鬼敢死队 Ecto-1 战车模型</sub></td>
   </tr>
 </table>
 
-[3D 场景](#3d-场景)（141） · [物理与材质](#物理与材质)（26） · [机械原理](#机械原理)（22） · [游戏](#游戏)（31） · [模拟系统](#模拟系统)（11） · [网页与界面](#网页与界面)（51） · [SVG 绘图](#svg-绘图)（17） · [动画短片](#动画短片)（62）
+[3D 场景](#3d-场景)（151） · [物理与材质](#物理与材质)（27） · [机械原理](#机械原理)（23） · [游戏](#游戏)（34） · [模拟系统](#模拟系统)（13） · [网页与界面](#网页与界面)（57） · [SVG 绘图](#svg-绘图)（18） · [动画短片](#动画短片)（68）
 
-- **版本**（一个帖子写了几个版本就各算一次）：Gemini 4 167 · Argon 113 · Carbon 60 · Hydrogen 33 · Krypton 10 · Pro 4
-- **同题对比的对象**：Claude 200 · GPT 90 · DeepSeek 16 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 5 · MiniMax 5
+- **版本**（一个帖子写了几个版本就各算一次）：Gemini 4 192 · Argon 113 · Carbon 61 · Hydrogen 33 · Krypton 14 · Pro 4
+- **同题对比的对象**：Claude 203 · GPT 93 · DeepSeek 16 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
 
 ## 3D 场景
 
-141 个作品 · [完整清单](cases/scene3d.zh-CN.md)
+151 个作品 · [完整清单](cases/scene3d.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 物理与材质
 
-26 个作品 · [完整清单](cases/physics.zh-CN.md)
+27 个作品 · [完整清单](cases/physics.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 机械原理
 
-22 个作品 · [完整清单](cases/mechanics.zh-CN.md)
+23 个作品 · [完整清单](cases/mechanics.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 游戏
 
-31 个作品 · [完整清单](cases/game.zh-CN.md)
+34 个作品 · [完整清单](cases/game.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 模拟系统
 
-11 个作品 · [完整清单](cases/sim.zh-CN.md)
+13 个作品 · [完整清单](cases/sim.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -103,7 +103,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 网页与界面
 
-51 个作品 · [完整清单](cases/ui.zh-CN.md)
+57 个作品 · [完整清单](cases/ui.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## SVG 绘图
 
-17 个作品 · [完整清单](cases/svg.zh-CN.md)
+18 个作品 · [完整清单](cases/svg.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -133,7 +133,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 动画短片
 
-62 个作品 · [完整清单](cases/motion.zh-CN.md)
+68 个作品 · [完整清单](cases/motion.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -141,14 +141,14 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 | [纯代码驱动的歌唱 ASCII 字符动画](https://x.com/chetaslua/status/2124460788501106722) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124460788501106722) |
 | [Claude与Gemini互怼对比](https://x.com/whydeso/status/2110649723497394405) | Argon | Claude | [@whydeso](https://x.com/whydeso) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110649723497394405) |
 | [丧尸手生成效果对比](https://x.com/noclipepe/status/2116445289468850366) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2116445289468850366) |
+| [纯代码像素风黑客帝国动画场景](https://x.com/majidmanzarpour/status/2129300901936746853) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2129300901936746853) |
 | [相机镜头宣传短片](https://x.com/karankendre/status/2126591745131786427) | Carbon / Hydrogen | — | [@karankendre](https://x.com/karankendre) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2126591745131786427) |
 | [64KB 单文件代码生成画面与音乐](https://x.com/Avenoxai/status/2123782371505999968) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2123782371505999968) |
 | [代码驱动的 20 秒产品发布短片](https://x.com/shmidtqq/status/2126744146434269381) | Gemini 4 | — | [@shmidtqq](https://x.com/shmidtqq) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2126744146434269381) |
-| [编程生成的《The Current Thing》音乐视频](https://x.com/anabology/status/2124322570652528876) | Gemini 4 | — | [@anabology](https://x.com/anabology) | — |
 
 ## 收录标准
 
-- 创作者本人的原帖，视频或图片是原帖自带的，原帖播放不低于 5,000（快照 2026-12-07）。
+- 创作者本人的原帖，视频或图片是原帖自带的，原帖播放不低于 5,000（快照 2026-12-09）。
 - 作者自己写的正文说用了 Gemini 4，只在引用别人帖子里提到的不算。只收 Gemini 4 写代码做出来的东西；Nano Banana、Imagen、Veo 直接出的图和视频不收。同题对比照收。
 - 版本按作者的写法标注。**模型归属以作者自述为准，没有逐条复现。**
 - 提示词只收作者本人公开的：原帖正文、作者自己的回复、回复里的截图、作者给的链接，原文照录。没公开提示词的作品照常收录，提示词一栏留空。

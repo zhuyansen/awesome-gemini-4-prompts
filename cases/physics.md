@@ -1,6 +1,6 @@
 # Physics & materials
 
-26 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+27 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@
 | [Soft-body physics simulation comparison](https://x.com/higgsfield_ai/status/2110471008285282669) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Jelly DVD screensaver comparison](https://x.com/0xRhinoX/status/2117682945116774562) | Carbon | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2117682945116774562) |
 | [3D modelling physics comparison](https://x.com/higgsfield_ai/status/2110421012542366141) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
+| [Deformable soft-body simulation in Three.js](https://x.com/majidmanzarpour/status/2130103704715976996) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [Jelly Rubik's cube model comparison](https://x.com/0xRhinoX/status/2116950986661171337) | Argon | Claude, GPT, DeepSeek | [@0xRhinoX](https://x.com/0xRhinoX) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116950986661171337) |
 | [3D canal and windmill scene model comparison](https://x.com/vib3coded/status/2110329593441796383) | Argon | Claude, GPT | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110329593441796383) |
 | [3D humanoid robot simulation comparison](https://x.com/AI_Screening/status/2110056429931610237) | Argon | Claude | [@AI_Screening](https://x.com/AI_Screening) | — |

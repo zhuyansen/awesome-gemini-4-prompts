@@ -1,6 +1,6 @@
 # 物理与材质
 
-共 26 个作品，其中 11 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 27 个作品，其中 11 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@
 | [软体物理模拟效果对比](https://x.com/higgsfield_ai/status/2110471008285282669) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [果冻DVD屏保对比](https://x.com/0xRhinoX/status/2117682945116774562) | Carbon | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2117682945116774562) |
 | [3D建模物理效果对比](https://x.com/higgsfield_ai/status/2110421012542366141) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
+| [基于 Three.js 的软体变形物理模拟](https://x.com/majidmanzarpour/status/2130103704715976996) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [果冻魔方模型对比](https://x.com/0xRhinoX/status/2116950986661171337) | Argon | Claude, GPT, DeepSeek | [@0xRhinoX](https://x.com/0xRhinoX) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2116950986661171337) |
 | [运河风车3D场景模型对比](https://x.com/vib3coded/status/2110329593441796383) | Argon | Claude, GPT | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2110329593441796383) |
 | [3D人形机器人仿真对比](https://x.com/AI_Screening/status/2110056429931610237) | Argon | Claude | [@AI_Screening](https://x.com/AI_Screening) | — |

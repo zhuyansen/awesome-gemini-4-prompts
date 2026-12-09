@@ -1,6 +1,6 @@
 # Websites & UI
 
-51 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+57 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -12,14 +12,18 @@
 | [Frontend recreation comparison](https://x.com/fiapp_pro/status/2122014257667846338) | Hydrogen | GPT | [@fiapp_pro](https://x.com/fiapp_pro) | — |
 | [AI-built interface comparison](https://x.com/lengs4189/status/2122349952403927401) | Carbon | GPT | [@lengs4189](https://x.com/lengs4189) | — |
 | [Financial terminal UI recreation with live charts](https://x.com/carm1nee/status/2126861887430099262) | Gemini 4 | — | [@carm1nee](https://x.com/carm1nee) | — |
+| [App built to replace paid subscriptions](https://x.com/RyanSael/status/2129487948794200520) | Gemini 4 | — | [@RyanSael](https://x.com/RyanSael) | — |
 | [Windows XP desktop recreation](https://x.com/0xRhinoX/status/2124585541328896367) | Gemini 4 | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [Windows 7 desktop recreation in the browser](https://x.com/0xRhinoX/status/2124943461107576865) | Gemini 4 | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [Pen-drawing style image converter tool](https://x.com/kiyoshi_shin/status/2126206684221841801) | Gemini 4 | — | [@kiyoshi_shin](https://x.com/kiyoshi_shin) | — |
 | [Multi-model same-prompt visual output comparison](https://x.com/JamesMalsawm/status/2123967133084516858) | Gemini 4 | Claude, GPT | [@JamesMalsawm](https://x.com/JamesMalsawm) | — |
 | [Animated UI components based on reference images](https://x.com/op7418/status/2123269503736070603) | Gemini 4 | Claude | [@op7418](https://x.com/op7418) | — |
+| [Offline family medical assistant app](https://x.com/ai_for_success/status/2129575728962482211) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [Ad-free personalized TV interface](https://x.com/Saboo_Shubham_/status/2122033244627689692) | Carbon | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
+| [Light liquid glass smart home UI layouts](https://x.com/ianneo_ai/status/2129499012562919492) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
 | [UI and interaction test](https://x.com/amihai/status/2123411465143009414) | Gemini 4 | — | [@amihai](https://x.com/amihai) | — |
 | [Illustration layer decomposition and export tool](https://x.com/notoro_ai/status/2127046283684962727) | Gemini 4 | — | [@notoro_ai](https://x.com/notoro_ai) | — |
+| [Interactive 808, synth, and looper live set](https://x.com/Kakiaraara/status/2129823579730751826) | Gemini 4 | — | [@Kakiaraara](https://x.com/Kakiaraara) | — |
 | [Procedural normal map and PBR material generator](https://x.com/WrongNebula/status/2124037902594387991) | Gemini 4 | — | [@WrongNebula](https://x.com/WrongNebula) | — |
 | [Pinch to change text detail](https://x.com/illscience/status/2123565303384932712) | Gemini 4 | — | [@illscience](https://x.com/illscience) | — |
 | [Interactive visualization of a preStep workflow](https://x.com/antiAIvo/status/2122886670240669809) | Hydrogen | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |
@@ -41,6 +45,7 @@
 | [Landing page with and without a design skill](https://x.com/blueemi99/status/2125330110806888928) | Gemini 4 | Claude | [@blueemi99](https://x.com/blueemi99) | — |
 | [Exercise technique analysis video overlay HUD](https://x.com/bynia_m/status/2126684564907003995) | Gemini 4 | Claude | [@bynia_m](https://x.com/bynia_m) | — |
 | [Side-by-side build time comparison](https://x.com/Dav338876/status/2123811456525459754) | Gemini 4 | GPT | [@Dav338876](https://x.com/Dav338876) | — |
+| [Robotics engineering interactive learning site](https://x.com/0xCodila/status/2129584047370150206) | Gemini 4 | — | [@0xCodila](https://x.com/0xCodila) | — |
 | [Interactive web UI elements demo](https://x.com/csaba_kissi/status/2123727410642427904) | Gemini 4 | — | [@csaba_kissi](https://x.com/csaba_kissi) | — |
 | [Side-by-side build time and cost comparison](https://x.com/ZryMiller/status/2123921248191479993) | Gemini 4 | Claude | [@ZryMiller](https://x.com/ZryMiller) | — |
 | [Interactive UI design with micro-animations](https://x.com/ianneo_ai/status/2128141346666099153) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
@@ -52,6 +57,7 @@
 | [Haunted house website comparison](https://x.com/keydol123/status/2116556350130163783) | Carbon | Claude | [@keydol123](https://x.com/keydol123) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116556350130163783) |
 | [Interactive recorder guide](https://x.com/nin222/status/2121877676042682538) | Hydrogen | — | [@nin222](https://x.com/nin222) | — |
 | [Side-by-side model coding comparison](https://x.com/DavidOndrej1/status/2124147232635035902) | Gemini 4 | Claude, GPT | [@DavidOndrej1](https://x.com/DavidOndrej1) | — |
+| [Smooth UI built with open-source libraries](https://x.com/zodchiii/status/2129286713595850935) | Gemini 4 | — | [@zodchiii](https://x.com/zodchiii) | — |
 | [Interactive HTML code and state machine viewer](https://x.com/antiAIvo/status/2124028084022353961) | Gemini 4 | — | [@antiAIvo](https://x.com/antiAIvo) | — |
 | [Frontend pages across model versions](https://x.com/Lentils80/status/2121868841345237315) | Argon / Carbon / Krypton | — | [@Lentils80](https://x.com/Lentils80) | — |
 | [Explorer of 17,547 menus across 164 years](https://x.com/alexanderchen/status/2126100769808257294) | Gemini 4 | — | [@alexanderchen](https://x.com/alexanderchen) | — |

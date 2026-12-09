@@ -1,6 +1,6 @@
 # 游戏
 
-共 31 个作品，其中 2 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 34 个作品，其中 2 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -21,9 +21,11 @@
 | [动漫格斗游戏开发对比测试](https://x.com/higgsfield_ai/status/2110449758439723292) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [可玩小游戏原型](https://x.com/PlayAstrocade/status/2127837074363674715) | Gemini 4 | Claude, GPT | [@PlayAstrocade](https://x.com/PlayAstrocade) | — |
 | [体素堆叠帆船游戏](https://x.com/chetaslua/status/2122264764319666388) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
+| [支持手柄操作的游戏](https://x.com/marktechson/status/2129316531108467042) | Gemini 4 | — | [@marktechson](https://x.com/marktechson) | — |
 | [单个 HTML 文件的着色器渲染网页游戏](https://x.com/kevin_t_ngo/status/2125001629850345678) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [赛博朋克游戏开发对比](https://x.com/higgsfield_ai/status/2110417458846916697) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [根据参考视频生成的网页小游戏](https://x.com/thebuggeddev/status/2126560362988527728) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
+| [《现代战争 2》Rust 地图 1v1 狙击机器人对战](https://x.com/vtroc7/status/2129762844325601517) | Gemini 4 | Claude | [@vtroc7](https://x.com/vtroc7) | — |
 | [带转场效果的 3D 汽车驾驶场景](https://x.com/thtbee_/status/2127809818425704522) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [3D 耐力赛车游戏](https://x.com/vamsibatchuk/status/2124254359831691388) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [GTA 风格开放世界城市游戏](https://x.com/ivanainai/status/2124273127614017837) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |
@@ -35,3 +37,4 @@
 | [Unity 机甲动作连招原型](https://x.com/ShadeLurk/status/2124017427914911930) | Carbon | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
 | [受 GTA 启发的浏览器开放世界游戏](https://x.com/btn0s/status/2127595681909186616) | Gemini 4 | — | [@btn0s](https://x.com/btn0s) | — |
 | [二维沙盒村庄游戏](https://x.com/marcthecreatorr/status/2122266495216459841) | Hydrogen | Qwen | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
+| [交互式 3D 机器人工程学习游戏](https://x.com/0xCarnagee/status/2129662227028525319) | Gemini 4 | — | [@0xCarnagee](https://x.com/0xCarnagee) | — |

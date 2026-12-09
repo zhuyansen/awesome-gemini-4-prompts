@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 51 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 57 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -12,14 +12,18 @@
 | [前端页面复刻对比](https://x.com/fiapp_pro/status/2122014257667846338) | Hydrogen | GPT | [@fiapp_pro](https://x.com/fiapp_pro) | — |
 | [AI 制作的界面对比](https://x.com/lengs4189/status/2122349952403927401) | Carbon | GPT | [@lengs4189](https://x.com/lengs4189) | — |
 | [带实时图表的金融终端界面复刻](https://x.com/carm1nee/status/2126861887430099262) | Gemini 4 | — | [@carm1nee](https://x.com/carm1nee) | — |
+| [替代付费订阅的自制应用](https://x.com/RyanSael/status/2129487948794200520) | Gemini 4 | — | [@RyanSael](https://x.com/RyanSael) | — |
 | [Windows XP 桌面界面复刻](https://x.com/0xRhinoX/status/2124585541328896367) | Gemini 4 | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [浏览器中重现的 Windows 7 桌面](https://x.com/0xRhinoX/status/2124943461107576865) | Gemini 4 | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [钢笔画风格图像重绘工具](https://x.com/kiyoshi_shin/status/2126206684221841801) | Gemini 4 | — | [@kiyoshi_shin](https://x.com/kiyoshi_shin) | — |
 | [多模型同提示词输出效果对比](https://x.com/JamesMalsawm/status/2123967133084516858) | Gemini 4 | Claude, GPT | [@JamesMalsawm](https://x.com/JamesMalsawm) | — |
 | [基于参考图制作的动态界面组件](https://x.com/op7418/status/2123269503736070603) | Gemini 4 | Claude | [@op7418](https://x.com/op7418) | — |
+| [离线家庭医疗助手应用](https://x.com/ai_for_success/status/2129575728962482211) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [无广告个性化电视界面](https://x.com/Saboo_Shubham_/status/2122033244627689692) | Carbon | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
+| [浅色液态玻璃智能家居首页布局](https://x.com/ianneo_ai/status/2129499012562919492) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
 | [界面与交互测试](https://x.com/amihai/status/2123411465143009414) | Gemini 4 | — | [@amihai](https://x.com/amihai) | — |
 | [插画自动分层与矢量导出工具](https://x.com/notoro_ai/status/2127046283684962727) | Gemini 4 | — | [@notoro_ai](https://x.com/notoro_ai) | — |
+| [交互式 808 鼓机与合成器现场演出系统](https://x.com/Kakiaraara/status/2129823579730751826) | Gemini 4 | — | [@Kakiaraara](https://x.com/Kakiaraara) | — |
 | [程序化法线贴图与 PBR 材质生成器](https://x.com/WrongNebula/status/2124037902594387991) | Gemini 4 | — | [@WrongNebula](https://x.com/WrongNebula) | — |
 | [双指缩放调整文字详略](https://x.com/illscience/status/2123565303384932712) | Gemini 4 | — | [@illscience](https://x.com/illscience) | — |
 | [preStep 工作流程交互式可视化](https://x.com/antiAIvo/status/2122886670240669809) | Hydrogen | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |
@@ -41,6 +45,7 @@
 | [使用与不使用设计技能的落地页对比](https://x.com/blueemi99/status/2125330110806888928) | Gemini 4 | Claude | [@blueemi99](https://x.com/blueemi99) | — |
 | [运动动作分析与视频叠加 HUD](https://x.com/bynia_m/status/2126684564907003995) | Gemini 4 | Claude | [@bynia_m](https://x.com/bynia_m) | — |
 | [双模型构建耗时对比](https://x.com/Dav338876/status/2123811456525459754) | Gemini 4 | GPT | [@Dav338876](https://x.com/Dav338876) | — |
+| [机器人工程交互式学习网站](https://x.com/0xCodila/status/2129584047370150206) | Gemini 4 | — | [@0xCodila](https://x.com/0xCodila) | — |
 | [网页界面元素设计演示](https://x.com/csaba_kissi/status/2123727410642427904) | Gemini 4 | — | [@csaba_kissi](https://x.com/csaba_kissi) | — |
 | [双模型构建耗时与成本对比](https://x.com/ZryMiller/status/2123921248191479993) | Gemini 4 | Claude | [@ZryMiller](https://x.com/ZryMiller) | — |
 | [带微动效的网页界面设计](https://x.com/ianneo_ai/status/2128141346666099153) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
@@ -52,6 +57,7 @@
 | [闹鬼房屋网站对比](https://x.com/keydol123/status/2116556350130163783) | Carbon | Claude | [@keydol123](https://x.com/keydol123) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2116556350130163783) |
 | [互动竖笛指法指南](https://x.com/nin222/status/2121877676042682538) | Hydrogen | — | [@nin222](https://x.com/nin222) | — |
 | [多模型编程效果同屏对比](https://x.com/DavidOndrej1/status/2124147232635035902) | Gemini 4 | Claude, GPT | [@DavidOndrej1](https://x.com/DavidOndrej1) | — |
+| [结合开源库生成的流畅用户界面](https://x.com/zodchiii/status/2129286713595850935) | Gemini 4 | — | [@zodchiii](https://x.com/zodchiii) | — |
 | [交互式源码与动态状态机可视化页面](https://x.com/antiAIvo/status/2124028084022353961) | Gemini 4 | — | [@antiAIvo](https://x.com/antiAIvo) | — |
 | [不同模型版本的前端页面](https://x.com/Lentils80/status/2121868841345237315) | Argon / Carbon / Krypton | — | [@Lentils80](https://x.com/Lentils80) | — |
 | [164 年间 17547 份菜单探索应用](https://x.com/alexanderchen/status/2126100769808257294) | Gemini 4 | — | [@alexanderchen](https://x.com/alexanderchen) | — |

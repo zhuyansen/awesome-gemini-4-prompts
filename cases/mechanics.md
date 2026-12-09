@@ -1,6 +1,6 @@
 # Machines & cutaways
 
-22 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+23 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -25,4 +25,5 @@
 | [Cutaway hand pump animation comparison](https://x.com/kinderlayer/status/2115399473006334204) | Argon | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [Three-way model comparison on a mechanical flower](https://x.com/alannnfx/status/2103750054607565014) | Pro | Claude, GPT | [@alannnfx](https://x.com/alannnfx) | — |
 | [Four-model test of a stone hand pump pumping water](https://x.com/kinderlayer/status/2115039207856988553) | Argon | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
+| [Interactive 3D robotics engineering lab](https://x.com/gippp69/status/2129632720112308686) | Gemini 4 | — | [@gippp69](https://x.com/gippp69) | — |
 | [X-ray and exploded café racer 3D model](https://x.com/dromexa/status/2115802517942497491) | Carbon | Claude | [@dromexa](https://x.com/dromexa) | — |

@@ -1,6 +1,6 @@
 # Games
 
-31 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+34 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -21,9 +21,11 @@
 | [Anime combat game dev comparison](https://x.com/higgsfield_ai/status/2110449758439723292) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Interactive game prototype](https://x.com/PlayAstrocade/status/2127837074363674715) | Gemini 4 | Claude, GPT | [@PlayAstrocade](https://x.com/PlayAstrocade) | — |
 | [Voxel-stacked sailing game](https://x.com/chetaslua/status/2122264764319666388) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
+| [Game built with controller support](https://x.com/marktechson/status/2129316531108467042) | Gemini 4 | — | [@marktechson](https://x.com/marktechson) | — |
 | [Shader-rendered browser game in one HTML file](https://x.com/kevin_t_ngo/status/2125001629850345678) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
 | [Cyberpunk game dev comparison](https://x.com/higgsfield_ai/status/2110417458846916697) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Playable web game generated from video](https://x.com/thebuggeddev/status/2126560362988527728) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
+| [MW2 Rust 1v1 sniper bot match](https://x.com/vtroc7/status/2129762844325601517) | Gemini 4 | Claude | [@vtroc7](https://x.com/vtroc7) | — |
 | [Interactive 3D car driving scene with transitions](https://x.com/thtbee_/status/2127809818425704522) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [3D endurance racing game](https://x.com/vamsibatchuk/status/2124254359831691388) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [GTA-style open-world city game](https://x.com/ivanainai/status/2124273127614017837) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |
@@ -35,3 +37,4 @@
 | [Mecha action combat prototype in Unity](https://x.com/ShadeLurk/status/2124017427914911930) | Carbon | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
 | [Browser open-world game inspired by GTA](https://x.com/btn0s/status/2127595681909186616) | Gemini 4 | — | [@btn0s](https://x.com/btn0s) | — |
 | [2D sandbox village game](https://x.com/marcthecreatorr/status/2122266495216459841) | Hydrogen | Qwen | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
+| [Interactive 3D robotics engineering game](https://x.com/0xCarnagee/status/2129662227028525319) | Gemini 4 | — | [@0xCarnagee](https://x.com/0xCarnagee) | — |
