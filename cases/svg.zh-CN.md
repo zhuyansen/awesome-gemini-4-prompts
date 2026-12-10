@@ -1,6 +1,6 @@
 # SVG 绘图
 
-共 18 个作品，其中 2 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 19 个作品，其中 2 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -20,5 +20,6 @@
 | [Google 表格中的代码绘画](https://x.com/vamsibatchuk/status/2122818435381948724) | Hydrogen | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [PS5 手柄 SVG 模型对比](https://x.com/marcthecreatorr/status/2116148349791346698) | Carbon | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [SVG 人像对比](https://x.com/dummerspast39/status/2122306306409107677) | Krypton | Claude | [@dummerspast39](https://x.com/dummerspast39) | — |
+| [逐笔绘制用户头像对比](https://x.com/YunYouJun/status/2130342123832791311) | Gemini 4 | Claude, GPT | [@YunYouJun](https://x.com/YunYouJun) | — |
 | [纯代码绘图](https://x.com/chetaslua/status/2121909995533205543) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Sonnet 5.5 与 Gemini 4 Argon SVG绘图对比测试](https://x.com/notjazii/status/2110423328016220179) | Argon | Claude | [@notjazii](https://x.com/notjazii) | — |

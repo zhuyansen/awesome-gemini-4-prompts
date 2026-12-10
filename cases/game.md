@@ -1,9 +1,10 @@
 # Games
 
-34 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+35 works, 3 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
+| [Dinosaur Tricycle Rain-Race 3D Game Demo](https://x.com/ZondarkAI/status/2130165779635286437) | Krypton | — | [@ZondarkAI](https://x.com/ZondarkAI) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2130165779635286437) |
 | [Stacked-sprite pseudo-3D pixel game](https://x.com/_ryu15_/status/2123597998097899653) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
 | [Chrome Dino model comparison](https://x.com/noclipepe/status/2115953941808550313) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
 | [Interactive demos with shooters and 3D worlds](https://x.com/kimmonismus/status/2123168299890704735) | Gemini 4 | — | [@kimmonismus](https://x.com/kimmonismus) | — |

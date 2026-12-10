@@ -1,6 +1,6 @@
 # Websites & UI
 
-57 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+59 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -16,10 +16,12 @@
 | [Windows XP desktop recreation](https://x.com/0xRhinoX/status/2124585541328896367) | Gemini 4 | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [Windows 7 desktop recreation in the browser](https://x.com/0xRhinoX/status/2124943461107576865) | Gemini 4 | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [Pen-drawing style image converter tool](https://x.com/kiyoshi_shin/status/2126206684221841801) | Gemini 4 | — | [@kiyoshi_shin](https://x.com/kiyoshi_shin) | — |
+| [Parallax scroll website](https://x.com/thtbee_/status/2130405009238139291) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [Multi-model same-prompt visual output comparison](https://x.com/JamesMalsawm/status/2123967133084516858) | Gemini 4 | Claude, GPT | [@JamesMalsawm](https://x.com/JamesMalsawm) | — |
 | [Animated UI components based on reference images](https://x.com/op7418/status/2123269503736070603) | Gemini 4 | Claude | [@op7418](https://x.com/op7418) | — |
 | [Offline family medical assistant app](https://x.com/ai_for_success/status/2129575728962482211) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [Ad-free personalized TV interface](https://x.com/Saboo_Shubham_/status/2122033244627689692) | Carbon | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
+| [Apple-style animated iOS UI controls](https://x.com/VaneAILab/status/2130240557897359715) | Gemini 4 | — | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [Light liquid glass smart home UI layouts](https://x.com/ianneo_ai/status/2129499012562919492) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
 | [UI and interaction test](https://x.com/amihai/status/2123411465143009414) | Gemini 4 | — | [@amihai](https://x.com/amihai) | — |
 | [Illustration layer decomposition and export tool](https://x.com/notoro_ai/status/2127046283684962727) | Gemini 4 | — | [@notoro_ai](https://x.com/notoro_ai) | — |

@@ -1,6 +1,6 @@
 # 动画短片
 
-共 68 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 71 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -50,6 +50,7 @@
 | [4K 纯 ASCII 字符版钢铁侠画面](https://x.com/lyraxana/status/2125671539463078081) | Gemini 4 | — | [@lyraxana](https://x.com/lyraxana) | — |
 | [五条悟领域展开素描风格动画](https://x.com/notjazii/status/2124917188742242616) | Gemini 4 | — | [@notjazii](https://x.com/notjazii) | — |
 | [新闻纪实风格短片《黄仁勋归来》](https://x.com/369Serena/status/2125137350590374110) | Gemini 4 | — | [@369Serena](https://x.com/369Serena) | — |
+| [HTML 与 JS 实现的 2D 资产制作与绑定演示](https://x.com/dextune/status/2130475013635784715) | Gemini 4 | — | [@dextune](https://x.com/dextune) | — |
 | [纯代码像素风黑客帝国动画场景](https://x.com/majidmanzarpour/status/2129300901936746853) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2129300901936746853) |
 | [五彩列车 3D 动画](https://x.com/lemomo_ai/status/2126969055055888486) | Gemini 4 | — | [@lemomo_ai](https://x.com/lemomo_ai) | — |
 | [图像转 3D 动态效果演示](https://x.com/ai_for_success/status/2124572099750891577) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
@@ -63,9 +64,11 @@
 | [Blender 纯代码生成的 3D 火柴人打斗动画](https://x.com/chetaslua/status/2129804659716243940) | Krypton | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [宣传片风格动画](https://x.com/hernes_vr/status/2123941250797908029) | Gemini 4 | — | [@hernes_vr](https://x.com/hernes_vr) | — |
 | [64KB 单文件代码生成画面与音乐](https://x.com/Avenoxai/status/2123782371505999968) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2123782371505999968) |
+| [无字三维数字折纸故事动画](https://x.com/techartist_/status/2130185383938003066) | Gemini 4 | — | [@techartist_](https://x.com/techartist_) | — |
 | [动效模型对比](https://x.com/deweytn/status/2118809236046246316) | Hydrogen | Claude | [@deweytn](https://x.com/deweytn) | — |
 | [犀牛图像对比：Gemini对比Opus](https://x.com/kinderlayer/status/2112514831362175151) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [60 秒概念宣传片](https://x.com/likka_ailive/status/2123978932336881882) | Gemini 4 | DeepSeek | [@likka_ailive](https://x.com/likka_ailive) | — |
+| [纯代码与文字生成的基准测试动画](https://x.com/chetaslua/status/2130325821785272785) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [代码驱动的 20 秒产品发布短片](https://x.com/shmidtqq/status/2126744146434269381) | Gemini 4 | — | [@shmidtqq](https://x.com/shmidtqq) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2126744146434269381) |
 | [帽子被吹走的海鹦动画](https://x.com/vamsibatchuk/status/2121846407950639541) | Hydrogen | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [AI模型空战生成对比](https://x.com/RafaCrackYT/status/2112929520239996946) | Argon | Claude, DeepSeek, MiniMax | [@RafaCrackYT](https://x.com/RafaCrackYT) | — |

@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写代码**做出来的作品：3D 场景、物理与材质模拟、机械剖面、游戏、网页和 SVG。共 **391** 个，原帖播放都过 5,000，合计 23,134,825 次播放；其中 **228** 个是和 Claude、GPT 等模型的同题对比，**82** 个附作者公开的提示词（33 条完整提示词）。每天自动更新（最近一次：2026-12-09）。
+X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写代码**做出来的作品：3D 场景、物理与材质模拟、机械剖面、游戏、网页和 SVG。共 **400** 个，原帖播放都过 5,000，合计 23,490,826 次播放；其中 **230** 个是和 Claude、GPT 等模型的同题对比，**84** 个附作者公开的提示词（35 条完整提示词）。每天自动更新（最近一次：2026-12-10）。
 
 在线浏览（视频直接播放、提示词一键复制、按版本和对比对象筛选）：**[jasonzhu.ai/zh/prompts/gemini-4](https://jasonzhu.ai/zh/prompts/gemini-4)**
 
@@ -14,21 +14,21 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2110136719827747181"><img src="https://pbs.twimg.com/amplify_video_thumb/2110136618275233792/img/1zIXiXzSRLDCwIIm.jpg" width="200" alt="瓶中船体素场景"></a><br><sub>瓶中船体素场景</sub></td>
   </tr>
   <tr>
+    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2130165779635286437"><img src="https://pbs.twimg.com/amplify_video_thumb/2130165257536684032/img/1yYad-7_nWf3tecY.jpg" width="200" alt="恐龙三轮车暴雨狂飙 3D 游戏演示"></a><br><sub>恐龙三轮车暴雨狂飙 3D 游戏演示</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2117276551247278264"><img src="https://pbs.twimg.com/amplify_video_thumb/2117276182257553408/img/GidNEbWi_hca4iM_.jpg" width="200" alt="巨型机器人动画场景模型对比"></a><br><sub>巨型机器人动画场景模型对比</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2116606788241969445"><img src="https://pbs.twimg.com/amplify_video_thumb/2116604145687818240/img/LRu0KWixYUeTJFXD.jpg" width="200" alt="星形发动机动画模型对比"></a><br><sub>星形发动机动画模型对比</sub></td>
     <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2110442447495127067"><img src="https://pbs.twimg.com/amplify_video_thumb/2110442137024131072/img/d8juT3iFpz9ALThF.jpg" width="200" alt="Gemini 4 Argon与Opus 5.5同任务对比测试"></a><br><sub>Gemini 4 Argon与Opus 5.5同任务对比测试</sub></td>
-    <td width="25%" align="center"><a href="https://jasonzhu.ai/zh/prompts/gemini-4/2129518774395015464"><img src="https://pbs.twimg.com/amplify_video_thumb/2129518695219068928/img/48Zh-iqhGkLKYKO6.jpg" width="200" alt="乐高捉鬼敢死队 Ecto-1 战车模型"></a><br><sub>乐高捉鬼敢死队 Ecto-1 战车模型</sub></td>
   </tr>
 </table>
 
-[3D 场景](#3d-场景)（151） · [物理与材质](#物理与材质)（27） · [机械原理](#机械原理)（23） · [游戏](#游戏)（34） · [模拟系统](#模拟系统)（13） · [网页与界面](#网页与界面)（57） · [SVG 绘图](#svg-绘图)（18） · [动画短片](#动画短片)（68）
+[3D 场景](#3d-场景)（152） · [物理与材质](#物理与材质)（27） · [机械原理](#机械原理)（24） · [游戏](#游戏)（35） · [模拟系统](#模拟系统)（13） · [网页与界面](#网页与界面)（59） · [SVG 绘图](#svg-绘图)（19） · [动画短片](#动画短片)（71）
 
-- **版本**（一个帖子写了几个版本就各算一次）：Gemini 4 192 · Argon 113 · Carbon 61 · Hydrogen 33 · Krypton 14 · Pro 4
-- **同题对比的对象**：Claude 203 · GPT 93 · DeepSeek 16 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
+- **版本**（一个帖子写了几个版本就各算一次）：Gemini 4 198 · Argon 113 · Carbon 61 · Hydrogen 34 · Krypton 16 · Pro 5
+- **同题对比的对象**：Claude 204 · GPT 95 · DeepSeek 16 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
 
 ## 3D 场景
 
-151 个作品 · [完整清单](cases/scene3d.zh-CN.md)
+152 个作品 · [完整清单](cases/scene3d.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -58,7 +58,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 机械原理
 
-23 个作品 · [完整清单](cases/mechanics.zh-CN.md)
+24 个作品 · [完整清单](cases/mechanics.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -73,10 +73,11 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 游戏
 
-34 个作品 · [完整清单](cases/game.zh-CN.md)
+35 个作品 · [完整清单](cases/game.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
+| [恐龙三轮车暴雨狂飙 3D 游戏演示](https://x.com/ZondarkAI/status/2130165779635286437) | Krypton | — | [@ZondarkAI](https://x.com/ZondarkAI) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2130165779635286437) |
 | [可游玩的网页塔防游戏](https://x.com/kevin_t_ngo/status/2125706215699460335) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2125706215699460335) |
 | [Minecraft房屋与羊驼搭建对比](https://x.com/nik_akki/status/2110807768550764628) | Argon | Claude | [@nik_akki](https://x.com/nik_akki) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2110807768550764628) |
 | [堆叠精灵图伪 3D 像素游戏](https://x.com/_ryu15_/status/2123597998097899653) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
@@ -84,7 +85,6 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 | [射击游戏与三维世界交互演示合集](https://x.com/kimmonismus/status/2123168299890704735) | Gemini 4 | — | [@kimmonismus](https://x.com/kimmonismus) | — |
 | [Minecraft下界竞速模型对比](https://x.com/fawnunwrap/status/2110154463415558279) | Argon | Claude, GPT | [@fawnunwrap](https://x.com/fawnunwrap) | — |
 | [古希腊3D世界游戏测试](https://x.com/higgsfield_ai/status/2110426709422133611) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
-| [马里奥3D测试：Gemini 4 Argon对比Opus 5.5](https://x.com/luckeyfaraday/status/2110087305163854042) | Argon | Claude | [@luckeyfaraday](https://x.com/luckeyfaraday) | — |
 
 ## 模拟系统
 
@@ -103,7 +103,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 网页与界面
 
-57 个作品 · [完整清单](cases/ui.zh-CN.md)
+59 个作品 · [完整清单](cases/ui.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -118,7 +118,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## SVG 绘图
 
-18 个作品 · [完整清单](cases/svg.zh-CN.md)
+19 个作品 · [完整清单](cases/svg.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -133,7 +133,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 动画短片
 
-68 个作品 · [完整清单](cases/motion.zh-CN.md)
+71 个作品 · [完整清单](cases/motion.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -148,7 +148,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 收录标准
 
-- 创作者本人的原帖，视频或图片是原帖自带的，原帖播放不低于 5,000（快照 2026-12-09）。
+- 创作者本人的原帖，视频或图片是原帖自带的，原帖播放不低于 5,000（快照 2026-12-10）。
 - 作者自己写的正文说用了 Gemini 4，只在引用别人帖子里提到的不算。只收 Gemini 4 写代码做出来的东西；Nano Banana、Imagen、Veo 直接出的图和视频不收。同题对比照收。
 - 版本按作者的写法标注。**模型归属以作者自述为准，没有逐条复现。**
 - 提示词只收作者本人公开的：原帖正文、作者自己的回复、回复里的截图、作者给的链接，原文照录。没公开提示词的作品照常收录，提示词一栏留空。

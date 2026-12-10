@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 151 个作品，其中 42 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 152 个作品，其中 43 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -123,6 +123,7 @@
 | [飞机瀑布场景多模型对比](https://x.com/pegonch/status/2111365849793593530) | Argon | Claude, GPT | [@pegonch](https://x.com/pegonch) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2111365849793593530) |
 | [全息材质渲染效果对比](https://x.com/higgsfield_ai/status/2110526612500623718) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [埃菲尔铁塔建模对比](https://x.com/Bhavani_00007/status/2113749929395114129) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2113749929395114129) |
+| [秦始皇摇摇车三维场景](https://x.com/Dav338876/status/2130134503737987146) | Krypton / Pro | GPT | [@Dav338876](https://x.com/Dav338876) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2130134503737987146) |
 | [雨夜拉面巷实时 3D 高斯泼溅微缩场景](https://x.com/teddyaisi/status/2129454770297688133) | Carbon | Claude, GPT | [@teddyaisi](https://x.com/teddyaisi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2129454770297688133) |
 | [Arena三款模型生成效果对比](https://x.com/AI_Screening/status/2113321010913292308) | Argon / Carbon | Claude, Kimi | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [Three.js一次生成的两个纽约场景](https://x.com/thehypedotnews/status/2110153216772202945) | Argon | Claude | [@thehypedotnews](https://x.com/thehypedotnews) | — |

@@ -1,9 +1,10 @@
 # 游戏
 
-共 34 个作品，其中 2 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 35 个作品，其中 3 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
+| [恐龙三轮车暴雨狂飙 3D 游戏演示](https://x.com/ZondarkAI/status/2130165779635286437) | Krypton | — | [@ZondarkAI](https://x.com/ZondarkAI) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2130165779635286437) |
 | [堆叠精灵图伪 3D 像素游戏](https://x.com/_ryu15_/status/2123597998097899653) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
 | [Chrome恐龙游戏模型对比](https://x.com/noclipepe/status/2115953941808550313) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
 | [射击游戏与三维世界交互演示合集](https://x.com/kimmonismus/status/2123168299890704735) | Gemini 4 | — | [@kimmonismus](https://x.com/kimmonismus) | — |

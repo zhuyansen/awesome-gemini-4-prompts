@@ -1,6 +1,6 @@
 # 3D scenes
 
-151 works, 42 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+152 works, 43 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -123,6 +123,7 @@
 | [Plane and waterfall scene model comparison](https://x.com/pegonch/status/2111365849793593530) | Argon | Claude, GPT | [@pegonch](https://x.com/pegonch) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2111365849793593530) |
 | [Holographic material rendering comparison](https://x.com/higgsfield_ai/status/2110526612500623718) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Eiffel Tower model comparison](https://x.com/Bhavani_00007/status/2113749929395114129) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2113749929395114129) |
+| [Emperor Qin Shi Huang kiddie ride 3D scene](https://x.com/Dav338876/status/2130134503737987146) | Krypton / Pro | GPT | [@Dav338876](https://x.com/Dav338876) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2130134503737987146) |
 | [Rainy ramen alley 3D Gaussian Splatting diorama](https://x.com/teddyaisi/status/2129454770297688133) | Carbon | Claude, GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2129454770297688133) |
 | [Three-model Arena output comparison](https://x.com/AI_Screening/status/2113321010913292308) | Argon / Carbon | Claude, Kimi | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [Two one-shot New York scenes in Three.js](https://x.com/thehypedotnews/status/2110153216772202945) | Argon | Claude | [@thehypedotnews](https://x.com/thehypedotnews) | — |

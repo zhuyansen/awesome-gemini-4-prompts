@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-09T02:08:02.162Z",
- "updated_at": "2026-12-09T02:20:56.782Z",
+ "stats_checked_at": "2026-12-10T01:32:20.433Z",
+ "updated_at": "2026-12-10T01:39:52.023Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -1303,6 +1303,52 @@
     "source_url": "https://x.com/mizugame_22/status/2123756243827486822",
     "length": 25,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2123756243827486822"
+   },
+   "resources": []
+  },
+  {
+   "id": "2130165779635286437",
+   "category": "game",
+   "versions": [
+    "krypton"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "恐龙三轮车暴雨狂飙 3D 游戏演示",
+    "en": "Dinosaur Tricycle Rain-Race 3D Game Demo"
+   },
+   "creator": {
+    "handle": "ZondarkAI",
+    "name": "Zondark"
+   },
+   "original_post_url": "https://x.com/ZondarkAI/status/2130165779635286437",
+   "posted_at": "2026-12-08T05:01:13.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130165257536684032/img/1yYad-7_nWf3tecY.jpg"
+    }
+   ],
+   "views": 137847,
+   "likes": 1284,
+   "bookmarks": 281,
+   "views_checked_at": "2026-12-10T01:32:20.433Z",
+   "tools_reported": [
+    "WebGL2",
+    "Canvas2D",
+    "WebAudio"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/ZondarkAI/status/2130214392868319738",
+    "length": 1391,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2130165779635286437"
    },
    "resources": []
   },
@@ -3341,6 +3387,45 @@
    "resources": []
   },
   {
+   "id": "2130405009238139291",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "视差滚动网页",
+    "en": "Parallax scroll website"
+   },
+   "creator": {
+    "handle": "thtbee_",
+    "name": "Bee"
+   },
+   "original_post_url": "https://x.com/thtbee_/status/2130405009238139291",
+   "posted_at": "2026-12-08T20:51:49.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 50,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130403670168879104/img/nXl6NMJ3Jw7Q2U0w.jpg"
+    }
+   ],
+   "views": 70319,
+   "likes": 1412,
+   "bookmarks": 1120,
+   "views_checked_at": "2026-12-10T01:32:20.433Z",
+   "tools_reported": [
+    "Nano Banana 3",
+    "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2110442447495127067",
    "category": "scene3d",
    "versions": [
@@ -4892,6 +4977,42 @@
    "views_checked_at": "2026-11-26T01:28:05.076Z",
    "tools_reported": [],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130240557897359715",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "苹果风格动态 iOS 控件合集",
+    "en": "Apple-style animated iOS UI controls"
+   },
+   "creator": {
+    "handle": "VaneAILab",
+    "name": "不叫韦恩"
+   },
+   "original_post_url": "https://x.com/VaneAILab/status/2130240557897359715",
+   "posted_at": "2026-12-08T09:58:21.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 2160,
+     "duration_seconds": 6,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130240526008102912/img/Xo86YYoHbKtfmgai.jpg"
+    }
+   ],
+   "views": 51323,
+   "likes": 463,
+   "bookmarks": 449,
+   "views_checked_at": "2026-12-10T01:32:20.433Z",
+   "tools_reported": [],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -10202,6 +10323,44 @@
    "resources": []
   },
   {
+   "id": "2130475013635784715",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "HTML 与 JS 实现的 2D 资产制作与绑定演示",
+    "en": "2D asset creation and rigging HTML demo"
+   },
+   "creator": {
+    "handle": "dextune",
+    "name": "DEXTUNE"
+   },
+   "original_post_url": "https://x.com/dextune/status/2130475013635784715",
+   "posted_at": "2026-12-09T01:30:00.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 942,
+     "height": 530,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130473181513502720/img/KwDNyJ48BPdcOMRZ.jpg"
+    }
+   ],
+   "views": 22426,
+   "likes": 404,
+   "bookmarks": 279,
+   "views_checked_at": "2026-12-10T01:32:20.433Z",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2129300901936746853",
    "category": "motion",
    "versions": [
@@ -10400,6 +10559,44 @@
    "views_checked_at": "2026-12-01T01:27:01.844Z",
    "tools_reported": [
     "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130434002763079741",
+   "category": "mechanics",
+   "versions": [
+    "hydrogen"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "机械狗组装与行走仿真",
+    "en": "Robot dog assembly and walking simulation"
+   },
+   "creator": {
+    "handle": "N01ennn",
+    "name": "NO1ennn"
+   },
+   "original_post_url": "https://x.com/N01ennn/status/2130434002763079741",
+   "posted_at": "2026-12-08T22:47:02.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 24,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130433952326266880/img/I_2pbupM1CzHalUi.jpg"
+    }
+   ],
+   "views": 21757,
+   "likes": 387,
+   "bookmarks": 432,
+   "views_checked_at": "2026-12-10T01:32:20.433Z",
+   "tools_reported": [
+    "Google Antigravity"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -13041,6 +13238,94 @@
    "resources": []
   },
   {
+   "id": "2130134503737987146",
+   "category": "scene3d",
+   "versions": [
+    "krypton",
+    "pro"
+   ],
+   "compared_with": [
+    "gpt"
+   ],
+   "title": {
+    "zh": "秦始皇摇摇车三维场景",
+    "en": "Emperor Qin Shi Huang kiddie ride 3D scene"
+   },
+   "creator": {
+    "handle": "Dav338876",
+    "name": "小梦梦"
+   },
+   "original_post_url": "https://x.com/Dav338876/status/2130134503737987146",
+   "posted_at": "2026-12-08T02:56:56.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 2458,
+     "height": 1534,
+     "duration_seconds": 184,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130131724994850816/img/eub6WvXK1c3X3XNm.jpg"
+    }
+   ],
+   "views": 15056,
+   "likes": 104,
+   "bookmarks": 10,
+   "views_checked_at": "2026-12-10T01:32:20.433Z",
+   "tools_reported": [
+    "Three.js",
+    "Fable 5.2",
+    "GPT-6.3 Astra",
+    "Opus 5.6"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/Dav338876/status/2130141001876709678",
+    "length": 266,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2130134503737987146"
+   },
+   "resources": []
+  },
+  {
+   "id": "2130185383938003066",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "无字三维数字折纸故事动画",
+    "en": "Wordless 3D digital paper visual story"
+   },
+   "creator": {
+    "handle": "techartist_",
+    "name": "Techartist"
+   },
+   "original_post_url": "https://x.com/techartist_/status/2130185383938003066",
+   "posted_at": "2026-12-08T06:19:07.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 60,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130184346636365824/img/gdK73k1teCmVK1Tx.jpg"
+    }
+   ],
+   "views": 14917,
+   "likes": 286,
+   "bookmarks": 234,
+   "views_checked_at": "2026-12-10T01:32:20.433Z",
+   "tools_reported": [
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2118809236046246316",
    "category": "motion",
    "versions": [
@@ -13657,6 +13942,42 @@
     "Codex",
     "OpenCode"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130325821785272785",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "纯代码与文字生成的基准测试动画",
+    "en": "Text-only code animation of AI benchmarks"
+   },
+   "creator": {
+    "handle": "chetaslua",
+    "name": "Chetaslua"
+   },
+   "original_post_url": "https://x.com/chetaslua/status/2130325821785272785",
+   "posted_at": "2026-12-08T15:37:10.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 83,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130324943607148544/img/6-vfVFwk_uxzs2m6.jpg"
+    }
+   ],
+   "views": 13609,
+   "likes": 281,
+   "bookmarks": 118,
+   "views_checked_at": "2026-12-10T01:32:20.433Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -15473,6 +15794,52 @@
     "Fable 5.2 Max"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130342123832791311",
+   "category": "svg",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt"
+   ],
+   "title": {
+    "zh": "逐笔绘制用户头像对比",
+    "en": "Models painting user avatar stroke by stroke"
+   },
+   "creator": {
+    "handle": "YunYouJun",
+    "name": "YunYouJun 云游君"
+   },
+   "original_post_url": "https://x.com/YunYouJun/status/2130342123832791311",
+   "posted_at": "2026-12-08T16:41:56.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1100,
+     "duration_seconds": 14,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130341925689643008/img/NSRmFcw7S7_HM-yd.jpg"
+    }
+   ],
+   "views": 8747,
+   "likes": 116,
+   "bookmarks": 111,
+   "views_checked_at": "2026-12-10T01:32:20.433Z",
+   "tools_reported": [
+    "GPT-6.2-Sol",
+    "GPT-6.2-Astra",
+    "Opus 5.5",
+    "Rust",
+    "wgpu",
+    "MCP"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   },

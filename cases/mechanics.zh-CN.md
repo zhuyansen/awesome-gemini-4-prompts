@@ -1,6 +1,6 @@
 # 机械原理
 
-共 23 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 24 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@
 | [发动机构造模型对比](https://x.com/kinderlayer/status/2116486096771043419) | Argon | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [可交互的线粒体分子马达](https://x.com/SidraMiconi/status/2121745863827697687) | Hydrogen | — | [@SidraMiconi](https://x.com/SidraMiconi) | — |
 | [机械蜜蜂模型对比](https://x.com/thtbee_/status/2106050608599842846) | Argon | Claude, GPT | [@thtbee_](https://x.com/thtbee_) | — |
+| [机械狗组装与行走仿真](https://x.com/N01ennn/status/2130434002763079741) | Hydrogen | — | [@N01ennn](https://x.com/N01ennn) | — |
 | [阿尔卑斯水车锯木厂与落锤铁匠铺](https://x.com/ai_for_success/status/2121965512364331497) | Carbon | — | [@ai_for_success](https://x.com/ai_for_success) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2121965512364331497) |
 | [投石机物理效果对比](https://x.com/0xAIlabs/status/2114297104084480148) | Argon | Claude, GPT, Grok | [@0xAIlabs](https://x.com/0xAIlabs) | — |
 | [剖面手动水泵动画对比](https://x.com/kinderlayer/status/2115399473006334204) | Argon | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |

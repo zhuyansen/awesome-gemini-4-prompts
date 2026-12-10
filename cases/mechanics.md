@@ -1,6 +1,6 @@
 # Machines & cutaways
 
-23 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+24 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -20,6 +20,7 @@
 | [Engine construction model comparison](https://x.com/kinderlayer/status/2116486096771043419) | Argon | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [Interactive mitochondrial motor](https://x.com/SidraMiconi/status/2121745863827697687) | Hydrogen | — | [@SidraMiconi](https://x.com/SidraMiconi) | — |
 | [Mechanical bee model comparison](https://x.com/thtbee_/status/2106050608599842846) | Argon | Claude, GPT | [@thtbee_](https://x.com/thtbee_) | — |
+| [Robot dog assembly and walking simulation](https://x.com/N01ennn/status/2130434002763079741) | Hydrogen | — | [@N01ennn](https://x.com/N01ennn) | — |
 | [Alpine waterwheel sawmill and trip-hammer forge](https://x.com/ai_for_success/status/2121965512364331497) | Carbon | — | [@ai_for_success](https://x.com/ai_for_success) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2121965512364331497) |
 | [Trebuchet physics model comparison](https://x.com/0xAIlabs/status/2114297104084480148) | Argon | Claude, GPT, Grok | [@0xAIlabs](https://x.com/0xAIlabs) | — |
 | [Cutaway hand pump animation comparison](https://x.com/kinderlayer/status/2115399473006334204) | Argon | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
