@@ -1,6 +1,6 @@
 # 游戏
 
-共 35 个作品，其中 3 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 40 个作品，其中 4 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -11,12 +11,16 @@
 | [Minecraft下界竞速模型对比](https://x.com/fawnunwrap/status/2110154463415558279) | Argon | Claude, GPT | [@fawnunwrap](https://x.com/fawnunwrap) | — |
 | [古希腊3D世界游戏测试](https://x.com/higgsfield_ai/status/2110426709422133611) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [马里奥3D测试：Gemini 4 Argon对比Opus 5.5](https://x.com/luckeyfaraday/status/2110087305163854042) | Argon | Claude | [@luckeyfaraday](https://x.com/luckeyfaraday) | — |
+| [游戏着色器调整演示](https://x.com/gf_t97/status/2130641290241196237) | Gemini 4 | — | [@gf_t97](https://x.com/gf_t97) | — |
 | [人类与球瓶互换的恐怖保龄球游戏](https://x.com/bijanbowen/status/2123414397980676214) | Gemini 4 | — | [@bijanbowen](https://x.com/bijanbowen) | — |
+| [可游玩的网页版《地下城与勇士》](https://x.com/akokoi1/status/2130520010221355298) | Gemini 4 | — | [@akokoi1](https://x.com/akokoi1) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2130520010221355298) |
 | [战术第一人称射击网页游戏](https://x.com/vamsibatchuk/status/2122509308797579477) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [Chrome 恐龙游戏模型对比](https://x.com/noclipepe/status/2119927838321328577) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
 | [可游玩的网页塔防游戏](https://x.com/kevin_t_ngo/status/2125706215699460335) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2125706215699460335) |
 | [折纸风平台跳跃游戏](https://x.com/huang18825/status/2125076324536762753) | Gemini 4 | — | [@huang18825](https://x.com/huang18825) | — |
 | [水下3D世界构建模型对比](https://x.com/higgsfield_ai/status/2110505799042929035) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
+| [动作角色扮演游戏原型](https://x.com/MobWeth/status/2130658474787037457) | Hydrogen | — | [@MobWeth](https://x.com/MobWeth) | — |
+| [Three.js 战斗游戏原型](https://x.com/majidmanzarpour/status/2130851204565483679) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [塔防游戏](https://x.com/DeryaTR_/status/2123276863481254210) | Gemini 4 | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [龙珠红绸军同人游戏演示片段](https://x.com/aniketjart/status/2126186809902440836) | Gemini 4 | — | [@aniketjart](https://x.com/aniketjart) | — |
 | [动漫格斗游戏开发对比测试](https://x.com/higgsfield_ai/status/2110449758439723292) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
@@ -28,6 +32,7 @@
 | [根据参考视频生成的网页小游戏](https://x.com/thebuggeddev/status/2126560362988527728) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [《现代战争 2》Rust 地图 1v1 狙击机器人对战](https://x.com/vtroc7/status/2129762844325601517) | Gemini 4 | Claude | [@vtroc7](https://x.com/vtroc7) | — |
 | [带转场效果的 3D 汽车驾驶场景](https://x.com/thtbee_/status/2127809818425704522) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
+| [雪绒大冒险网页游戏](https://x.com/miumiu1919810/status/2130508264093917554) | Gemini 4 | — | [@miumiu1919810](https://x.com/miumiu1919810) | — |
 | [3D 耐力赛车游戏](https://x.com/vamsibatchuk/status/2124254359831691388) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [GTA 风格开放世界城市游戏](https://x.com/ivanainai/status/2124273127614017837) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |
 | [Minecraft房屋与羊驼搭建对比](https://x.com/nik_akki/status/2110807768550764628) | Argon | Claude | [@nik_akki](https://x.com/nik_akki) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2110807768550764628) |

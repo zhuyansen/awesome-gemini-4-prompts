@@ -1,6 +1,6 @@
 # Websites & UI
 
-59 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+63 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@
 | [Ad-free personalized TV interface](https://x.com/Saboo_Shubham_/status/2122033244627689692) | Carbon | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
 | [Apple-style animated iOS UI controls](https://x.com/VaneAILab/status/2130240557897359715) | Gemini 4 | — | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [Light liquid glass smart home UI layouts](https://x.com/ianneo_ai/status/2129499012562919492) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
+| [Website design with generated visuals](https://x.com/iamtanzil_/status/2130705585272410116) | Gemini 4 | — | [@iamtanzil_](https://x.com/iamtanzil_) | — |
 | [UI and interaction test](https://x.com/amihai/status/2123411465143009414) | Gemini 4 | — | [@amihai](https://x.com/amihai) | — |
 | [Illustration layer decomposition and export tool](https://x.com/notoro_ai/status/2127046283684962727) | Gemini 4 | — | [@notoro_ai](https://x.com/notoro_ai) | — |
 | [Interactive 808, synth, and looper live set](https://x.com/Kakiaraara/status/2129823579730751826) | Gemini 4 | — | [@Kakiaraara](https://x.com/Kakiaraara) | — |
@@ -31,6 +32,7 @@
 | [Interactive visualization of a preStep workflow](https://x.com/antiAIvo/status/2122886670240669809) | Hydrogen | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |
 | [Live BTC four-chart indicator dashboard](https://x.com/carm1nee/status/2127180360840564938) | Gemini 4 | — | [@carm1nee](https://x.com/carm1nee) | — |
 | [Capability showcase build](https://x.com/PromptLLM/status/2126704447086563461) | Gemini 4 | Claude | [@PromptLLM](https://x.com/PromptLLM) | — |
+| [Interactive UI design showcase](https://x.com/tomkrcha/status/2130799830436020512) | Gemini 4 | — | [@tomkrcha](https://x.com/tomkrcha) | — |
 | [Physically based film rendering and scanning emulator](https://x.com/WrongNebula/status/2124083607635718386) | Gemini 4 | — | [@WrongNebula](https://x.com/WrongNebula) | — |
 | [Agent loop architecture HTML visualization](https://x.com/antiAIvo/status/2124408795334119710) | Gemini 4 | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |
 | [Nokia 3310 redesign comparison](https://x.com/AIMind_Ai/status/2117595286109315107) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2117595286109315107) |
@@ -60,6 +62,8 @@
 | [Interactive recorder guide](https://x.com/nin222/status/2121877676042682538) | Hydrogen | — | [@nin222](https://x.com/nin222) | — |
 | [Side-by-side model coding comparison](https://x.com/DavidOndrej1/status/2124147232635035902) | Gemini 4 | Claude, GPT | [@DavidOndrej1](https://x.com/DavidOndrej1) | — |
 | [Smooth UI built with open-source libraries](https://x.com/zodchiii/status/2129286713595850935) | Gemini 4 | — | [@zodchiii](https://x.com/zodchiii) | — |
+| [Interactive lesson on how computers work](https://x.com/techartist_/status/2130648626687066217) | Gemini 4 | — | [@techartist_](https://x.com/techartist_) | — |
 | [Interactive HTML code and state machine viewer](https://x.com/antiAIvo/status/2124028084022353961) | Gemini 4 | — | [@antiAIvo](https://x.com/antiAIvo) | — |
 | [Frontend pages across model versions](https://x.com/Lentils80/status/2121868841345237315) | Argon / Carbon / Krypton | — | [@Lentils80](https://x.com/Lentils80) | — |
 | [Explorer of 17,547 menus across 164 years](https://x.com/alexanderchen/status/2126100769808257294) | Gemini 4 | — | [@alexanderchen](https://x.com/alexanderchen) | — |
+| [Interactive UI motion recreated from reference post](https://x.com/tomo_ok07/status/2130960475580227625) | Carbon | Claude | [@tomo_ok07](https://x.com/tomo_ok07) | — |

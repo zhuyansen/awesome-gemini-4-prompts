@@ -1,6 +1,6 @@
 # Games
 
-35 works, 3 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+40 works, 4 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -11,12 +11,16 @@
 | [Minecraft nether race model comparison](https://x.com/fawnunwrap/status/2110154463415558279) | Argon | Claude, GPT | [@fawnunwrap](https://x.com/fawnunwrap) | — |
 | [Ancient Greece 3D world game test](https://x.com/higgsfield_ai/status/2110426709422133611) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Mario 3D test: Gemini 4 Argon vs Opus 5.5](https://x.com/luckeyfaraday/status/2110087305163854042) | Argon | Claude | [@luckeyfaraday](https://x.com/luckeyfaraday) | — |
+| [Game shader adjustment demo](https://x.com/gf_t97/status/2130641290241196237) | Gemini 4 | — | [@gf_t97](https://x.com/gf_t97) | — |
 | [Horror bowling game with humans as pins](https://x.com/bijanbowen/status/2123414397980676214) | Gemini 4 | — | [@bijanbowen](https://x.com/bijanbowen) | — |
+| [Playable Dungeon & Fighter web game](https://x.com/akokoi1/status/2130520010221355298) | Gemini 4 | — | [@akokoi1](https://x.com/akokoi1) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2130520010221355298) |
 | [Tactical FPS browser game](https://x.com/vamsibatchuk/status/2122509308797579477) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [Chrome Dino model comparison](https://x.com/noclipepe/status/2119927838321328577) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
 | [Playable browser tower defense game](https://x.com/kevin_t_ngo/status/2125706215699460335) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2125706215699460335) |
 | [Origami-style platformer game](https://x.com/huang18825/status/2125076324536762753) | Gemini 4 | — | [@huang18825](https://x.com/huang18825) | — |
 | [Underwater 3D world comparison test](https://x.com/higgsfield_ai/status/2110505799042929035) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
+| [Action RPG gameplay prototype](https://x.com/MobWeth/status/2130658474787037457) | Hydrogen | — | [@MobWeth](https://x.com/MobWeth) | — |
+| [Three.js combat game prototype](https://x.com/majidmanzarpour/status/2130851204565483679) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [Tower defense game](https://x.com/DeryaTR_/status/2123276863481254210) | Gemini 4 | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [Dragon Ball Red Ribbon fan game clip](https://x.com/aniketjart/status/2126186809902440836) | Gemini 4 | — | [@aniketjart](https://x.com/aniketjart) | — |
 | [Anime combat game dev comparison](https://x.com/higgsfield_ai/status/2110449758439723292) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
@@ -28,6 +32,7 @@
 | [Playable web game generated from video](https://x.com/thebuggeddev/status/2126560362988527728) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [MW2 Rust 1v1 sniper bot match](https://x.com/vtroc7/status/2129762844325601517) | Gemini 4 | Claude | [@vtroc7](https://x.com/vtroc7) | — |
 | [Interactive 3D car driving scene with transitions](https://x.com/thtbee_/status/2127809818425704522) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
+| [Aemeath Adventure browser game](https://x.com/miumiu1919810/status/2130508264093917554) | Gemini 4 | — | [@miumiu1919810](https://x.com/miumiu1919810) | — |
 | [3D endurance racing game](https://x.com/vamsibatchuk/status/2124254359831691388) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [GTA-style open-world city game](https://x.com/ivanainai/status/2124273127614017837) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |
 | [Minecraft house and llama build comparison](https://x.com/nik_akki/status/2110807768550764628) | Argon | Claude | [@nik_akki](https://x.com/nik_akki) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110807768550764628) |

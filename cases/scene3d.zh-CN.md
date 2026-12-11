@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 152 个作品，其中 43 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 155 个作品，其中 45 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -69,6 +69,7 @@
 | [埃菲尔铁塔建造模型基准对比](https://x.com/EnvolDev/status/2111580341626687586) | Argon | Claude, DeepSeek, Meta Muse | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [纸上地形 3D 历史地图浏览器](https://x.com/alexanderchen/status/2129070614455501184) | Gemini 4 | — | [@alexanderchen](https://x.com/alexanderchen) | — |
 | [日漫风格路边篮球场箱庭场景](https://x.com/mhgd3250905/status/2124884267436228885) | Gemini 4 | — | [@mhgd3250905](https://x.com/mhgd3250905) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2124884267436228885) |
+| [可喂食的交互式锦鲤池塘](https://x.com/Zyphorrl/status/2130668532962570463) | Argon | Claude | [@Zyphorrl](https://x.com/Zyphorrl) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2130668532962570463) |
 | [3D 场景生成测试](https://x.com/SPAC89/status/2124760560445030409) | Gemini 4 | Claude | [@SPAC89](https://x.com/SPAC89) | — |
 | [同提示词编程输出对比测试](https://x.com/TimJayas/status/2129114951222731127) | Krypton | GPT | [@TimJayas](https://x.com/TimJayas) | — |
 | [3D果蔬店场景对比](https://x.com/Avenoxai/status/2110249491140071834) | Argon | Claude | [@Avenoxai](https://x.com/Avenoxai) | — |
@@ -142,6 +143,7 @@
 | [在 Blender 中构建的破旧拼装 AK-47 模型](https://x.com/maxt3chno/status/2124290043481338317) | Gemini 4 | — | [@maxt3chno](https://x.com/maxt3chno) | — |
 | [带合成引擎声的载具作品](https://x.com/HarshithLucky3/status/2124205275272097970) | Gemini 4 | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
 | [同一提示词一次生成对比](https://x.com/Haleeeemahh/status/2113243268569870459) | Argon / Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
+| [迭代生成的游戏级质感 3D 场景](https://x.com/thtbee_/status/2130746289814139134) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [城堡基准测试三维场景](https://x.com/nemumusitocha/status/2121848375998063012) | Hydrogen | — | [@nemumusitocha](https://x.com/nemumusitocha) | — |
 | [低多边形日式车站立体场景对比](https://x.com/vib3coded/status/2111965632338292943) | Argon | Claude | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2111965632338292943) |
 | [同一提示词四模型并排对比](https://x.com/hsprafrique/status/2112184729307091130) | Argon | Claude, GPT | [@hsprafrique](https://x.com/hsprafrique) | — |
@@ -149,6 +151,7 @@
 | [Gemini与Opus的3D渲染对比](https://x.com/xikhar/status/2110525248257089589) | Argon | Claude | [@xikhar](https://x.com/xikhar) | — |
 | [海洋泻湖浏览器场景多模型对比](https://x.com/vib3coded/status/2111888587360792982) | Argon | Claude, GPT | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2111888587360792982) |
 | [维多利亚式水晶玻璃植物温室漫步](https://x.com/teddyaisi/status/2124721602856354005) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124721602856354005) |
+| [隐藏在森林中的神庙](https://x.com/pankajkumar_dev/status/2130554951722307820) | Krypton | — | [@pankajkumar_dev](https://x.com/pankajkumar_dev) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2130554951722307820) |
 | [背负微型世界的鹈鹕](https://x.com/chetaslua/status/2122357141889777713) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [体素浮空王国效果对比](https://x.com/marcthecreatorr/status/2120479775764459951) | Carbon | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [通过 MCP 在 Blender 中搭建的三维场景](https://x.com/HarshithLucky3/status/2122297342350995697) | Carbon | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |

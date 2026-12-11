@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写代码**做出来的作品：3D 场景、物理与材质模拟、机械剖面、游戏、网页和 SVG。共 **400** 个，原帖播放都过 5,000，合计 23,490,826 次播放；其中 **230** 个是和 Claude、GPT 等模型的同题对比，**84** 个附作者公开的提示词（35 条完整提示词）。每天自动更新（最近一次：2026-12-10）。
+X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写代码**做出来的作品：3D 场景、物理与材质模拟、机械剖面、游戏、网页和 SVG。共 **413** 个，原帖播放都过 5,000，合计 23,838,503 次播放；其中 **232** 个是和 Claude、GPT 等模型的同题对比，**88** 个附作者公开的提示词（35 条完整提示词）。每天自动更新（最近一次：2026-12-11）。
 
 在线浏览（视频直接播放、提示词一键复制、按版本和对比对象筛选）：**[jasonzhu.ai/zh/prompts/gemini-4](https://jasonzhu.ai/zh/prompts/gemini-4)**
 
@@ -21,14 +21,14 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
   </tr>
 </table>
 
-[3D 场景](#3d-场景)（152） · [物理与材质](#物理与材质)（27） · [机械原理](#机械原理)（24） · [游戏](#游戏)（35） · [模拟系统](#模拟系统)（13） · [网页与界面](#网页与界面)（59） · [SVG 绘图](#svg-绘图)（19） · [动画短片](#动画短片)（71）
+[3D 场景](#3d-场景)（155） · [物理与材质](#物理与材质)（27） · [机械原理](#机械原理)（24） · [游戏](#游戏)（40） · [模拟系统](#模拟系统)（14） · [网页与界面](#网页与界面)（63） · [SVG 绘图](#svg-绘图)（19） · [动画短片](#动画短片)（71）
 
-- **版本**（一个帖子写了几个版本就各算一次）：Gemini 4 198 · Argon 113 · Carbon 61 · Hydrogen 34 · Krypton 16 · Pro 5
-- **同题对比的对象**：Claude 204 · GPT 95 · DeepSeek 16 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
+- **版本**（一个帖子写了几个版本就各算一次）：Gemini 4 207 · Argon 114 · Carbon 62 · Hydrogen 35 · Krypton 17 · Pro 5
+- **同题对比的对象**：Claude 206 · GPT 95 · DeepSeek 16 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
 
 ## 3D 场景
 
-152 个作品 · [完整清单](cases/scene3d.zh-CN.md)
+155 个作品 · [完整清单](cases/scene3d.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -73,25 +73,26 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 游戏
 
-35 个作品 · [完整清单](cases/game.zh-CN.md)
+40 个作品 · [完整清单](cases/game.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
 | [恐龙三轮车暴雨狂飙 3D 游戏演示](https://x.com/ZondarkAI/status/2130165779635286437) | Krypton | — | [@ZondarkAI](https://x.com/ZondarkAI) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2130165779635286437) |
+| [可游玩的网页版《地下城与勇士》](https://x.com/akokoi1/status/2130520010221355298) | Gemini 4 | — | [@akokoi1](https://x.com/akokoi1) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2130520010221355298) |
 | [可游玩的网页塔防游戏](https://x.com/kevin_t_ngo/status/2125706215699460335) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2125706215699460335) |
 | [Minecraft房屋与羊驼搭建对比](https://x.com/nik_akki/status/2110807768550764628) | Argon | Claude | [@nik_akki](https://x.com/nik_akki) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2110807768550764628) |
 | [堆叠精灵图伪 3D 像素游戏](https://x.com/_ryu15_/status/2123597998097899653) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
 | [Chrome恐龙游戏模型对比](https://x.com/noclipepe/status/2115953941808550313) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
 | [射击游戏与三维世界交互演示合集](https://x.com/kimmonismus/status/2123168299890704735) | Gemini 4 | — | [@kimmonismus](https://x.com/kimmonismus) | — |
 | [Minecraft下界竞速模型对比](https://x.com/fawnunwrap/status/2110154463415558279) | Argon | Claude, GPT | [@fawnunwrap](https://x.com/fawnunwrap) | — |
-| [古希腊3D世界游戏测试](https://x.com/higgsfield_ai/status/2110426709422133611) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 
 ## 模拟系统
 
-13 个作品 · [完整清单](cases/sim.zh-CN.md)
+14 个作品 · [完整清单](cases/sim.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
+| [交互式全球海运贸易三维模拟](https://x.com/uixninja/status/2130720639959114117) | Gemini 4 | — | [@uixninja](https://x.com/uixninja) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2130720639959114117) |
 | [交通模拟模型成本对比](https://x.com/kinderlayer/status/2110405479658631361) | Argon | Claude, GPT, Kimi | [@kinderlayer](https://x.com/kinderlayer) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110405479658631361) |
 | [海底光缆中断流量模拟](https://x.com/uixninja/status/2126764139125121102) | Gemini 4 | — | [@uixninja](https://x.com/uixninja) | — |
 | [核打击城市模拟对比](https://x.com/RafaCrackYT/status/2113418364353912861) | Argon | Claude, DeepSeek, MiniMax | [@RafaCrackYT](https://x.com/RafaCrackYT) | — |
@@ -99,11 +100,10 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 | [交互式系统可视化](https://x.com/alexanderchen/status/2125022994263392260) | Gemini 4 | — | [@alexanderchen](https://x.com/alexanderchen) | — |
 | [芯片厂模拟策略场景对比](https://x.com/anxuanng/status/2112583451958538598) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
 | [实时空中交通管制对比](https://x.com/anxuanng/status/2112249972850917704) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
-| [实时 3D 卫星轨道追踪器](https://x.com/DynamicWebPaige/status/2124698835801031129) | Gemini 4 | — | [@DynamicWebPaige](https://x.com/DynamicWebPaige) | — |
 
 ## 网页与界面
 
-59 个作品 · [完整清单](cases/ui.zh-CN.md)
+63 个作品 · [完整清单](cases/ui.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -148,7 +148,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 收录标准
 
-- 创作者本人的原帖，视频或图片是原帖自带的，原帖播放不低于 5,000（快照 2026-12-10）。
+- 创作者本人的原帖，视频或图片是原帖自带的，原帖播放不低于 5,000（快照 2026-12-11）。
 - 作者自己写的正文说用了 Gemini 4，只在引用别人帖子里提到的不算。只收 Gemini 4 写代码做出来的东西；Nano Banana、Imagen、Veo 直接出的图和视频不收。同题对比照收。
 - 版本按作者的写法标注。**模型归属以作者自述为准，没有逐条复现。**
 - 提示词只收作者本人公开的：原帖正文、作者自己的回复、回复里的截图、作者给的链接，原文照录。没公开提示词的作品照常收录，提示词一栏留空。

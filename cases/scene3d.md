@@ -1,6 +1,6 @@
 # 3D scenes
 
-152 works, 43 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+155 works, 45 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -69,6 +69,7 @@
 | [Eiffel Tower build benchmark across models](https://x.com/EnvolDev/status/2111580341626687586) | Argon | Claude, DeepSeek, Meta Muse | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Paper Terrain 3D historic maps explorer](https://x.com/alexanderchen/status/2129070614455501184) | Gemini 4 | — | [@alexanderchen](https://x.com/alexanderchen) | — |
 | [Anime roadside basketball court diorama](https://x.com/mhgd3250905/status/2124884267436228885) | Gemini 4 | — | [@mhgd3250905](https://x.com/mhgd3250905) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2124884267436228885) |
+| [Interactive koi pond you can feed](https://x.com/Zyphorrl/status/2130668532962570463) | Argon | Claude | [@Zyphorrl](https://x.com/Zyphorrl) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2130668532962570463) |
 | [3D scene generation test](https://x.com/SPAC89/status/2124760560445030409) | Gemini 4 | Claude | [@SPAC89](https://x.com/SPAC89) | — |
 | [Side-by-side coding prompt output comparison](https://x.com/TimJayas/status/2129114951222731127) | Krypton | GPT | [@TimJayas](https://x.com/TimJayas) | — |
 | [3D grocery scene comparison](https://x.com/Avenoxai/status/2110249491140071834) | Argon | Claude | [@Avenoxai](https://x.com/Avenoxai) | — |
@@ -142,6 +143,7 @@
 | [Battered scavenged AK-47 model built in Blender](https://x.com/maxt3chno/status/2124290043481338317) | Gemini 4 | — | [@maxt3chno](https://x.com/maxt3chno) | — |
 | [Vehicle build with synthesized engine sound](https://x.com/HarshithLucky3/status/2124205275272097970) | Gemini 4 | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
 | [Same-prompt one-shot model comparison](https://x.com/Haleeeemahh/status/2113243268569870459) | Argon / Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
+| [Game-style 3D scene from iterative loop](https://x.com/thtbee_/status/2130746289814139134) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [Castle benchmark 3D scene](https://x.com/nemumusitocha/status/2121848375998063012) | Hydrogen | — | [@nemumusitocha](https://x.com/nemumusitocha) | — |
 | [Low-poly Japanese railway station diorama](https://x.com/vib3coded/status/2111965632338292943) | Argon | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2111965632338292943) |
 | [Same prompt, four models side by side](https://x.com/hsprafrique/status/2112184729307091130) | Argon | Claude, GPT | [@hsprafrique](https://x.com/hsprafrique) | — |
@@ -149,6 +151,7 @@
 | [3D render comparison Gemini vs Opus](https://x.com/xikhar/status/2110525248257089589) | Argon | Claude | [@xikhar](https://x.com/xikhar) | — |
 | [Marine lagoon browser scene, model comparison](https://x.com/vib3coded/status/2111888587360792982) | Argon | Claude, GPT | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2111888587360792982) |
 | [Victorian glass botanical conservatory walk](https://x.com/teddyaisi/status/2124721602856354005) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124721602856354005) |
+| [Temple hidden in a forest](https://x.com/pankajkumar_dev/status/2130554951722307820) | Krypton | — | [@pankajkumar_dev](https://x.com/pankajkumar_dev) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2130554951722307820) |
 | [Pelican carrying a miniature world](https://x.com/chetaslua/status/2122357141889777713) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Voxel floating kingdom comparison](https://x.com/marcthecreatorr/status/2120479775764459951) | Carbon | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [3D scene built in Blender via MCP](https://x.com/HarshithLucky3/status/2122297342350995697) | Carbon | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |

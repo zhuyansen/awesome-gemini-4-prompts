@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-10T01:32:20.433Z",
- "updated_at": "2026-12-10T01:39:52.023Z",
+ "stats_checked_at": "2026-12-11T16:31:14.042Z",
+ "updated_at": "2026-12-11T16:35:08.929Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -5269,6 +5269,44 @@
    "resources": []
   },
   {
+   "id": "2130705585272410116",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "网页设计与生成图像结合效果",
+    "en": "Website design with generated visuals"
+   },
+   "creator": {
+    "handle": "iamtanzil_",
+    "name": "Tanzil Chowdhury"
+   },
+   "original_post_url": "https://x.com/iamtanzil_/status/2130705585272410116",
+   "posted_at": "2026-12-09T16:46:12.000Z",
+   "language": "tl",
+   "media": [
+    {
+     "type": "video",
+     "width": 1736,
+     "height": 1080,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130704637984694272/img/4HmvmhbyXoN7p1ZT.jpg"
+    }
+   ],
+   "views": 47699,
+   "likes": 753,
+   "bookmarks": 610,
+   "views_checked_at": "2026-12-11T01:28:01.754Z",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2110087305163854042",
    "category": "game",
    "versions": [
@@ -5343,6 +5381,44 @@
    "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130641290241196237",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "游戏着色器调整演示",
+    "en": "Game shader adjustment demo"
+   },
+   "creator": {
+    "handle": "gf_t97",
+    "name": "ゴトウシュウヘイ"
+   },
+   "original_post_url": "https://x.com/gf_t97/status/2130641290241196237",
+   "posted_at": "2026-12-09T12:30:43.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 14,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130639511671689217/img/Z7QZtY4xIJVetbG7.jpg"
+    }
+   ],
+   "views": 47045,
+   "likes": 558,
+   "bookmarks": 331,
+   "views_checked_at": "2026-12-11T01:28:01.754Z",
+   "tools_reported": [
+    "Nano Banana 3"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -6129,6 +6205,51 @@
     "source_url": "https://x.com/RezAIT00/status/2122398998187196848",
     "length": 2716,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2122353119749361808"
+   },
+   "resources": []
+  },
+  {
+   "id": "2130520010221355298",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "可游玩的网页版《地下城与勇士》",
+    "en": "Playable Dungeon & Fighter web game"
+   },
+   "creator": {
+    "handle": "akokoi1",
+    "name": "WY"
+   },
+   "original_post_url": "https://x.com/akokoi1/status/2130520010221355298",
+   "posted_at": "2026-12-09T04:28:48.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1644,
+     "height": 1080,
+     "duration_seconds": 55,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130514362028998656/img/afMIvEgVt4YpEfty.jpg"
+    }
+   ],
+   "views": 42742,
+   "likes": 266,
+   "bookmarks": 212,
+   "views_checked_at": "2026-12-11T01:28:01.754Z",
+   "tools_reported": [
+    "Nano Banana 3",
+    "Google Flow Music"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/akokoi1/status/2130520010221355298",
+    "length": 43,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2130520010221355298"
    },
    "resources": []
   },
@@ -7196,6 +7317,52 @@
    "resources": []
   },
   {
+   "id": "2130668532962570463",
+   "category": "scene3d",
+   "versions": [
+    "argon"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "可喂食的交互式锦鲤池塘",
+    "en": "Interactive koi pond you can feed"
+   },
+   "creator": {
+    "handle": "Zyphorrl",
+    "name": "Zyphor"
+   },
+   "original_post_url": "https://x.com/Zyphorrl/status/2130668532962570463",
+   "posted_at": "2026-12-09T14:18:58.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130668471306330113/img/q136E1WwpgMjF-Rv.jpg"
+    }
+   ],
+   "views": 36133,
+   "likes": 508,
+   "bookmarks": 380,
+   "views_checked_at": "2026-12-11T01:28:01.754Z",
+   "tools_reported": [
+    "Claude Opus 5.5"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/Zyphorrl/status/2130668532962570463",
+    "length": 23,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2130668532962570463"
+   },
+   "resources": []
+  },
+  {
    "id": "2124148150525128836",
    "category": "motion",
    "versions": [
@@ -7545,6 +7712,42 @@
    "resources": []
   },
   {
+   "id": "2130658474787037457",
+   "category": "game",
+   "versions": [
+    "hydrogen"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "动作角色扮演游戏原型",
+    "en": "Action RPG gameplay prototype"
+   },
+   "creator": {
+    "handle": "MobWeth",
+    "name": "MobΞth"
+   },
+   "original_post_url": "https://x.com/MobWeth/status/2130658474787037457",
+   "posted_at": "2026-12-09T13:39:00.000Z",
+   "language": "in",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130658409066467328/img/vcx4qHWxK6pVVGCj.jpg"
+    }
+   ],
+   "views": 32803,
+   "likes": 179,
+   "bookmarks": 58,
+   "views_checked_at": "2026-12-11T01:28:01.754Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2105711106983694560",
    "category": "physics",
    "versions": [
@@ -7830,6 +8033,49 @@
    "resources": []
   },
   {
+   "id": "2130851204565483679",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "Three.js 战斗游戏原型",
+    "en": "Three.js combat game prototype"
+   },
+   "creator": {
+    "handle": "majidmanzarpour",
+    "name": "Majid Manzarpour"
+   },
+   "original_post_url": "https://x.com/majidmanzarpour/status/2130851204565483679",
+   "posted_at": "2026-12-10T02:24:51.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 44,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130851013389123584/img/sYjexQ2r_aVIV469.jpg"
+    }
+   ],
+   "views": 31095,
+   "likes": 390,
+   "bookmarks": 357,
+   "views_checked_at": "2026-12-11T16:31:14.042Z",
+   "tools_reported": [
+    "Three.js",
+    "Antigravity",
+    "Tripo 3.5",
+    "NanoBanana 3",
+    "ElevenLabs",
+    "NeDO"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2110073840424358377",
    "category": "scene3d",
    "versions": [
@@ -7946,6 +8192,44 @@
    "resources": []
   },
   {
+   "id": "2130799830436020512",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式界面设计作品",
+    "en": "Interactive UI design showcase"
+   },
+   "creator": {
+    "handle": "tomkrcha",
+    "name": "Tom Krcha"
+   },
+   "original_post_url": "https://x.com/tomkrcha/status/2130799830436020512",
+   "posted_at": "2026-12-09T23:00:42.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 27,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130799644284493824/img/e-mLqWiu8aoQTeDP.jpg"
+    }
+   ],
+   "views": 30701,
+   "likes": 671,
+   "bookmarks": 458,
+   "views_checked_at": "2026-12-11T01:28:01.754Z",
+   "tools_reported": [
+    "Pen.dev"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2110522878701736446",
    "category": "physics",
    "versions": [
@@ -8024,6 +8308,48 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130720639959114117",
+   "category": "sim",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式全球海运贸易三维模拟",
+    "en": "Interactive 3D global maritime trade simulation"
+   },
+   "creator": {
+    "handle": "uixninja",
+    "name": "uixNinja"
+   },
+   "original_post_url": "https://x.com/uixninja/status/2130720639959114117",
+   "posted_at": "2026-12-09T17:46:02.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 14,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130720396743737344/img/qMJ-jFQfB_K3hf10.jpg"
+    }
+   ],
+   "views": 30616,
+   "likes": 672,
+   "bookmarks": 682,
+   "views_checked_at": "2026-12-11T01:28:01.754Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/uixninja/status/2130720639959114117",
+    "length": 99,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2130720639959114117"
+   },
    "resources": []
   },
   {
@@ -12636,6 +12962,44 @@
    "resources": []
   },
   {
+   "id": "2130508264093917554",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "雪绒大冒险网页游戏",
+    "en": "Aemeath Adventure browser game"
+   },
+   "creator": {
+    "handle": "miumiu1919810",
+    "name": "moonbow"
+   },
+   "original_post_url": "https://x.com/miumiu1919810/status/2130508264093917554",
+   "posted_at": "2026-12-09T03:42:07.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 576,
+     "duration_seconds": 22,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130508235216125952/img/KXnCiGX0HANojiA0.jpg"
+    }
+   ],
+   "views": 17094,
+   "likes": 358,
+   "bookmarks": 77,
+   "views_checked_at": "2026-12-11T01:28:01.754Z",
+   "tools_reported": [
+    "Claude Opus"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2129804659716243940",
    "category": "motion",
    "versions": [
@@ -15481,6 +15845,44 @@
    "resources": []
   },
   {
+   "id": "2130746289814139134",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "迭代生成的游戏级质感 3D 场景",
+    "en": "Game-style 3D scene from iterative loop"
+   },
+   "creator": {
+    "handle": "thtbee_",
+    "name": "Bee"
+   },
+   "original_post_url": "https://x.com/thtbee_/status/2130746289814139134",
+   "posted_at": "2026-12-09T19:27:57.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 59,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130744689833967616/img/yC8yPtBI1N_DQQxz.jpg"
+    }
+   ],
+   "views": 9426,
+   "likes": 236,
+   "bookmarks": 99,
+   "views_checked_at": "2026-12-11T01:28:01.754Z",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2129286713595850935",
    "category": "ui",
    "versions": [
@@ -15793,6 +16195,42 @@
    "tools_reported": [
     "Fable 5.2 Max"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130648626687066217",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "计算机原理交互式教学页面",
+    "en": "Interactive lesson on how computers work"
+   },
+   "creator": {
+    "handle": "techartist_",
+    "name": "Techartist"
+   },
+   "original_post_url": "https://x.com/techartist_/status/2130648626687066217",
+   "posted_at": "2026-12-09T12:59:52.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1080,
+     "duration_seconds": 13,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130647488571084801/img/GifNyeOuK7D_YWAb.jpg"
+    }
+   ],
+   "views": 8945,
+   "likes": 203,
+   "bookmarks": 161,
+   "views_checked_at": "2026-12-11T01:28:01.754Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -16149,6 +16587,50 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130554951722307820",
+   "category": "scene3d",
+   "versions": [
+    "krypton"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "隐藏在森林中的神庙",
+    "en": "Temple hidden in a forest"
+   },
+   "creator": {
+    "handle": "pankajkumar_dev",
+    "name": "Pankaj Kumar"
+   },
+   "original_post_url": "https://x.com/pankajkumar_dev/status/2130554951722307820",
+   "posted_at": "2026-12-09T06:47:38.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1660,
+     "height": 1080,
+     "duration_seconds": 31,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130552089898336256/img/5op3FZXnLEb0xvUa.jpg"
+    }
+   ],
+   "views": 8160,
+   "likes": 149,
+   "bookmarks": 29,
+   "views_checked_at": "2026-12-11T01:28:01.754Z",
+   "tools_reported": [
+    "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/pankajkumar_dev/status/2130554951722307820",
+    "length": 33,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2130554951722307820"
+   },
    "resources": []
   },
   {
@@ -16805,6 +17287,47 @@
     "Antigravity"
    ],
    "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2130960475580227625",
+   "category": "ui",
+   "versions": [
+    "carbon"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "根据参考帖复刻的交互动效",
+    "en": "Interactive UI motion recreated from reference post"
+   },
+   "creator": {
+    "handle": "tomo_ok07",
+    "name": "大川智也@マーケ×AI"
+   },
+   "original_post_url": "https://x.com/tomo_ok07/status/2130960475580227625",
+   "posted_at": "2026-12-10T09:39:03.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 29,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2130960160202149888/img/k9pmW6NxKdoWno7A.jpg"
+    }
+   ],
+   "views": 5218,
+   "likes": 114,
+   "bookmarks": 40,
+   "views_checked_at": "2026-12-11T16:31:14.042Z",
+   "tools_reported": [
+    "Claude Opus 5.5",
+    "Antigravity"
+   ],
+   "reference_assets": true,
    "prompt": null,
    "resources": []
   }
