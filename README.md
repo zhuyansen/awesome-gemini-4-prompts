@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **413** works, each with 5,000+ views on the original post (23,838,503 in total); **232** are same-prompt comparisons against Claude, GPT and others, and **88** include the prompt the creator shared (35 full prompts). Updated daily (last update: 2026-12-11).
+What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **415** works, each with 5,000+ views on the original post (23,870,246 in total); **233** are same-prompt comparisons against Claude, GPT and others, and **89** include the prompt the creator shared (35 full prompts). Updated daily (last update: 2026-12-12).
 
 Browse with playable videos, one-click copy and filters by version and rival model: **[jasonzhu.ai/en/prompts/gemini-4](https://jasonzhu.ai/en/prompts/gemini-4)**
 
@@ -21,10 +21,10 @@ Browse with playable videos, one-click copy and filters by version and rival mod
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (155) · [Physics & materials](#physics--materials) (27) · [Machines & cutaways](#machines--cutaways) (24) · [Games](#games) (40) · [Simulations](#simulations) (14) · [Websites & UI](#websites--ui) (63) · [SVG drawings](#svg-drawings) (19) · [Animation](#animation) (71)
+[3D scenes](#3d-scenes) (155) · [Physics & materials](#physics--materials) (27) · [Machines & cutaways](#machines--cutaways) (24) · [Games](#games) (41) · [Simulations](#simulations) (14) · [Websites & UI](#websites--ui) (63) · [SVG drawings](#svg-drawings) (19) · [Animation](#animation) (72)
 
-- **Versions** (a post naming several counts for each): Gemini 4 207 · Argon 114 · Carbon 62 · Hydrogen 35 · Krypton 17 · Pro 5
-- **Compared with**: Claude 206 · GPT 95 · DeepSeek 16 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
+- **Versions** (a post naming several counts for each): Gemini 4 209 · Argon 114 · Carbon 62 · Hydrogen 35 · Krypton 17 · Pro 5
+- **Compared with**: Claude 207 · GPT 96 · DeepSeek 16 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
 
 ## 3D scenes
 
@@ -73,18 +73,18 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Games
 
-40 works · [full list](cases/game.md)
+41 works · [full list](cases/game.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Dinosaur Tricycle Rain-Race 3D Game Demo](https://x.com/ZondarkAI/status/2130165779635286437) | Krypton | — | [@ZondarkAI](https://x.com/ZondarkAI) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2130165779635286437) |
 | [Playable Dungeon & Fighter web game](https://x.com/akokoi1/status/2130520010221355298) | Gemini 4 | — | [@akokoi1](https://x.com/akokoi1) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2130520010221355298) |
 | [Playable browser tower defense game](https://x.com/kevin_t_ngo/status/2125706215699460335) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2125706215699460335) |
+| [Hospital night guard zombie shooter game](https://x.com/luccacerf/status/2131196313026920475) | Gemini 4 | Claude, GPT | [@luccacerf](https://x.com/luccacerf) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2131196313026920475) |
 | [Minecraft house and llama build comparison](https://x.com/nik_akki/status/2110807768550764628) | Argon | Claude | [@nik_akki](https://x.com/nik_akki) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110807768550764628) |
 | [Stacked-sprite pseudo-3D pixel game](https://x.com/_ryu15_/status/2123597998097899653) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
 | [Chrome Dino model comparison](https://x.com/noclipepe/status/2115953941808550313) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
 | [Interactive demos with shooters and 3D worlds](https://x.com/kimmonismus/status/2123168299890704735) | Gemini 4 | — | [@kimmonismus](https://x.com/kimmonismus) | — |
-| [Minecraft nether race model comparison](https://x.com/fawnunwrap/status/2110154463415558279) | Argon | Claude, GPT | [@fawnunwrap](https://x.com/fawnunwrap) | — |
 
 ## Simulations
 
@@ -133,7 +133,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Animation
 
-71 works · [full list](cases/motion.md)
+72 works · [full list](cases/motion.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -148,7 +148,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## What gets included
 
-- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-12-11).
+- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-12-12).
 - The creator's own text says Gemini 4 made it; a mention only inside a quoted post doesn't count. Only things Gemini 4 built in code are listed; images and clips straight out of Nano Banana, Imagen or Veo are left out. Same-prompt comparisons are included.
 - Versions follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.

@@ -1,6 +1,6 @@
 # Games
 
-40 works, 4 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+41 works, 5 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@
 | [Playable web game generated from video](https://x.com/thebuggeddev/status/2126560362988527728) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [MW2 Rust 1v1 sniper bot match](https://x.com/vtroc7/status/2129762844325601517) | Gemini 4 | Claude | [@vtroc7](https://x.com/vtroc7) | — |
 | [Interactive 3D car driving scene with transitions](https://x.com/thtbee_/status/2127809818425704522) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
+| [Hospital night guard zombie shooter game](https://x.com/luccacerf/status/2131196313026920475) | Gemini 4 | Claude, GPT | [@luccacerf](https://x.com/luccacerf) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2131196313026920475) |
 | [Aemeath Adventure browser game](https://x.com/miumiu1919810/status/2130508264093917554) | Gemini 4 | — | [@miumiu1919810](https://x.com/miumiu1919810) | — |
 | [3D endurance racing game](https://x.com/vamsibatchuk/status/2124254359831691388) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [GTA-style open-world city game](https://x.com/ivanainai/status/2124273127614017837) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |

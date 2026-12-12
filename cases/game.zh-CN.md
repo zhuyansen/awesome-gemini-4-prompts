@@ -1,6 +1,6 @@
 # 游戏
 
-共 40 个作品，其中 4 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 41 个作品，其中 5 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -32,6 +32,7 @@
 | [根据参考视频生成的网页小游戏](https://x.com/thebuggeddev/status/2126560362988527728) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [《现代战争 2》Rust 地图 1v1 狙击机器人对战](https://x.com/vtroc7/status/2129762844325601517) | Gemini 4 | Claude | [@vtroc7](https://x.com/vtroc7) | — |
 | [带转场效果的 3D 汽车驾驶场景](https://x.com/thtbee_/status/2127809818425704522) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
+| [医院夜班保安打僵尸游戏](https://x.com/luccacerf/status/2131196313026920475) | Gemini 4 | Claude, GPT | [@luccacerf](https://x.com/luccacerf) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2131196313026920475) |
 | [雪绒大冒险网页游戏](https://x.com/miumiu1919810/status/2130508264093917554) | Gemini 4 | — | [@miumiu1919810](https://x.com/miumiu1919810) | — |
 | [3D 耐力赛车游戏](https://x.com/vamsibatchuk/status/2124254359831691388) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [GTA 风格开放世界城市游戏](https://x.com/ivanainai/status/2124273127614017837) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |

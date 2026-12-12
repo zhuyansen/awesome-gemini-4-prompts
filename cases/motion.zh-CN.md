@@ -1,6 +1,6 @@
 # 动画短片
 
-共 71 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 72 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -68,6 +68,7 @@
 | [动效模型对比](https://x.com/deweytn/status/2118809236046246316) | Hydrogen | Claude | [@deweytn](https://x.com/deweytn) | — |
 | [犀牛图像对比：Gemini对比Opus](https://x.com/kinderlayer/status/2112514831362175151) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [60 秒概念宣传片](https://x.com/likka_ailive/status/2123978932336881882) | Gemini 4 | DeepSeek | [@likka_ailive](https://x.com/likka_ailive) | — |
+| [复杂图像自动分层拆解与动画](https://x.com/noukin_AIgori/status/2131175191774691419) | Gemini 4 | — | [@noukin_AIgori](https://x.com/noukin_AIgori) | — |
 | [纯代码与文字生成的基准测试动画](https://x.com/chetaslua/status/2130325821785272785) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [代码驱动的 20 秒产品发布短片](https://x.com/shmidtqq/status/2126744146434269381) | Gemini 4 | — | [@shmidtqq](https://x.com/shmidtqq) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2126744146434269381) |
 | [帽子被吹走的海鹦动画](https://x.com/vamsibatchuk/status/2121846407950639541) | Hydrogen | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
