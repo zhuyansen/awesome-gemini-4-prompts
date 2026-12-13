@@ -1,6 +1,6 @@
 # Websites & UI
 
-63 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+66 works, 9 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@
 | [Interactive 808, synth, and looper live set](https://x.com/Kakiaraara/status/2129823579730751826) | Gemini 4 | — | [@Kakiaraara](https://x.com/Kakiaraara) | — |
 | [Procedural normal map and PBR material generator](https://x.com/WrongNebula/status/2124037902594387991) | Gemini 4 | — | [@WrongNebula](https://x.com/WrongNebula) | — |
 | [Pinch to change text detail](https://x.com/illscience/status/2123565303384932712) | Gemini 4 | — | [@illscience](https://x.com/illscience) | — |
+| [Local preference voting app for visuals](https://x.com/_philschmid/status/2131239567093305809) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2131239567093305809) |
 | [Interactive visualization of a preStep workflow](https://x.com/antiAIvo/status/2122886670240669809) | Hydrogen | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |
 | [Live BTC four-chart indicator dashboard](https://x.com/carm1nee/status/2127180360840564938) | Gemini 4 | — | [@carm1nee](https://x.com/carm1nee) | — |
 | [Capability showcase build](https://x.com/PromptLLM/status/2126704447086563461) | Gemini 4 | Claude | [@PromptLLM](https://x.com/PromptLLM) | — |
@@ -61,6 +62,8 @@
 | [Haunted house website comparison](https://x.com/keydol123/status/2116556350130163783) | Carbon | Claude | [@keydol123](https://x.com/keydol123) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116556350130163783) |
 | [Interactive recorder guide](https://x.com/nin222/status/2121877676042682538) | Hydrogen | — | [@nin222](https://x.com/nin222) | — |
 | [Side-by-side model coding comparison](https://x.com/DavidOndrej1/status/2124147232635035902) | Gemini 4 | Claude, GPT | [@DavidOndrej1](https://x.com/DavidOndrej1) | — |
+| [Interactive isometric SVG site with blueprint mode](https://x.com/husky__create/status/2131222768364761445) | Gemini 4 | — | [@husky__create](https://x.com/husky__create) | — |
+| [Mini Photoshop app powered by image API](https://x.com/ai_for_success/status/2131209532923936862) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [Smooth UI built with open-source libraries](https://x.com/zodchiii/status/2129286713595850935) | Gemini 4 | — | [@zodchiii](https://x.com/zodchiii) | — |
 | [Interactive lesson on how computers work](https://x.com/techartist_/status/2130648626687066217) | Gemini 4 | — | [@techartist_](https://x.com/techartist_) | — |
 | [Interactive HTML code and state machine viewer](https://x.com/antiAIvo/status/2124028084022353961) | Gemini 4 | — | [@antiAIvo](https://x.com/antiAIvo) | — |

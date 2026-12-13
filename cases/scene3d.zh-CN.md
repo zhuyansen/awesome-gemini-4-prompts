@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 155 个作品，其中 45 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 159 个作品，其中 45 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@
 | [小鸡过马路测试](https://x.com/whydeso/status/2110251841439084738) | Argon | Claude | [@whydeso](https://x.com/whydeso) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110251841439084738) |
 | [二十种三维游戏法术特效演示](https://x.com/majidmanzarpour/status/2126145225965863286) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [鲸鱼跃出水面场景对比](https://x.com/Bhavani_00007/status/2113727486580449755) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2113727486580449755) |
+| [多模型代码输出同屏对比](https://x.com/AI_Screening/status/2131479410520010844) | Gemini 4 | Claude, GPT | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [四模型竞技场对比](https://x.com/Haleeeemahh/status/2113360370811470100) | Argon / Carbon | Claude, Kimi, Qwen | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [四款模型生成效果对比](https://x.com/jony_palino/status/2123889278501495127) | Gemini 4 | Claude, GPT, DeepSeek | [@jony_palino](https://x.com/jony_palino) | — |
 | [埃菲尔铁塔建模的跨模型对比](https://x.com/AIMind_Ai/status/2111058514311336244) | Argon | Claude | [@AIMind_Ai](https://x.com/AIMind_Ai) | — |
@@ -127,10 +128,13 @@
 | [秦始皇摇摇车三维场景](https://x.com/Dav338876/status/2130134503737987146) | Krypton / Pro | GPT | [@Dav338876](https://x.com/Dav338876) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2130134503737987146) |
 | [雨夜拉面巷实时 3D 高斯泼溅微缩场景](https://x.com/teddyaisi/status/2129454770297688133) | Carbon | Claude, GPT | [@teddyaisi](https://x.com/teddyaisi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2129454770297688133) |
 | [Arena三款模型生成效果对比](https://x.com/AI_Screening/status/2113321010913292308) | Argon / Carbon | Claude, Kimi | [@AI_Screening](https://x.com/AI_Screening) | — |
+| [东方水墨风 3D 户型漫游](https://x.com/Untethered_X/status/2131298731412914196) | Gemini 4 | — | [@Untethered_X](https://x.com/Untethered_X) | — |
+| [高细节生成效果对比](https://x.com/jony_palino/status/2131494008824246490) | Carbon | GPT | [@jony_palino](https://x.com/jony_palino) | — |
 | [Three.js一次生成的两个纽约场景](https://x.com/thehypedotnews/status/2110153216772202945) | Argon | Claude | [@thehypedotnews](https://x.com/thehypedotnews) | — |
 | [视频录制 3D 工作室](https://x.com/ai_for_success/status/2127795005586845900) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [冰之大教堂场景](https://x.com/EnvolDev/status/2122105333887934810) | Carbon / Hydrogen | GPT, Meta Muse | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [莫奈睡莲名画可交互 3D 世界](https://x.com/tigerjpeg/status/2126614550221062304) | Gemini 4 | Claude | [@tigerjpeg](https://x.com/tigerjpeg) | — |
+| [同提示词生成效果对比](https://x.com/TimJayas/status/2131263131334938732) | Carbon / Krypton | — | [@TimJayas](https://x.com/TimJayas) | — |
 | [威尼斯大运河日落贡多拉场景](https://x.com/teddyaisi/status/2124190810900140286) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124190810900140286) |
 | [Opus 与 Gemini 效果对比](https://x.com/Haleeeemahh/status/2116813166009106935) | Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [带有草地与野花的柔和草甸](https://x.com/GlitterPixely/status/2122469864505798795) | Carbon | — | [@GlitterPixely](https://x.com/GlitterPixely) | — |

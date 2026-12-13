@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-12T01:19:33.847Z",
- "updated_at": "2026-12-12T01:22:00.517Z",
+ "stats_checked_at": "2026-12-13T01:24:28.099Z",
+ "updated_at": "2026-12-13T01:29:13.833Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -1162,6 +1162,51 @@
     "Claude Opus 5.5"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131205998043934890",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "月抛模拟器 2.0 网页游戏",
+    "en": "Midnight Gamble 2.0 browser simulation game"
+   },
+   "creator": {
+    "handle": "GeminiMeowMeow",
+    "name": "哈基米·四代目🐈‍⬛"
+   },
+   "original_post_url": "https://x.com/GeminiMeowMeow/status/2131205998043934890",
+   "posted_at": "2026-12-11T01:54:40.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1086,
+     "height": 1448,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZOQLuYXgAAhWTe?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 790,
+     "height": 725,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZOQNp0X0AAdYw2?format=png&name=small"
+    }
+   ],
+   "views": 148504,
+   "likes": 907,
+   "bookmarks": 734,
+   "views_checked_at": "2026-12-13T01:24:28.099Z",
+   "tools_reported": [
+    "Antigravity"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -2640,6 +2685,48 @@
    "views_checked_at": "2026-12-07T12:48:01.531Z",
    "tools_reported": [
     "Gemini 4 Argon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131479410520010844",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt"
+   ],
+   "title": {
+    "zh": "多模型代码输出同屏对比",
+    "en": "Side-by-side coding output comparison"
+   },
+   "creator": {
+    "handle": "AI_Screening",
+    "name": "Pranav Reddy"
+   },
+   "original_post_url": "https://x.com/AI_Screening/status/2131479410520010844",
+   "posted_at": "2026-12-11T20:01:07.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 3840,
+     "duration_seconds": 18,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131479335064489984/img/0wUzhUBGKavnoS1v.jpg"
+    }
+   ],
+   "views": 91997,
+   "likes": 154,
+   "bookmarks": 52,
+   "views_checked_at": "2026-12-13T01:24:28.099Z",
+   "tools_reported": [
+    "GPT-6.3 Astra",
+    "Claude Fable 5.2"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -6706,6 +6793,48 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131239567093305809",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "本地视觉结果对比投票应用",
+    "en": "Local preference voting app for visuals"
+   },
+   "creator": {
+    "handle": "_philschmid",
+    "name": "Philipp Schmid"
+   },
+   "original_post_url": "https://x.com/_philschmid/status/2131239567093305809",
+   "posted_at": "2026-12-11T04:08:03.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 3092,
+     "height": 1590,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZOthbWaMAAGMQF?format=jpg&name=small"
+    }
+   ],
+   "views": 38950,
+   "likes": 592,
+   "bookmarks": 641,
+   "views_checked_at": "2026-12-13T01:24:28.099Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/_philschmid/status/2131239570696270190",
+    "length": 177,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2131239567093305809"
+   },
    "resources": []
   },
   {
@@ -13991,6 +14120,42 @@
    "resources": []
   },
   {
+   "id": "2131298731412914196",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "东方水墨风 3D 户型漫游",
+    "en": "Wabi-sabi ink-wash 3D floorplan walkthrough"
+   },
+   "creator": {
+    "handle": "Untethered_X",
+    "name": "不系舟"
+   },
+   "original_post_url": "https://x.com/Untethered_X/status/2131298731412914196",
+   "posted_at": "2026-12-11T08:03:09.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 720,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131297728055615488/img/xaOGD0qfj79OjD61.jpg"
+    }
+   ],
+   "views": 14526,
+   "likes": 304,
+   "bookmarks": 274,
+   "views_checked_at": "2026-12-13T01:24:28.099Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2110056429931610237",
    "category": "physics",
    "versions": [
@@ -14026,6 +14191,48 @@
    "tools_reported": [
     "Three.js",
     "Gemini 4 Argon"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131494008824246490",
+   "category": "scene3d",
+   "versions": [
+    "carbon"
+   ],
+   "compared_with": [
+    "gpt"
+   ],
+   "title": {
+    "zh": "高细节生成效果对比",
+    "en": "High-detail visual coding comparison"
+   },
+   "creator": {
+    "handle": "jony_palino",
+    "name": "Jony Palino"
+   },
+   "original_post_url": "https://x.com/jony_palino/status/2131494008824246490",
+   "posted_at": "2026-12-11T20:59:07.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 2160,
+     "duration_seconds": 17,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131491917535842305/img/jXNO7lrAOxqotHXY.jpg"
+    }
+   ],
+   "views": 14348,
+   "likes": 151,
+   "bookmarks": 20,
+   "views_checked_at": "2026-12-13T01:24:28.099Z",
+   "tools_reported": [
+    "GPT-6.3 Astra Max",
+    "GPT-6 Astra",
+    "GPT-6.3 Astra"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -14524,6 +14731,43 @@
     "Canvas 2D",
     "WebGL2"
    ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131263131334938732",
+   "category": "scene3d",
+   "versions": [
+    "carbon",
+    "krypton"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "同提示词生成效果对比",
+    "en": "Same-prompt output comparison"
+   },
+   "creator": {
+    "handle": "TimJayas",
+    "name": "Tim Jayas"
+   },
+   "original_post_url": "https://x.com/TimJayas/status/2131263131334938732",
+   "posted_at": "2026-12-11T05:41:42.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1206,
+     "height": 1986,
+     "duration_seconds": 18,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131262945686663168/img/GylBeJXb0fUleE9y.jpg"
+    }
+   ],
+   "views": 13210,
+   "likes": 117,
+   "bookmarks": 22,
+   "views_checked_at": "2026-12-13T01:24:28.099Z",
+   "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -15742,6 +15986,83 @@
    "resources": []
   },
   {
+   "id": "2131222768364761445",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "可切换蓝图模式的交互式等距 SVG 网站",
+    "en": "Interactive isometric SVG site with blueprint mode"
+   },
+   "creator": {
+    "handle": "husky__create",
+    "name": "はすきー｜Midjourneyマニア🐺"
+   },
+   "original_post_url": "https://x.com/husky__create/status/2131222768364761445",
+   "posted_at": "2026-12-11T03:01:18.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 3344,
+     "height": 1780,
+     "duration_seconds": 25,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131222699389370368/img/tx97uDlpg04d30LD.jpg"
+    }
+   ],
+   "views": 9805,
+   "likes": 135,
+   "bookmarks": 131,
+   "views_checked_at": "2026-12-13T01:24:28.099Z",
+   "tools_reported": [
+    "Nano Banana 3"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131209532923936862",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "基于图像 API 的迷你 Photoshop 应用",
+    "en": "Mini Photoshop app powered by image API"
+   },
+   "creator": {
+    "handle": "ai_for_success",
+    "name": "AshutoshShrivastava"
+   },
+   "original_post_url": "https://x.com/ai_for_success/status/2131209532923936862",
+   "posted_at": "2026-12-11T02:08:43.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 3840,
+     "height": 2160,
+     "duration_seconds": 32,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131208511443116032/img/EYR_pBqIkal6E_xz.jpg"
+    }
+   ],
+   "views": 9732,
+   "likes": 181,
+   "bookmarks": 89,
+   "views_checked_at": "2026-12-13T01:24:28.099Z",
+   "tools_reported": [
+    "Google Nano Banana 3 API",
+    "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2125639642330357994",
    "category": "physics",
    "versions": [
@@ -16683,6 +17004,44 @@
    "views_checked_at": "2026-11-18T08:55:04.095Z",
    "tools_reported": [
     "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131438734583201864",
+   "category": "mechanics",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 3D 分层 ESP32 机器人学习指南",
+    "en": "Interactive 3D exploded ESP32 robotics guide"
+   },
+   "creator": {
+    "handle": "0xKapri",
+    "name": "Kapri"
+   },
+   "original_post_url": "https://x.com/0xKapri/status/2131438734583201864",
+   "posted_at": "2026-12-11T17:19:29.000Z",
+   "language": "es",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1350,
+     "duration_seconds": 11,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131430185568215040/img/totfqNIi1KpEloth.jpg"
+    }
+   ],
+   "views": 8299,
+   "likes": 165,
+   "bookmarks": 126,
+   "views_checked_at": "2026-12-13T01:24:28.099Z",
+   "tools_reported": [
+    "Three.js"
    ],
    "reference_assets": false,
    "prompt": null,

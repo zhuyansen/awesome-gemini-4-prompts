@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 63 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 66 个作品，其中 9 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@
 | [交互式 808 鼓机与合成器现场演出系统](https://x.com/Kakiaraara/status/2129823579730751826) | Gemini 4 | — | [@Kakiaraara](https://x.com/Kakiaraara) | — |
 | [程序化法线贴图与 PBR 材质生成器](https://x.com/WrongNebula/status/2124037902594387991) | Gemini 4 | — | [@WrongNebula](https://x.com/WrongNebula) | — |
 | [双指缩放调整文字详略](https://x.com/illscience/status/2123565303384932712) | Gemini 4 | — | [@illscience](https://x.com/illscience) | — |
+| [本地视觉结果对比投票应用](https://x.com/_philschmid/status/2131239567093305809) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2131239567093305809) |
 | [preStep 工作流程交互式可视化](https://x.com/antiAIvo/status/2122886670240669809) | Hydrogen | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |
 | [比特币四图表实时指标看板](https://x.com/carm1nee/status/2127180360840564938) | Gemini 4 | — | [@carm1nee](https://x.com/carm1nee) | — |
 | [模型能力展示作品](https://x.com/PromptLLM/status/2126704447086563461) | Gemini 4 | Claude | [@PromptLLM](https://x.com/PromptLLM) | — |
@@ -61,6 +62,8 @@
 | [闹鬼房屋网站对比](https://x.com/keydol123/status/2116556350130163783) | Carbon | Claude | [@keydol123](https://x.com/keydol123) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2116556350130163783) |
 | [互动竖笛指法指南](https://x.com/nin222/status/2121877676042682538) | Hydrogen | — | [@nin222](https://x.com/nin222) | — |
 | [多模型编程效果同屏对比](https://x.com/DavidOndrej1/status/2124147232635035902) | Gemini 4 | Claude, GPT | [@DavidOndrej1](https://x.com/DavidOndrej1) | — |
+| [可切换蓝图模式的交互式等距 SVG 网站](https://x.com/husky__create/status/2131222768364761445) | Gemini 4 | — | [@husky__create](https://x.com/husky__create) | — |
+| [基于图像 API 的迷你 Photoshop 应用](https://x.com/ai_for_success/status/2131209532923936862) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [结合开源库生成的流畅用户界面](https://x.com/zodchiii/status/2129286713595850935) | Gemini 4 | — | [@zodchiii](https://x.com/zodchiii) | — |
 | [计算机原理交互式教学页面](https://x.com/techartist_/status/2130648626687066217) | Gemini 4 | — | [@techartist_](https://x.com/techartist_) | — |
 | [交互式源码与动态状态机可视化页面](https://x.com/antiAIvo/status/2124028084022353961) | Gemini 4 | — | [@antiAIvo](https://x.com/antiAIvo) | — |

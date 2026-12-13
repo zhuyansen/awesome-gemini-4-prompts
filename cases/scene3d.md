@@ -1,6 +1,6 @@
 # 3D scenes
 
-155 works, 45 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+159 works, 45 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@
 | [Chicken crossing the road test](https://x.com/whydeso/status/2110251841439084738) | Argon | Claude | [@whydeso](https://x.com/whydeso) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110251841439084738) |
 | [Twenty 3D game spell VFX effects](https://x.com/majidmanzarpour/status/2126145225965863286) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [Whale breaching scene comparison](https://x.com/Bhavani_00007/status/2113727486580449755) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2113727486580449755) |
+| [Side-by-side coding output comparison](https://x.com/AI_Screening/status/2131479410520010844) | Gemini 4 | Claude, GPT | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [Four-model arena comparison](https://x.com/Haleeeemahh/status/2113360370811470100) | Argon / Carbon | Claude, Kimi, Qwen | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [Four-model output comparison](https://x.com/jony_palino/status/2123889278501495127) | Gemini 4 | Claude, GPT, DeepSeek | [@jony_palino](https://x.com/jony_palino) | — |
 | [Eiffel Tower build compared across models](https://x.com/AIMind_Ai/status/2111058514311336244) | Argon | Claude | [@AIMind_Ai](https://x.com/AIMind_Ai) | — |
@@ -127,10 +128,13 @@
 | [Emperor Qin Shi Huang kiddie ride 3D scene](https://x.com/Dav338876/status/2130134503737987146) | Krypton / Pro | GPT | [@Dav338876](https://x.com/Dav338876) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2130134503737987146) |
 | [Rainy ramen alley 3D Gaussian Splatting diorama](https://x.com/teddyaisi/status/2129454770297688133) | Carbon | Claude, GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2129454770297688133) |
 | [Three-model Arena output comparison](https://x.com/AI_Screening/status/2113321010913292308) | Argon / Carbon | Claude, Kimi | [@AI_Screening](https://x.com/AI_Screening) | — |
+| [Wabi-sabi ink-wash 3D floorplan walkthrough](https://x.com/Untethered_X/status/2131298731412914196) | Gemini 4 | — | [@Untethered_X](https://x.com/Untethered_X) | — |
+| [High-detail visual coding comparison](https://x.com/jony_palino/status/2131494008824246490) | Carbon | GPT | [@jony_palino](https://x.com/jony_palino) | — |
 | [Two one-shot New York scenes in Three.js](https://x.com/thehypedotnews/status/2110153216772202945) | Argon | Claude | [@thehypedotnews](https://x.com/thehypedotnews) | — |
 | [3D video recording studio](https://x.com/ai_for_success/status/2127795005586845900) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [Ice cathedral scene](https://x.com/EnvolDev/status/2122105333887934810) | Carbon / Hydrogen | GPT, Meta Muse | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Playable 3D world from Monet water lilies painting](https://x.com/tigerjpeg/status/2126614550221062304) | Gemini 4 | Claude | [@tigerjpeg](https://x.com/tigerjpeg) | — |
+| [Same-prompt output comparison](https://x.com/TimJayas/status/2131263131334938732) | Carbon / Krypton | — | [@TimJayas](https://x.com/TimJayas) | — |
 | [Sunset gondola ride on Grand Canal](https://x.com/teddyaisi/status/2124190810900140286) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124190810900140286) |
 | [Opus and Gemini benchmark comparison](https://x.com/Haleeeemahh/status/2116813166009106935) | Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [Soft meadow with grass and wildflowers](https://x.com/GlitterPixely/status/2122469864505798795) | Carbon | — | [@GlitterPixely](https://x.com/GlitterPixely) | — |
