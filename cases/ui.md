@@ -1,6 +1,6 @@
 # Websites & UI
 
-66 works, 9 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+67 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [Windows XP desktop recreation](https://x.com/0xRhinoX/status/2124585541328896367) | Gemini 4 | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [Windows 7 desktop recreation in the browser](https://x.com/0xRhinoX/status/2124943461107576865) | Gemini 4 | Claude | [@0xRhinoX](https://x.com/0xRhinoX) | — |
 | [Pen-drawing style image converter tool](https://x.com/kiyoshi_shin/status/2126206684221841801) | Gemini 4 | — | [@kiyoshi_shin](https://x.com/kiyoshi_shin) | — |
+| [Interactive NBA player tracking and annotation app](https://x.com/jeffgrimes9/status/2131875217228304780) | Gemini 4 | Claude | [@jeffgrimes9](https://x.com/jeffgrimes9) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2131875217228304780) |
 | [Parallax scroll website](https://x.com/thtbee_/status/2130405009238139291) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [Multi-model same-prompt visual output comparison](https://x.com/JamesMalsawm/status/2123967133084516858) | Gemini 4 | Claude, GPT | [@JamesMalsawm](https://x.com/JamesMalsawm) | — |
 | [Animated UI components based on reference images](https://x.com/op7418/status/2123269503736070603) | Gemini 4 | Claude | [@op7418](https://x.com/op7418) | — |

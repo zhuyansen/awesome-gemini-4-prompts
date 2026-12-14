@@ -1,6 +1,6 @@
 # 3D scenes
 
-159 works, 45 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+162 works, 48 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -78,6 +78,7 @@
 | [A pixel wizard's world](https://x.com/thtbee_/status/2123279727935033355) | Gemini 4 | Claude | [@thtbee_](https://x.com/thtbee_) | — |
 | [Tidewater Abbey ray-traced voxel film](https://x.com/IamEmily2050/status/2124497953016656155) | Gemini 4 | — | [@IamEmily2050](https://x.com/IamEmily2050) | — |
 | [Opus 5.5 vs Gemini 4 Argon lighting test](https://x.com/anxuanng/status/2110357629159854196) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
+| [Rocket launch scene](https://x.com/Bhavani_00007/status/2131791562455785732) | Gemini 4 | Claude, GPT | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2131791562455785732) |
 | [Lighting comparison: Gemini 4 Argon vs Claude Haiku 5.5](https://x.com/Da7_Tech/status/2110073840424358377) | Argon | Claude | [@Da7_Tech](https://x.com/Da7_Tech) | — |
 | [Voxel Pagoda: Gemini 4 Argon vs Opus 5.5](https://x.com/LuminaBench/status/2106156060163620924) | Argon | Claude | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [Evening train and landscape 3D scene](https://x.com/AiNamanari33743/status/2128232741754097700) | Gemini 4 | — | [@AiNamanari33743](https://x.com/AiNamanari33743) | — |
@@ -98,6 +99,7 @@
 | [Atmospheric 3D scene built in Blender](https://x.com/KanaWorks_AI/status/2123950255389749729) | Gemini 4 | — | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
 | [Pelican stunt one-shot model comparison](https://x.com/VulKan42069/status/2111793164474634612) | Argon | Claude, GPT, DeepSeek | [@VulKan42069](https://x.com/VulKan42069) | — |
 | [Realistic 3D gun model](https://x.com/thebuggeddev/status/2126275772466000281) | Gemini 4 | Claude | [@thebuggeddev](https://x.com/thebuggeddev) | — |
+| [Espresso pour scene](https://x.com/manxlab/status/2131690517624971515) | Gemini 4 | GPT | [@manxlab](https://x.com/manxlab) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2131690517624971515) |
 | [Three.js 3D scene rendering test](https://x.com/thtbee_/status/2129254909304504651) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [Tesla Roadster drive comparison](https://x.com/RafaCrackYT/status/2112247645955895455) | Argon | Claude, DeepSeek, MiniMax | [@RafaCrackYT](https://x.com/RafaCrackYT) | — |
 | [Yearning for Adventure 3D scene](https://x.com/xikhar/status/2126400569577525646) | Gemini 4 | — | [@xikhar](https://x.com/xikhar) | — |
@@ -144,6 +146,7 @@
 | [Stormy lighthouse scene model comparison](https://x.com/anxuanng/status/2110819776281079978) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
 | [Space train scene model comparison](https://x.com/EnvolDev/status/2110795590858571945) | Argon | Claude | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Exploding photoreal mechanical chronograph](https://x.com/RezAIT00/status/2124923926522614078) | Gemini 4 | GPT | [@RezAIT00](https://x.com/RezAIT00) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2124923926522614078) |
+| [First-person 3D bike ride scene](https://x.com/SahilPanhotra/status/2131733931049492583) | Carbon | GPT | [@SahilPanhotra](https://x.com/SahilPanhotra) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2131733931049492583) |
 | [Battered scavenged AK-47 model built in Blender](https://x.com/maxt3chno/status/2124290043481338317) | Gemini 4 | — | [@maxt3chno](https://x.com/maxt3chno) | — |
 | [Vehicle build with synthesized engine sound](https://x.com/HarshithLucky3/status/2124205275272097970) | Gemini 4 | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
 | [Same-prompt one-shot model comparison](https://x.com/Haleeeemahh/status/2113243268569870459) | Argon / Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |

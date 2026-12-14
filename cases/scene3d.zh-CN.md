@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 159 个作品，其中 45 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 162 个作品，其中 48 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -78,6 +78,7 @@
 | [像素巫师的世界](https://x.com/thtbee_/status/2123279727935033355) | Gemini 4 | Claude | [@thtbee_](https://x.com/thtbee_) | — |
 | [潮水修道院光线追踪体素短片](https://x.com/IamEmily2050/status/2124497953016656155) | Gemini 4 | — | [@IamEmily2050](https://x.com/IamEmily2050) | — |
 | [Opus 5.5对比Gemini 4 Argon灯光效果](https://x.com/anxuanng/status/2110357629159854196) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
+| [火箭发射场景](https://x.com/Bhavani_00007/status/2131791562455785732) | Gemini 4 | Claude, GPT | [@Bhavani_00007](https://x.com/Bhavani_00007) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2131791562455785732) |
 | [灯光效果对比：Gemini 4 Argon对比Claude Haiku 5.5](https://x.com/Da7_Tech/status/2110073840424358377) | Argon | Claude | [@Da7_Tech](https://x.com/Da7_Tech) | — |
 | [体素宝塔：Gemini 4 Argon 与 Opus 5.5 对比](https://x.com/LuminaBench/status/2106156060163620924) | Argon | Claude | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [黄昏电车与广阔背景 3D 场景建模](https://x.com/AiNamanari33743/status/2128232741754097700) | Gemini 4 | — | [@AiNamanari33743](https://x.com/AiNamanari33743) | — |
@@ -98,6 +99,7 @@
 | [Blender 构建的氛围感三维场景](https://x.com/KanaWorks_AI/status/2123950255389749729) | Gemini 4 | — | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
 | [四模型鹈鹕一次性任务对比](https://x.com/VulKan42069/status/2111793164474634612) | Argon | Claude, GPT, DeepSeek | [@VulKan42069](https://x.com/VulKan42069) | — |
 | [逼真的 3D 枪械模型](https://x.com/thebuggeddev/status/2126275772466000281) | Gemini 4 | Claude | [@thebuggeddev](https://x.com/thebuggeddev) | — |
+| [意式浓缩咖啡萃取场景](https://x.com/manxlab/status/2131690517624971515) | Gemini 4 | GPT | [@manxlab](https://x.com/manxlab) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2131690517624971515) |
 | [Three.js 3D 场景渲染测试](https://x.com/thtbee_/status/2129254909304504651) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [特斯拉跑车驾驶效果对比](https://x.com/RafaCrackYT/status/2112247645955895455) | Argon | Claude, DeepSeek, MiniMax | [@RafaCrackYT](https://x.com/RafaCrackYT) | — |
 | [《渴望冒险》3D 场景](https://x.com/xikhar/status/2126400569577525646) | Gemini 4 | — | [@xikhar](https://x.com/xikhar) | — |
@@ -144,6 +146,7 @@
 | [暴风雨灯塔场景模型对比](https://x.com/anxuanng/status/2110819776281079978) | Argon | Claude | [@anxuanng](https://x.com/anxuanng) | — |
 | [太空列车场景模型对比](https://x.com/EnvolDev/status/2110795590858571945) | Argon | Claude | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [可拆解爆炸的写实机械计时腕表](https://x.com/RezAIT00/status/2124923926522614078) | Gemini 4 | GPT | [@RezAIT00](https://x.com/RezAIT00) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2124923926522614078) |
+| [第一人称 3D 骑行场景](https://x.com/SahilPanhotra/status/2131733931049492583) | Carbon | GPT | [@SahilPanhotra](https://x.com/SahilPanhotra) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2131733931049492583) |
 | [在 Blender 中构建的破旧拼装 AK-47 模型](https://x.com/maxt3chno/status/2124290043481338317) | Gemini 4 | — | [@maxt3chno](https://x.com/maxt3chno) | — |
 | [带合成引擎声的载具作品](https://x.com/HarshithLucky3/status/2124205275272097970) | Gemini 4 | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
 | [同一提示词一次生成对比](https://x.com/Haleeeemahh/status/2113243268569870459) | Argon / Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |

@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-13T01:24:28.099Z",
- "updated_at": "2026-12-13T01:29:13.833Z",
+ "stats_checked_at": "2026-12-14T01:27:33.058Z",
+ "updated_at": "2026-12-14T01:32:52.784Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -3471,6 +3471,55 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131875217228304780",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "交互式 NBA 球员追踪与标注应用",
+    "en": "Interactive NBA player tracking and annotation app"
+   },
+   "creator": {
+    "handle": "jeffgrimes9",
+    "name": "Jeff Grimes"
+   },
+   "original_post_url": "https://x.com/jeffgrimes9/status/2131875217228304780",
+   "posted_at": "2026-12-12T22:13:54.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1440,
+     "height": 1080,
+     "duration_seconds": 51,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131875021908066304/img/PLqvZzBp_S9ey4Uu.jpg"
+    }
+   ],
+   "views": 70479,
+   "likes": 201,
+   "bookmarks": 208,
+   "views_checked_at": "2026-12-14T01:27:33.058Z",
+   "tools_reported": [
+    "Perplexity",
+    "Claude Opus 5.5",
+    "YOLOX",
+    "RTMPose"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/jeffgrimes9/status/2131875217228304780",
+    "length": 83,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2131875217228304780"
+   },
    "resources": []
   },
   {
@@ -8124,6 +8173,56 @@
    "resources": []
   },
   {
+   "id": "2131791562455785732",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt"
+   ],
+   "title": {
+    "zh": "火箭发射场景",
+    "en": "Rocket launch scene"
+   },
+   "creator": {
+    "handle": "Bhavani_00007",
+    "name": "Bhavy☄️"
+   },
+   "original_post_url": "https://x.com/Bhavani_00007/status/2131791562455785732",
+   "posted_at": "2026-12-12T16:41:29.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1200,
+     "height": 1600,
+     "duration_seconds": 25,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131791408352923648/img/fzZC2jg9BXfPbPkS.jpg"
+    }
+   ],
+   "views": 31181,
+   "likes": 306,
+   "bookmarks": 70,
+   "views_checked_at": "2026-12-14T01:27:33.058Z",
+   "tools_reported": [
+    "GPT-6.3 Astra",
+    "GPT-6.2 Astra",
+    "Claude Opus 5.5",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/Bhavani_00007/status/2131794947154264065",
+    "length": 7992,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2131791562455785732"
+   },
+   "resources": []
+  },
+  {
    "id": "2126204647845335270",
    "category": "motion",
    "versions": [
@@ -10371,6 +10470,58 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2131690517624971515",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "gpt"
+   ],
+   "title": {
+    "zh": "意式浓缩咖啡萃取场景",
+    "en": "Espresso pour scene"
+   },
+   "creator": {
+    "handle": "manxlab",
+    "name": "Chris"
+   },
+   "original_post_url": "https://x.com/manxlab/status/2131690517624971515",
+   "posted_at": "2026-12-12T09:59:58.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1080,
+     "height": 1350,
+     "duration_seconds": 33,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131689927779790848/img/Ctr4sTnnH9Ef_Rbr.jpg"
+    }
+   ],
+   "views": 23562,
+   "likes": 151,
+   "bookmarks": 32,
+   "views_checked_at": "2026-12-14T01:27:33.058Z",
+   "tools_reported": [
+    "GPT-6.3 Astra",
+    "Three.js",
+    "Claude Opus",
+    "GPT-6.2 Astra",
+    "Amazon Ergo 1.0",
+    "MiniMax M4",
+    "Fable"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "full",
+    "source": "author_reply",
+    "source_url": "https://x.com/manxlab/status/2131903157236089145",
+    "length": 6372,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2131690517624971515"
+   },
    "resources": []
   },
   {
@@ -13428,6 +13579,53 @@
    "resources": []
   },
   {
+   "id": "2131626560931410431",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "gpt"
+   ],
+   "title": {
+    "zh": "从零训练学习玩贪吃蛇的神经网络",
+    "en": "Neural network learning to play Snake"
+   },
+   "creator": {
+    "handle": "bebuu_ai",
+    "name": "bebu"
+   },
+   "original_post_url": "https://x.com/bebuu_ai/status/2131626560931410431",
+   "posted_at": "2026-12-12T05:45:50.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1918,
+     "height": 820,
+     "duration_seconds": 61,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131622922985095168/img/cim-mODOfhroxDtO.jpg"
+    }
+   ],
+   "views": 16260,
+   "likes": 295,
+   "bookmarks": 100,
+   "views_checked_at": "2026-12-14T01:27:33.058Z",
+   "tools_reported": [
+    "Astra 6.3",
+    "PyTorch"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/bebuu_ai/status/2131626560931410431",
+    "length": 87,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2131626560931410431"
+   },
+   "resources": []
+  },
+  {
    "id": "2121221667619852660",
    "category": "scene3d",
    "versions": [
@@ -16104,6 +16302,52 @@
     "source_url": "https://x.com/samsheffer/status/2125646411341627765",
     "length": 175,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2125639642330357994"
+   },
+   "resources": []
+  },
+  {
+   "id": "2131733931049492583",
+   "category": "scene3d",
+   "versions": [
+    "carbon"
+   ],
+   "compared_with": [
+    "gpt"
+   ],
+   "title": {
+    "zh": "第一人称 3D 骑行场景",
+    "en": "First-person 3D bike ride scene"
+   },
+   "creator": {
+    "handle": "SahilPanhotra",
+    "name": "Sahil Panhotra | Indie Builder"
+   },
+   "original_post_url": "https://x.com/SahilPanhotra/status/2131733931049492583",
+   "posted_at": "2026-12-12T12:52:29.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 2160,
+     "duration_seconds": 46,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131733086165762048/img/_zyf3gNWSSsBKH2c.jpg"
+    }
+   ],
+   "views": 9569,
+   "likes": 158,
+   "bookmarks": 51,
+   "views_checked_at": "2026-12-14T01:27:33.058Z",
+   "tools_reported": [
+    "GPT-6.3 Astra"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/SahilPanhotra/status/2131733931049492583",
+    "length": 43,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2131733931049492583"
    },
    "resources": []
   },
