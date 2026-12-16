@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 67 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 69 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -69,5 +69,7 @@
 | [计算机原理交互式教学页面](https://x.com/techartist_/status/2130648626687066217) | Gemini 4 | — | [@techartist_](https://x.com/techartist_) | — |
 | [交互式源码与动态状态机可视化页面](https://x.com/antiAIvo/status/2124028084022353961) | Gemini 4 | — | [@antiAIvo](https://x.com/antiAIvo) | — |
 | [不同模型版本的前端页面](https://x.com/Lentils80/status/2121868841345237315) | Argon / Carbon / Krypton | — | [@Lentils80](https://x.com/Lentils80) | — |
+| [网页生成效果对比](https://x.com/intheworldofai/status/2132615049311031534) | Gemini 4 | DeepSeek | [@intheworldofai](https://x.com/intheworldofai) | — |
+| [交互式漫画阅读体验](https://x.com/thebuggeddev/status/2132423810225979731) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [164 年间 17547 份菜单探索应用](https://x.com/alexanderchen/status/2126100769808257294) | Gemini 4 | — | [@alexanderchen](https://x.com/alexanderchen) | — |
 | [根据参考帖复刻的交互动效](https://x.com/tomo_ok07/status/2130960475580227625) | Carbon | Claude | [@tomo_ok07](https://x.com/tomo_ok07) | — |

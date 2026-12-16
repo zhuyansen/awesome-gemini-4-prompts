@@ -1,6 +1,6 @@
 # 3D scenes
 
-162 works, 48 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+164 works, 48 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -94,6 +94,7 @@
 | [Side-by-side model output comparison](https://x.com/Da7_Tech/status/2123712489443713478) | Gemini 4 | Claude, GPT | [@Da7_Tech](https://x.com/Da7_Tech) | — |
 | [Gothic cathedral 3D walkthrough](https://x.com/teddyaisi/status/2123993556419264532) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123993556419264532) |
 | [Norse war-king throne built in Blender](https://x.com/maxt3chno/status/2124625485590327733) | Gemini 4 | Claude | [@maxt3chno](https://x.com/maxt3chno) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2124625485590327733) |
+| [3D coastal scene with boat and trees](https://x.com/nana_ai_diary/status/2132101796365742520) | Gemini 4 | GPT | [@nana_ai_diary](https://x.com/nana_ai_diary) | — |
 | [Iterative Three.js 3D visual scene](https://x.com/thtbee_/status/2125628756694106485) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [Rainy night canal in Venice](https://x.com/mizugame_22/status/2126657872981549292) | Carbon | — | [@mizugame_22](https://x.com/mizugame_22) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126657872981549292) |
 | [Atmospheric 3D scene built in Blender](https://x.com/KanaWorks_AI/status/2123950255389749729) | Gemini 4 | — | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
@@ -118,8 +119,8 @@
 | [3D seaplane scene](https://x.com/LuminaBench/status/2129988435653902632) | Krypton | — | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [Lighthouse scene built by four models](https://x.com/EnvolDev/status/2112995029337936362) | Argon | Claude, GPT, DeepSeek, MiniMax | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Low-poly 3D Blue Archive Chokmah scene](https://x.com/_ryu15_/status/2125453436590432292) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
-| [Eiffel Tower Three.js comparison](https://x.com/Bhavani_00007/status/2110417051680694613) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110417051680694613) |
 | [Formula car concept model comparison](https://x.com/higgsfield_ai/status/2110415126964896155) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110415126964896155) |
+| [Eiffel Tower Three.js comparison](https://x.com/Bhavani_00007/status/2110417051680694613) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110417051680694613) |
 | [Three.js 3D model of a Lamborghini Veneno](https://x.com/Leviwoyun/status/2124421508563149279) | Hydrogen / Krypton | — | [@Leviwoyun](https://x.com/Leviwoyun) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124421508563149279) |
 | [Interactive mountain temple](https://x.com/SidraMiconi/status/2121803407489200235) | Carbon / Hydrogen | — | [@SidraMiconi](https://x.com/SidraMiconi) | — |
 | [3D ship build comparison with same prompt](https://x.com/marcthecreatorr/status/2121221667619852660) | Hydrogen | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
@@ -161,6 +162,7 @@
 | [Temple hidden in a forest](https://x.com/pankajkumar_dev/status/2130554951722307820) | Krypton | — | [@pankajkumar_dev](https://x.com/pankajkumar_dev) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2130554951722307820) |
 | [Pelican carrying a miniature world](https://x.com/chetaslua/status/2122357141889777713) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Voxel floating kingdom comparison](https://x.com/marcthecreatorr/status/2120479775764459951) | Carbon | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
+| [Procedural 3D cyberpunk driving simulation](https://x.com/intheworldofai/status/2132623668106674286) | Gemini 4 | DeepSeek | [@intheworldofai](https://x.com/intheworldofai) | — |
 | [3D scene built in Blender via MCP](https://x.com/HarshithLucky3/status/2122297342350995697) | Carbon | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
 | [Interactive 3D historical sailing ship](https://x.com/abhinavflac/status/2127409136543703086) | Carbon | — | [@abhinavflac](https://x.com/abhinavflac) | — |
 | [Eiffel Tower in Three.js](https://x.com/Bhavani_00007/status/2124203254011854973) | Gemini 4 | Claude, GPT | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124203254011854973) |

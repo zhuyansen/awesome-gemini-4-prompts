@@ -1,6 +1,6 @@
 # Animation
 
-72 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+73 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -76,3 +76,4 @@
 | [Code-generated animated ASCII art](https://x.com/chetaslua/status/2124157978425294867) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Bicycle glissando in a custom MIDI editor](https://x.com/alexanderchen/status/2122337187970879968) | Carbon | — | [@alexanderchen](https://x.com/alexanderchen) | — |
 | [Week-in-review meme animation on Nvidia CEO news](https://x.com/chetaslua/status/2124922352698073593) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
+| [Code-generated VFX showcase](https://x.com/nuvolore/status/2132352987737817166) | Gemini 4 | GPT | [@nuvolore](https://x.com/nuvolore) | — |

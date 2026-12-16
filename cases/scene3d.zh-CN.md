@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 162 个作品，其中 48 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 164 个作品，其中 48 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -94,6 +94,7 @@
 | [多模型并排输出效果对比](https://x.com/Da7_Tech/status/2123712489443713478) | Gemini 4 | Claude, GPT | [@Da7_Tech](https://x.com/Da7_Tech) | — |
 | [哥特式大教堂 3D 漫步场景](https://x.com/teddyaisi/status/2123993556419264532) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2123993556419264532) |
 | [Blender 北欧战王王座模型](https://x.com/maxt3chno/status/2124625485590327733) | Gemini 4 | Claude | [@maxt3chno](https://x.com/maxt3chno) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2124625485590327733) |
+| [带有船只和树木的 3D 海景](https://x.com/nana_ai_diary/status/2132101796365742520) | Gemini 4 | GPT | [@nana_ai_diary](https://x.com/nana_ai_diary) | — |
 | [迭代生成的 Three.js 三维场景](https://x.com/thtbee_/status/2125628756694106485) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [雨夜威尼斯运河三维场景](https://x.com/mizugame_22/status/2126657872981549292) | Carbon | — | [@mizugame_22](https://x.com/mizugame_22) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2126657872981549292) |
 | [Blender 构建的氛围感三维场景](https://x.com/KanaWorks_AI/status/2123950255389749729) | Gemini 4 | — | [@KanaWorks_AI](https://x.com/KanaWorks_AI) | — |
@@ -118,8 +119,8 @@
 | [3D 水上飞机场景](https://x.com/LuminaBench/status/2129988435653902632) | Krypton | — | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [四个模型生成灯塔场景对比](https://x.com/EnvolDev/status/2112995029337936362) | Argon | Claude, GPT, DeepSeek, MiniMax | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [低多边形 3D 蔚蓝档案霍克玛场景](https://x.com/_ryu15_/status/2125453436590432292) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
-| [埃菲尔铁塔Three.js对比](https://x.com/Bhavani_00007/status/2110417051680694613) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110417051680694613) |
 | [方程式赛车概念模型对比](https://x.com/higgsfield_ai/status/2110415126964896155) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110415126964896155) |
+| [埃菲尔铁塔Three.js对比](https://x.com/Bhavani_00007/status/2110417051680694613) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110417051680694613) |
 | [Three.js 构建的兰博基尼毒药三维模型](https://x.com/Leviwoyun/status/2124421508563149279) | Hydrogen / Krypton | — | [@Leviwoyun](https://x.com/Leviwoyun) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124421508563149279) |
 | [可互动的雪山寺庙](https://x.com/SidraMiconi/status/2121803407489200235) | Carbon / Hydrogen | — | [@SidraMiconi](https://x.com/SidraMiconi) | — |
 | [同一提示词的3D飞船建模对比](https://x.com/marcthecreatorr/status/2121221667619852660) | Hydrogen | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
@@ -161,6 +162,7 @@
 | [隐藏在森林中的神庙](https://x.com/pankajkumar_dev/status/2130554951722307820) | Krypton | — | [@pankajkumar_dev](https://x.com/pankajkumar_dev) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2130554951722307820) |
 | [背负微型世界的鹈鹕](https://x.com/chetaslua/status/2122357141889777713) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [体素浮空王国效果对比](https://x.com/marcthecreatorr/status/2120479775764459951) | Carbon | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
+| [程序化 3D 赛博朋克驾驶模拟](https://x.com/intheworldofai/status/2132623668106674286) | Gemini 4 | DeepSeek | [@intheworldofai](https://x.com/intheworldofai) | — |
 | [通过 MCP 在 Blender 中搭建的三维场景](https://x.com/HarshithLucky3/status/2122297342350995697) | Carbon | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
 | [交互式 3D 历史帆船](https://x.com/abhinavflac/status/2127409136543703086) | Carbon | — | [@abhinavflac](https://x.com/abhinavflac) | — |
 | [Three.js 埃菲尔铁塔](https://x.com/Bhavani_00007/status/2124203254011854973) | Gemini 4 | Claude, GPT | [@Bhavani_00007](https://x.com/Bhavani_00007) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124203254011854973) |

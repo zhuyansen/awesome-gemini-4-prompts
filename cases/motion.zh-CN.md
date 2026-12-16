@@ -1,6 +1,6 @@
 # 动画短片
 
-共 72 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 73 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -76,3 +76,4 @@
 | [纯代码生成的动态 ASCII 艺术](https://x.com/chetaslua/status/2124157978425294867) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [自定义 MIDI 编辑器中的自行车滑奏](https://x.com/alexanderchen/status/2122337187970879968) | Carbon | — | [@alexanderchen](https://x.com/alexanderchen) | — |
 | [英伟达 CEO 新闻一周回顾梗动画](https://x.com/chetaslua/status/2124922352698073593) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
+| [代码生成的视觉特效展示](https://x.com/nuvolore/status/2132352987737817166) | Gemini 4 | GPT | [@nuvolore](https://x.com/nuvolore) | — |
