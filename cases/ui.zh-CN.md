@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 69 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 70 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -65,6 +65,7 @@
 | [多模型编程效果同屏对比](https://x.com/DavidOndrej1/status/2124147232635035902) | Gemini 4 | Claude, GPT | [@DavidOndrej1](https://x.com/DavidOndrej1) | — |
 | [可切换蓝图模式的交互式等距 SVG 网站](https://x.com/husky__create/status/2131222768364761445) | Gemini 4 | — | [@husky__create](https://x.com/husky__create) | — |
 | [基于图像 API 的迷你 Photoshop 应用](https://x.com/ai_for_success/status/2131209532923936862) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
+| [新检查点与当前版本的生成效果对比](https://x.com/AI_Screening/status/2132877570492555424) | Krypton | — | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [结合开源库生成的流畅用户界面](https://x.com/zodchiii/status/2129286713595850935) | Gemini 4 | — | [@zodchiii](https://x.com/zodchiii) | — |
 | [计算机原理交互式教学页面](https://x.com/techartist_/status/2130648626687066217) | Gemini 4 | — | [@techartist_](https://x.com/techartist_) | — |
 | [交互式源码与动态状态机可视化页面](https://x.com/antiAIvo/status/2124028084022353961) | Gemini 4 | — | [@antiAIvo](https://x.com/antiAIvo) | — |

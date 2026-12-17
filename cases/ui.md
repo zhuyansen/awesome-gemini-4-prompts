@@ -1,6 +1,6 @@
 # Websites & UI
 
-69 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+70 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -65,6 +65,7 @@
 | [Side-by-side model coding comparison](https://x.com/DavidOndrej1/status/2124147232635035902) | Gemini 4 | Claude, GPT | [@DavidOndrej1](https://x.com/DavidOndrej1) | — |
 | [Interactive isometric SVG site with blueprint mode](https://x.com/husky__create/status/2131222768364761445) | Gemini 4 | — | [@husky__create](https://x.com/husky__create) | — |
 | [Mini Photoshop app powered by image API](https://x.com/ai_for_success/status/2131209532923936862) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
+| [Checkpoint output compared with current version](https://x.com/AI_Screening/status/2132877570492555424) | Krypton | — | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [Smooth UI built with open-source libraries](https://x.com/zodchiii/status/2129286713595850935) | Gemini 4 | — | [@zodchiii](https://x.com/zodchiii) | — |
 | [Interactive lesson on how computers work](https://x.com/techartist_/status/2130648626687066217) | Gemini 4 | — | [@techartist_](https://x.com/techartist_) | — |
 | [Interactive HTML code and state machine viewer](https://x.com/antiAIvo/status/2124028084022353961) | Gemini 4 | — | [@antiAIvo](https://x.com/antiAIvo) | — |

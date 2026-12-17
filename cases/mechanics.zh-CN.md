@@ -1,6 +1,6 @@
 # 机械原理
 
-共 25 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 26 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -28,4 +28,5 @@
 | [四模型对比：石制手压泵抽水](https://x.com/kinderlayer/status/2115039207856988553) | Argon | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [交互式 3D 机器人工程实验室](https://x.com/gippp69/status/2129632720112308686) | Gemini 4 | — | [@gippp69](https://x.com/gippp69) | — |
 | [交互式 3D 分层 ESP32 机器人学习指南](https://x.com/0xKapri/status/2131438734583201864) | Gemini 4 | — | [@0xKapri](https://x.com/0xKapri) | — |
+| [浏览器端 3D Arduino Uno 拆解实验](https://x.com/0xKapri/status/2132977644698251526) | Gemini 4 | — | [@0xKapri](https://x.com/0xKapri) | — |
 | [可透视拆解的咖啡赛车三维模型](https://x.com/dromexa/status/2115802517942497491) | Carbon | Claude | [@dromexa](https://x.com/dromexa) | — |

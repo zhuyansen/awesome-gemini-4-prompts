@@ -1,6 +1,6 @@
 # Machines & cutaways
 
-25 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+26 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -28,4 +28,5 @@
 | [Four-model test of a stone hand pump pumping water](https://x.com/kinderlayer/status/2115039207856988553) | Argon | Claude, GPT, Grok | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [Interactive 3D robotics engineering lab](https://x.com/gippp69/status/2129632720112308686) | Gemini 4 | — | [@gippp69](https://x.com/gippp69) | — |
 | [Interactive 3D exploded ESP32 robotics guide](https://x.com/0xKapri/status/2131438734583201864) | Gemini 4 | — | [@0xKapri](https://x.com/0xKapri) | — |
+| [Interactive 3D Arduino Uno disassembly lab](https://x.com/0xKapri/status/2132977644698251526) | Gemini 4 | — | [@0xKapri](https://x.com/0xKapri) | — |
 | [X-ray and exploded café racer 3D model](https://x.com/dromexa/status/2115802517942497491) | Carbon | Claude | [@dromexa](https://x.com/dromexa) | — |
