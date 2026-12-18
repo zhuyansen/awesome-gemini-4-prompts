@@ -1,6 +1,6 @@
 # 3D scenes
 
-164 works, 48 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+166 works, 49 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -109,6 +109,7 @@
 | [Wolf in a snowy aurora forest](https://x.com/0xRhinoX/status/2122387800762810870) | Krypton | Claude, DeepSeek | [@0xRhinoX](https://x.com/0xRhinoX) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2122387800762810870) |
 | [Dawn walk through Kyoto Torii path and bamboo grove](https://x.com/teddyaisi/status/2123627618146959641) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2123627618146959641) |
 | [221B Baker Street papercraft 3D scene](https://x.com/xikhar/status/2128263478398095670) | Gemini 4 | — | [@xikhar](https://x.com/xikhar) | — |
+| [3D character model refinement from concept art](https://x.com/huang18825/status/2133027607193264194) | Gemini 4 | GPT | [@huang18825](https://x.com/huang18825) | — |
 | [3D film camera collection](https://x.com/trondw/status/2126375249201783194) | Gemini 4 | — | [@trondw](https://x.com/trondw) | — |
 | [3D fighter jet model comparison](https://x.com/higgsfield_ai/status/2110416198085345694) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Plague doctor 3D model in Blender](https://x.com/Marlenuii/status/2127096953678840159) | Gemini 4 | Claude | [@Marlenuii](https://x.com/Marlenuii) | — |
@@ -118,6 +119,7 @@
 | [Single-HTML Three.js 3D showcase](https://x.com/lucian__03/status/2124130234454938102) | Gemini 4 | — | [@lucian__03](https://x.com/lucian__03) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124130234454938102) |
 | [3D seaplane scene](https://x.com/LuminaBench/status/2129988435653902632) | Krypton | — | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [Lighthouse scene built by four models](https://x.com/EnvolDev/status/2112995029337936362) | Argon | Claude, GPT, DeepSeek, MiniMax | [@EnvolDev](https://x.com/EnvolDev) | — |
+| [3D character face recreation from a selfie](https://x.com/andreysuperior/status/2133233107809485207) | Gemini 4 | Claude, GPT | [@andreysuperior](https://x.com/andreysuperior) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2133233107809485207) |
 | [Low-poly 3D Blue Archive Chokmah scene](https://x.com/_ryu15_/status/2125453436590432292) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
 | [Formula car concept model comparison](https://x.com/higgsfield_ai/status/2110415126964896155) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110415126964896155) |
 | [Eiffel Tower Three.js comparison](https://x.com/Bhavani_00007/status/2110417051680694613) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110417051680694613) |

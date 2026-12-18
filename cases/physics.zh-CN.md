@@ -1,6 +1,6 @@
 # 物理与材质
 
-共 27 个作品，其中 11 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 28 个作品，其中 12 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -31,3 +31,4 @@
 | [实时 WebGL 流体动力学交互演示](https://x.com/samsheffer/status/2125639642330357994) | Gemini 4 | — | [@samsheffer](https://x.com/samsheffer) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2125639642330357994) |
 | [毛绒西瓜动画效果对比](https://x.com/vib3coded/status/2111428909203866089) | Argon | Claude | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2111428909203866089) |
 | [水晶蝴蝶玻璃材质模型对比](https://x.com/TypingMindApp/status/2110729405400031495) | Argon | Claude, GPT, Meta Muse | [@TypingMindApp](https://x.com/TypingMindApp) | — |
+| [交互式黑洞模拟](https://x.com/intheworldofai/status/2132692058850652521) | Gemini 4 | DeepSeek | [@intheworldofai](https://x.com/intheworldofai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2132692058850652521) |

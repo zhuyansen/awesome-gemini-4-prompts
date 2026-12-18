@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-17T01:20:44.484Z",
- "updated_at": "2026-12-17T01:25:14.151Z",
+ "stats_checked_at": "2026-12-18T01:21:37.697Z",
+ "updated_at": "2026-12-18T01:51:35.335Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -11541,6 +11541,61 @@
    "resources": []
   },
   {
+   "id": "2133027607193264194",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "gpt"
+   ],
+   "title": {
+    "zh": "基于原画与三视图的 3D 角色模型精修",
+    "en": "3D character model refinement from concept art"
+   },
+   "creator": {
+    "handle": "huang18825",
+    "name": "渣渣渣渣渣"
+   },
+   "original_post_url": "https://x.com/huang18825/status/2133027607193264194",
+   "posted_at": "2026-12-16T02:33:05.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 10,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133025237709303808/img/BidBDFZQaNtePvTr.jpg"
+    },
+    {
+     "type": "photo",
+     "width": 1080,
+     "height": 1920,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZoIyytagAAGmRo?format=jpg&name=small"
+    },
+    {
+     "type": "photo",
+     "width": 1080,
+     "height": 1920,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZoJN1cagAA1sX0?format=jpg&name=small"
+    }
+   ],
+   "views": 20439,
+   "likes": 198,
+   "bookmarks": 256,
+   "views_checked_at": "2026-12-18T01:21:37.697Z",
+   "tools_reported": [
+    "GPT-6.3 Astra",
+    "TripoAI MCP"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2123811456525459754",
    "category": "ui",
    "versions": [
@@ -12566,6 +12621,55 @@
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133233107809485207",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt"
+   ],
+   "title": {
+    "zh": "基于自拍照的 3D 人脸角色重建",
+    "en": "3D character face recreation from a selfie"
+   },
+   "creator": {
+    "handle": "andreysuperior",
+    "name": "Superior"
+   },
+   "original_post_url": "https://x.com/andreysuperior/status/2133233107809485207",
+   "posted_at": "2026-12-16T16:09:41.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1826,
+     "height": 1824,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZrEHMFW4AA0y7S?format=jpg&name=small"
+    }
+   ],
+   "views": 18401,
+   "likes": 217,
+   "bookmarks": 190,
+   "views_checked_at": "2026-12-18T01:21:37.697Z",
+   "tools_reported": [
+    "Blender",
+    "GPT-6.3 Astra",
+    "Claude Fable 5.2"
+   ],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/andreysuperior/status/2133233107809485207",
+    "length": 181,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2133233107809485207"
+   },
    "resources": []
   },
   {
@@ -17831,6 +17935,52 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2132692058850652521",
+   "category": "physics",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "deepseek"
+   ],
+   "title": {
+    "zh": "交互式黑洞模拟",
+    "en": "Interactive black hole simulation"
+   },
+   "creator": {
+    "handle": "intheworldofai",
+    "name": "WorldofAI"
+   },
+   "original_post_url": "https://x.com/intheworldofai/status/2132692058850652521",
+   "posted_at": "2026-12-15T04:19:44.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 0,
+     "height": 0,
+     "duration_seconds": 0,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132691774422372352/img/FIYJTGuPBHYqMELo.jpg"
+    }
+   ],
+   "views": 6763,
+   "likes": 154,
+   "bookmarks": 12,
+   "views_checked_at": "2026-12-17T01:20:44.484Z",
+   "tools_reported": [
+    "DeepSeek V4.1 Flash"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/intheworldofai/status/2132692058850652521",
+    "length": 57,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2132692058850652521"
+   },
    "resources": []
   },
   {

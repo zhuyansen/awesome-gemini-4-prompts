@@ -1,6 +1,6 @@
 # Physics & materials
 
-27 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+28 works, 12 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -31,3 +31,4 @@
 | [Real-time WebGL fluid dynamics playground](https://x.com/samsheffer/status/2125639642330357994) | Gemini 4 | — | [@samsheffer](https://x.com/samsheffer) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2125639642330357994) |
 | [Plush watermelon animation comparison](https://x.com/vib3coded/status/2111428909203866089) | Argon | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2111428909203866089) |
 | [Crystal butterfly glass material model comparison](https://x.com/TypingMindApp/status/2110729405400031495) | Argon | Claude, GPT, Meta Muse | [@TypingMindApp](https://x.com/TypingMindApp) | — |
+| [Interactive black hole simulation](https://x.com/intheworldofai/status/2132692058850652521) | Gemini 4 | DeepSeek | [@intheworldofai](https://x.com/intheworldofai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2132692058850652521) |

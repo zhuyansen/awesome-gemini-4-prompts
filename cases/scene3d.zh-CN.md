@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 164 个作品，其中 48 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 166 个作品，其中 49 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -109,6 +109,7 @@
 | [极光雪林中的狼](https://x.com/0xRhinoX/status/2122387800762810870) | Krypton | Claude, DeepSeek | [@0xRhinoX](https://x.com/0xRhinoX) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2122387800762810870) |
 | [雨后清晨京都千本鸟居与竹林漫步](https://x.com/teddyaisi/status/2123627618146959641) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2123627618146959641) |
 | [贝克街 221B 号纸艺风格 3D 场景](https://x.com/xikhar/status/2128263478398095670) | Gemini 4 | — | [@xikhar](https://x.com/xikhar) | — |
+| [基于原画与三视图的 3D 角色模型精修](https://x.com/huang18825/status/2133027607193264194) | Gemini 4 | GPT | [@huang18825](https://x.com/huang18825) | — |
 | [3D 胶片相机收藏建模](https://x.com/trondw/status/2126375249201783194) | Gemini 4 | — | [@trondw](https://x.com/trondw) | — |
 | [战斗机3D建模对比](https://x.com/higgsfield_ai/status/2110416198085345694) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Blender 瘟疫医生 3D 建模对比](https://x.com/Marlenuii/status/2127096953678840159) | Gemini 4 | Claude | [@Marlenuii](https://x.com/Marlenuii) | — |
@@ -118,6 +119,7 @@
 | [纯代码 Three.js 三维展示](https://x.com/lucian__03/status/2124130234454938102) | Gemini 4 | — | [@lucian__03](https://x.com/lucian__03) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124130234454938102) |
 | [3D 水上飞机场景](https://x.com/LuminaBench/status/2129988435653902632) | Krypton | — | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [四个模型生成灯塔场景对比](https://x.com/EnvolDev/status/2112995029337936362) | Argon | Claude, GPT, DeepSeek, MiniMax | [@EnvolDev](https://x.com/EnvolDev) | — |
+| [基于自拍照的 3D 人脸角色重建](https://x.com/andreysuperior/status/2133233107809485207) | Gemini 4 | Claude, GPT | [@andreysuperior](https://x.com/andreysuperior) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2133233107809485207) |
 | [低多边形 3D 蔚蓝档案霍克玛场景](https://x.com/_ryu15_/status/2125453436590432292) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
 | [方程式赛车概念模型对比](https://x.com/higgsfield_ai/status/2110415126964896155) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110415126964896155) |
 | [埃菲尔铁塔Three.js对比](https://x.com/Bhavani_00007/status/2110417051680694613) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110417051680694613) |
