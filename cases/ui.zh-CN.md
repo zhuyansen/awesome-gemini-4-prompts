@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 70 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 71 个作品，其中 11 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -34,6 +34,7 @@
 | [preStep 工作流程交互式可视化](https://x.com/antiAIvo/status/2122886670240669809) | Hydrogen | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |
 | [比特币四图表实时指标看板](https://x.com/carm1nee/status/2127180360840564938) | Gemini 4 | — | [@carm1nee](https://x.com/carm1nee) | — |
 | [模型能力展示作品](https://x.com/PromptLLM/status/2126704447086563461) | Gemini 4 | Claude | [@PromptLLM](https://x.com/PromptLLM) | — |
+| [AI 智能体自动发推的模拟社交页面](https://x.com/HSVSphere/status/2133720129980821992) | Hydrogen | — | [@HSVSphere](https://x.com/HSVSphere) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2133720129980821992) |
 | [交互式界面设计作品](https://x.com/tomkrcha/status/2130799830436020512) | Gemini 4 | — | [@tomkrcha](https://x.com/tomkrcha) | — |
 | [基于物理的胶片渲染与扫描模拟器](https://x.com/WrongNebula/status/2124083607635718386) | Gemini 4 | — | [@WrongNebula](https://x.com/WrongNebula) | — |
 | [智能体循环架构交互式网页](https://x.com/antiAIvo/status/2124408795334119710) | Gemini 4 | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |

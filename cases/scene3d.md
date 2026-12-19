@@ -1,6 +1,6 @@
 # 3D scenes
 
-166 works, 49 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+168 works, 49 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@
 | [3D scene generation test](https://x.com/SPAC89/status/2124760560445030409) | Gemini 4 | Claude | [@SPAC89](https://x.com/SPAC89) | — |
 | [Side-by-side coding prompt output comparison](https://x.com/TimJayas/status/2129114951222731127) | Krypton | GPT | [@TimJayas](https://x.com/TimJayas) | — |
 | [3D grocery scene comparison](https://x.com/Avenoxai/status/2110249491140071834) | Argon | Claude | [@Avenoxai](https://x.com/Avenoxai) | — |
+| [High-dimensional fractal visualization](https://x.com/Yusui07579536/status/2133476405463666993) | Carbon | — | [@Yusui07579536](https://x.com/Yusui07579536) | — |
 | [Robotic eye 3D animation comparison](https://x.com/noclipepe/status/2115728069398757827) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
 | [A pixel wizard's world](https://x.com/thtbee_/status/2123279727935033355) | Gemini 4 | Claude | [@thtbee_](https://x.com/thtbee_) | — |
 | [Tidewater Abbey ray-traced voxel film](https://x.com/IamEmily2050/status/2124497953016656155) | Gemini 4 | — | [@IamEmily2050](https://x.com/IamEmily2050) | — |
@@ -123,6 +124,7 @@
 | [Low-poly 3D Blue Archive Chokmah scene](https://x.com/_ryu15_/status/2125453436590432292) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
 | [Formula car concept model comparison](https://x.com/higgsfield_ai/status/2110415126964896155) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110415126964896155) |
 | [Eiffel Tower Three.js comparison](https://x.com/Bhavani_00007/status/2110417051680694613) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110417051680694613) |
+| [3D landscape with river, trees, and bicycle](https://x.com/SahilPanhotra/status/2133488567368491128) | Gemini 4 | DeepSeek | [@SahilPanhotra](https://x.com/SahilPanhotra) | — |
 | [Three.js 3D model of a Lamborghini Veneno](https://x.com/Leviwoyun/status/2124421508563149279) | Hydrogen / Krypton | — | [@Leviwoyun](https://x.com/Leviwoyun) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124421508563149279) |
 | [Interactive mountain temple](https://x.com/SidraMiconi/status/2121803407489200235) | Carbon / Hydrogen | — | [@SidraMiconi](https://x.com/SidraMiconi) | — |
 | [3D ship build comparison with same prompt](https://x.com/marcthecreatorr/status/2121221667619852660) | Hydrogen | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |

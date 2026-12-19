@@ -1,6 +1,6 @@
 # Games
 
-43 works, 6 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+44 works, 6 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -8,6 +8,7 @@
 | [Dinosaur Tricycle Rain-Race 3D Game Demo](https://x.com/ZondarkAI/status/2130165779635286437) | Krypton | — | [@ZondarkAI](https://x.com/ZondarkAI) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2130165779635286437) |
 | [Stacked-sprite pseudo-3D pixel game](https://x.com/_ryu15_/status/2123597998097899653) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
 | [Chrome Dino model comparison](https://x.com/noclipepe/status/2115953941808550313) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
+| [Twenty Thousand Leagues 3D browser game](https://x.com/rionaifantasy/status/2133578382357168607) | Gemini 4 | Claude, GPT | [@rionaifantasy](https://x.com/rionaifantasy) | — |
 | [Interactive demos with shooters and 3D worlds](https://x.com/kimmonismus/status/2123168299890704735) | Gemini 4 | — | [@kimmonismus](https://x.com/kimmonismus) | — |
 | [Minecraft nether race model comparison](https://x.com/fawnunwrap/status/2110154463415558279) | Argon | Claude, GPT | [@fawnunwrap](https://x.com/fawnunwrap) | — |
 | [Ancient Greece 3D world game test](https://x.com/higgsfield_ai/status/2110426709422133611) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |

@@ -1,6 +1,6 @@
 # Websites & UI
 
-70 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+71 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -34,6 +34,7 @@
 | [Interactive visualization of a preStep workflow](https://x.com/antiAIvo/status/2122886670240669809) | Hydrogen | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |
 | [Live BTC four-chart indicator dashboard](https://x.com/carm1nee/status/2127180360840564938) | Gemini 4 | — | [@carm1nee](https://x.com/carm1nee) | — |
 | [Capability showcase build](https://x.com/PromptLLM/status/2126704447086563461) | Gemini 4 | Claude | [@PromptLLM](https://x.com/PromptLLM) | — |
+| [Simulated Twitter page populated by AI agent](https://x.com/HSVSphere/status/2133720129980821992) | Hydrogen | — | [@HSVSphere](https://x.com/HSVSphere) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2133720129980821992) |
 | [Interactive UI design showcase](https://x.com/tomkrcha/status/2130799830436020512) | Gemini 4 | — | [@tomkrcha](https://x.com/tomkrcha) | — |
 | [Physically based film rendering and scanning emulator](https://x.com/WrongNebula/status/2124083607635718386) | Gemini 4 | — | [@WrongNebula](https://x.com/WrongNebula) | — |
 | [Agent loop architecture HTML visualization](https://x.com/antiAIvo/status/2124408795334119710) | Gemini 4 | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |

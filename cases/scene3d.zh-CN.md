@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 166 个作品，其中 49 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 168 个作品，其中 49 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -74,6 +74,7 @@
 | [3D 场景生成测试](https://x.com/SPAC89/status/2124760560445030409) | Gemini 4 | Claude | [@SPAC89](https://x.com/SPAC89) | — |
 | [同提示词编程输出对比测试](https://x.com/TimJayas/status/2129114951222731127) | Krypton | GPT | [@TimJayas](https://x.com/TimJayas) | — |
 | [3D果蔬店场景对比](https://x.com/Avenoxai/status/2110249491140071834) | Argon | Claude | [@Avenoxai](https://x.com/Avenoxai) | — |
+| [高维分形可视化](https://x.com/Yusui07579536/status/2133476405463666993) | Carbon | — | [@Yusui07579536](https://x.com/Yusui07579536) | — |
 | [机械眼三维动画对比](https://x.com/noclipepe/status/2115728069398757827) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
 | [像素巫师的世界](https://x.com/thtbee_/status/2123279727935033355) | Gemini 4 | Claude | [@thtbee_](https://x.com/thtbee_) | — |
 | [潮水修道院光线追踪体素短片](https://x.com/IamEmily2050/status/2124497953016656155) | Gemini 4 | — | [@IamEmily2050](https://x.com/IamEmily2050) | — |
@@ -123,6 +124,7 @@
 | [低多边形 3D 蔚蓝档案霍克玛场景](https://x.com/_ryu15_/status/2125453436590432292) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
 | [方程式赛车概念模型对比](https://x.com/higgsfield_ai/status/2110415126964896155) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110415126964896155) |
 | [埃菲尔铁塔Three.js对比](https://x.com/Bhavani_00007/status/2110417051680694613) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2110417051680694613) |
+| [带有河流、树木和自行车的 3D 风景](https://x.com/SahilPanhotra/status/2133488567368491128) | Gemini 4 | DeepSeek | [@SahilPanhotra](https://x.com/SahilPanhotra) | — |
 | [Three.js 构建的兰博基尼毒药三维模型](https://x.com/Leviwoyun/status/2124421508563149279) | Hydrogen / Krypton | — | [@Leviwoyun](https://x.com/Leviwoyun) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124421508563149279) |
 | [可互动的雪山寺庙](https://x.com/SidraMiconi/status/2121803407489200235) | Carbon / Hydrogen | — | [@SidraMiconi](https://x.com/SidraMiconi) | — |
 | [同一提示词的3D飞船建模对比](https://x.com/marcthecreatorr/status/2121221667619852660) | Hydrogen | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |

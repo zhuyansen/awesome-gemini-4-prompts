@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **439** works, each with 5,000+ views on the original post (24,491,413 in total); **247** are same-prompt comparisons against Claude, GPT and others, and **97** include the prompt the creator shared (38 full prompts). Updated daily (last update: 2026-12-18).
+What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **443** works, each with 5,000+ views on the original post (24,677,828 in total); **249** are same-prompt comparisons against Claude, GPT and others, and **98** include the prompt the creator shared (38 full prompts). Updated daily (last update: 2026-12-19).
 
 Browse with playable videos, one-click copy and filters by version and rival model: **[jasonzhu.ai/en/prompts/gemini-4](https://jasonzhu.ai/en/prompts/gemini-4)**
 
@@ -21,14 +21,14 @@ Browse with playable videos, one-click copy and filters by version and rival mod
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (166) · [Physics & materials](#physics--materials) (28) · [Machines & cutaways](#machines--cutaways) (26) · [Games](#games) (43) · [Simulations](#simulations) (14) · [Websites & UI](#websites--ui) (70) · [SVG drawings](#svg-drawings) (19) · [Animation](#animation) (73)
+[3D scenes](#3d-scenes) (168) · [Physics & materials](#physics--materials) (28) · [Machines & cutaways](#machines--cutaways) (26) · [Games](#games) (44) · [Simulations](#simulations) (14) · [Websites & UI](#websites--ui) (71) · [SVG drawings](#svg-drawings) (19) · [Animation](#animation) (73)
 
-- **Versions** (a post naming several counts for each): Gemini 4 229 · Argon 114 · Carbon 65 · Hydrogen 35 · Krypton 19 · Pro 5
-- **Compared with**: Claude 211 · GPT 106 · DeepSeek 19 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
+- **Versions** (a post naming several counts for each): Gemini 4 231 · Argon 114 · Carbon 66 · Hydrogen 36 · Krypton 19 · Pro 5
+- **Compared with**: Claude 212 · GPT 107 · DeepSeek 20 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
 
 ## 3D scenes
 
-166 works · [full list](cases/scene3d.md)
+168 works · [full list](cases/scene3d.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Games
 
-43 works · [full list](cases/game.md)
+44 works · [full list](cases/game.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -103,7 +103,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Websites & UI
 
-70 works · [full list](cases/ui.md)
+71 works · [full list](cases/ui.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -112,9 +112,9 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 | [Retro operating system redesign comparison](https://x.com/AIMind_Ai/status/2116908645845741618) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116908645845741618) |
 | [Interactive NBA player tracking and annotation app](https://x.com/jeffgrimes9/status/2131875217228304780) | Gemini 4 | Claude | [@jeffgrimes9](https://x.com/jeffgrimes9) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2131875217228304780) |
 | [Local preference voting app for visuals](https://x.com/_philschmid/status/2131239567093305809) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2131239567093305809) |
+| [Simulated Twitter page populated by AI agent](https://x.com/HSVSphere/status/2133720129980821992) | Hydrogen | — | [@HSVSphere](https://x.com/HSVSphere) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2133720129980821992) |
 | [Nokia 3310 redesign comparison](https://x.com/AIMind_Ai/status/2117595286109315107) | Argon | Claude, GPT | [@AIMind_Ai](https://x.com/AIMind_Ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2117595286109315107) |
 | [Illustrated web essay on Dolomites wildflowers](https://x.com/xueyu1125/status/2126688791985533215) | Gemini 4 | — | [@xueyu1125](https://x.com/xueyu1125) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126688791985533215) |
-| [Galerie Nocturne CSS 3D museum walkthrough](https://x.com/MiaAI_lab/status/2110385278246654052) | Argon | Claude | [@MiaAI_lab](https://x.com/MiaAI_lab) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110385278246654052) |
 
 ## SVG drawings
 
@@ -148,7 +148,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## What gets included
 
-- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-12-18).
+- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-12-19).
 - The creator's own text says Gemini 4 made it; a mention only inside a quoted post doesn't count. Only things Gemini 4 built in code are listed; images and clips straight out of Nano Banana, Imagen or Veo are left out. Same-prompt comparisons are included.
 - Versions follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.

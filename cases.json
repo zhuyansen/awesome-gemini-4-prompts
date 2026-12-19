@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-18T01:21:37.697Z",
- "updated_at": "2026-12-18T01:51:35.335Z",
+ "stats_checked_at": "2026-12-19T01:18:00.714Z",
+ "updated_at": "2026-12-19T01:41:15.688Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -2264,6 +2264,53 @@
     "length": 40,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2110251841439084738"
    },
+   "resources": []
+  },
+  {
+   "id": "2133578382357168607",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt"
+   ],
+   "title": {
+    "zh": "海底两万里 3D 网页游戏",
+    "en": "Twenty Thousand Leagues 3D browser game"
+   },
+   "creator": {
+    "handle": "rionaifantasy",
+    "name": "Rion Wu"
+   },
+   "original_post_url": "https://x.com/rionaifantasy/status/2133578382357168607",
+   "posted_at": "2026-12-17T15:01:40.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 88,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133561687924207616/img/3DgIhzlpTQoxLCUJ.jpg"
+    }
+   ],
+   "views": 104990,
+   "likes": 103,
+   "bookmarks": 39,
+   "views_checked_at": "2026-12-19T01:18:00.714Z",
+   "tools_reported": [
+    "GPT 6.3 Astra",
+    "Opus 5.6",
+    "Tripo API",
+    "Nano Banana 3",
+    "GPT Image",
+    "Blender",
+    "Three.js"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
@@ -7850,6 +7897,42 @@
    "resources": []
   },
   {
+   "id": "2133476405463666993",
+   "category": "scene3d",
+   "versions": [
+    "carbon"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "高维分形可视化",
+    "en": "High-dimensional fractal visualization"
+   },
+   "creator": {
+    "handle": "Yusui07579536",
+    "name": "今井悠介 Yusuke Imai"
+   },
+   "original_post_url": "https://x.com/Yusui07579536/status/2133476405463666993",
+   "posted_at": "2026-12-17T08:16:27.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 40,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133476280616075265/img/OpWTTszMXT5yTxp1.jpg"
+    }
+   ],
+   "views": 33317,
+   "likes": 485,
+   "bookmarks": 168,
+   "views_checked_at": "2026-12-19T01:18:00.714Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2126704447086563461",
    "category": "ui",
    "versions": [
@@ -8301,6 +8384,50 @@
    ],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133720129980821992",
+   "category": "ui",
+   "versions": [
+    "hydrogen"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "AI 智能体自动发推的模拟社交页面",
+    "en": "Simulated Twitter page populated by AI agent"
+   },
+   "creator": {
+    "handle": "HSVSphere",
+    "name": "HSVSphere"
+   },
+   "original_post_url": "https://x.com/HSVSphere/status/2133720129980821992",
+   "posted_at": "2026-12-18T00:24:56.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1184,
+     "height": 974,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HZx-ynJXQAAPp6E?format=jpg&name=small"
+    }
+   ],
+   "views": 30987,
+   "likes": 1127,
+   "bookmarks": 284,
+   "views_checked_at": "2026-12-19T01:18:00.714Z",
+   "tools_reported": [
+    "Google Colab"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/HSVSphere/status/2133720129980821992",
+    "length": 139,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2133720129980821992"
+   },
    "resources": []
   },
   {
@@ -13444,6 +13571,46 @@
     "length": 39,
     "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2126591745131786427"
    },
+   "resources": []
+  },
+  {
+   "id": "2133488567368491128",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "deepseek"
+   ],
+   "title": {
+    "zh": "带有河流、树木和自行车的 3D 风景",
+    "en": "3D landscape with river, trees, and bicycle"
+   },
+   "creator": {
+    "handle": "SahilPanhotra",
+    "name": "Sahil Panhotra | Indie Builder"
+   },
+   "original_post_url": "https://x.com/SahilPanhotra/status/2133488567368491128",
+   "posted_at": "2026-12-17T09:04:47.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 2160,
+     "duration_seconds": 30,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133488182071275520/img/IX-Vai75IlMO0UQx.jpg"
+    }
+   ],
+   "views": 17121,
+   "likes": 161,
+   "bookmarks": 34,
+   "views_checked_at": "2026-12-19T01:18:00.714Z",
+   "tools_reported": [
+    "DeepSeek v4.1 Flash 1214"
+   ],
+   "reference_assets": false,
+   "prompt": null,
    "resources": []
   },
   {
