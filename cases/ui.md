@@ -1,6 +1,6 @@
 # Websites & UI
 
-71 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+72 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@
 | [Animated UI components based on reference images](https://x.com/op7418/status/2123269503736070603) | Gemini 4 | Claude | [@op7418](https://x.com/op7418) | — |
 | [Offline family medical assistant app](https://x.com/ai_for_success/status/2129575728962482211) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [Ad-free personalized TV interface](https://x.com/Saboo_Shubham_/status/2122033244627689692) | Carbon | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
+| [Real-time model output comparison](https://x.com/web3devop/status/2133975294050750605) | Gemini 4 | Claude | [@web3devop](https://x.com/web3devop) | — |
 | [Apple-style animated iOS UI controls](https://x.com/VaneAILab/status/2130240557897359715) | Gemini 4 | — | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [Light liquid glass smart home UI layouts](https://x.com/ianneo_ai/status/2129499012562919492) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
 | [Website design with generated visuals](https://x.com/iamtanzil_/status/2130705585272410116) | Gemini 4 | — | [@iamtanzil_](https://x.com/iamtanzil_) | — |

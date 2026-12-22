@@ -1,11 +1,12 @@
 # SVG drawings
 
-19 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+21 works, 3 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Code-drawn illustrations in a reference art style](https://x.com/vamsibatchuk/status/2121788887823778297) | Hydrogen | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [Pelican riding a bicycle](https://x.com/simonw/status/2123305131206967571) | Carbon / Hydrogen | — | [@simonw](https://x.com/simonw) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123305131206967571) |
+| [Pelican SVG drawing test](https://x.com/xueyu1125/status/2133980613023547559) | Gemini 4 | GPT | [@xueyu1125](https://x.com/xueyu1125) | — |
 | [Girl and cat tandem ride SVG](https://x.com/marcthecreatorr/status/2120956699951628637) | Hydrogen | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [Pelican riding a zebra riding a horse](https://x.com/RezAIT00/status/2122353119749361808) | Hydrogen | Claude, GPT, Qwen | [@RezAIT00](https://x.com/RezAIT00) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2122353119749361808) |
 | [Pelican vector drawing](https://x.com/simonw/status/2124217876777464269) | Hydrogen | — | [@simonw](https://x.com/simonw) | — |
@@ -16,6 +17,7 @@
 | [Code-drawn illustration timelapse](https://x.com/chetaslua/status/2123895603973537832) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [SVG illustration demo](https://x.com/Angaisb_/status/2122762815757017410) | Carbon | GPT | [@Angaisb_](https://x.com/Angaisb_) | — |
 | [Pelican riding a bicycle made of prompt text](https://x.com/chetaslua/status/2129861673314037855) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
+| [Pelican riding a bicycle animation](https://x.com/StatsWire/status/2133970865666830355) | Carbon / Hydrogen | — | [@StatsWire](https://x.com/StatsWire) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2133970865666830355) |
 | [Rick Sanchez SVG comparison](https://x.com/dummerspast39/status/2113497132841799858) | Carbon | Claude | [@dummerspast39](https://x.com/dummerspast39) | — |
 | [Code drawing in Google Sheets](https://x.com/vamsibatchuk/status/2122818435381948724) | Hydrogen | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [SVG controller model comparison](https://x.com/marcthecreatorr/status/2116148349791346698) | Carbon | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |

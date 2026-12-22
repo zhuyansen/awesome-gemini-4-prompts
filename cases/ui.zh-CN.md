@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 71 个作品，其中 11 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 72 个作品，其中 11 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@
 | [基于参考图制作的动态界面组件](https://x.com/op7418/status/2123269503736070603) | Gemini 4 | Claude | [@op7418](https://x.com/op7418) | — |
 | [离线家庭医疗助手应用](https://x.com/ai_for_success/status/2129575728962482211) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [无广告个性化电视界面](https://x.com/Saboo_Shubham_/status/2122033244627689692) | Carbon | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
+| [实时生成效果对比](https://x.com/web3devop/status/2133975294050750605) | Gemini 4 | Claude | [@web3devop](https://x.com/web3devop) | — |
 | [苹果风格动态 iOS 控件合集](https://x.com/VaneAILab/status/2130240557897359715) | Gemini 4 | — | [@VaneAILab](https://x.com/VaneAILab) | — |
 | [浅色液态玻璃智能家居首页布局](https://x.com/ianneo_ai/status/2129499012562919492) | Gemini 4 | — | [@ianneo_ai](https://x.com/ianneo_ai) | — |
 | [网页设计与生成图像结合效果](https://x.com/iamtanzil_/status/2130705585272410116) | Gemini 4 | — | [@iamtanzil_](https://x.com/iamtanzil_) | — |

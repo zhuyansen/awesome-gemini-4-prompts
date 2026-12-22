@@ -1,6 +1,6 @@
 # 动画短片
 
-共 73 个作品，其中 8 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 78 个作品，其中 10 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [塞尔达时之笛纸艺卷轴动画](https://x.com/xikhar/status/2124565795003105494) | Gemini 4 | — | [@xikhar](https://x.com/xikhar) | — |
 | [白虎视频模型对比](https://x.com/kinderlayer/status/2112887335687749657) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [Gemini与Opus象动画对比](https://x.com/kinderlayer/status/2111760509372404142) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
+| [鬼灭之刃宇髓天元对决妓夫太郎动画](https://x.com/0xCodder/status/2134766097513783781) | Gemini 4 | GPT | [@0xCodder](https://x.com/0xCodder) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2134766097513783781) |
 | [纯代码生成的音乐视频与合成歌声](https://x.com/chetaslua/status/2124131378770182389) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [代码生成的自我介绍动态图形](https://x.com/chetaslua/status/2123219124260315301) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [骑自行车的鹈鹕动画](https://x.com/chetaslua/status/2121885449509851415) | Carbon / Hydrogen | — | [@chetaslua](https://x.com/chetaslua) | — |
@@ -38,6 +39,7 @@
 | [流畅短视频动画效果](https://x.com/369Serena/status/2124846677547004099) | Gemini 4 | — | [@369Serena](https://x.com/369Serena) | — |
 | [微型角色动画对比](https://x.com/0xPorterio/status/2116108534051905642) | Carbon | Claude | [@0xPorterio](https://x.com/0xPorterio) | — |
 | [水墨风格动画对比](https://x.com/renoiseai/status/2110290068514762969) | Argon | Claude | [@renoiseai](https://x.com/renoiseai) | — |
+| [60 秒代码动画短片：鹈鹕](https://x.com/chetaslua/status/2133962219369234707) | Hydrogen | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [全息 3D 视差收藏闪卡动画](https://x.com/DeepBlueX0/status/2124148150525128836) | Gemini 4 | GPT, Grok | [@DeepBlueX0](https://x.com/DeepBlueX0) | — |
 | [代码生成动画并排对比测试](https://x.com/bebuu_ai/status/2129588817560830192) | Gemini 4 | — | [@bebuu_ai](https://x.com/bebuu_ai) | — |
 | [带文字与动画效果的预告视频](https://x.com/Saboo_Shubham_/status/2126204647845335270) | Gemini 4 | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
@@ -49,6 +51,7 @@
 | [松鼠视角的世界动画](https://x.com/DanielZambrini/status/2123832990598045903) | Gemini 4 | — | [@DanielZambrini](https://x.com/DanielZambrini) | — |
 | [4K 纯 ASCII 字符版钢铁侠画面](https://x.com/lyraxana/status/2125671539463078081) | Gemini 4 | — | [@lyraxana](https://x.com/lyraxana) | — |
 | [五条悟领域展开素描风格动画](https://x.com/notjazii/status/2124917188742242616) | Gemini 4 | — | [@notjazii](https://x.com/notjazii) | — |
+| [C++无人机短片演示](https://x.com/studio_yebisu/status/2133976973949165741) | Carbon / Hydrogen | GPT | [@studio_yebisu](https://x.com/studio_yebisu) | — |
 | [新闻纪实风格短片《黄仁勋归来》](https://x.com/369Serena/status/2125137350590374110) | Gemini 4 | — | [@369Serena](https://x.com/369Serena) | — |
 | [HTML 与 JS 实现的 2D 资产制作与绑定演示](https://x.com/dextune/status/2130475013635784715) | Gemini 4 | — | [@dextune](https://x.com/dextune) | — |
 | [纯代码像素风黑客帝国动画场景](https://x.com/majidmanzarpour/status/2129300901936746853) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2129300901936746853) |
@@ -64,6 +67,8 @@
 | [Blender 纯代码生成的 3D 火柴人打斗动画](https://x.com/chetaslua/status/2129804659716243940) | Krypton | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [宣传片风格动画](https://x.com/hernes_vr/status/2123941250797908029) | Gemini 4 | — | [@hernes_vr](https://x.com/hernes_vr) | — |
 | [64KB 单文件代码生成画面与音乐](https://x.com/Avenoxai/status/2123782371505999968) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2123782371505999968) |
+| [Three.js 骑自行车的鹈鹕电影预告片](https://x.com/chetaslua/status/2134312500758028680) | Gemini 4 | Claude, GPT | [@chetaslua](https://x.com/chetaslua) | — |
+| [纯代码气球主题动画短片](https://x.com/devteamdrew/status/2133977558504862017) | Gemini 4 | — | [@devteamdrew](https://x.com/devteamdrew) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2133977558504862017) |
 | [无字三维数字折纸故事动画](https://x.com/techartist_/status/2130185383938003066) | Gemini 4 | — | [@techartist_](https://x.com/techartist_) | — |
 | [动效模型对比](https://x.com/deweytn/status/2118809236046246316) | Hydrogen | Claude | [@deweytn](https://x.com/deweytn) | — |
 | [犀牛图像对比：Gemini对比Opus](https://x.com/kinderlayer/status/2112514831362175151) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |

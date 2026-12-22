@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **443** works, each with 5,000+ views on the original post (24,677,828 in total); **249** are same-prompt comparisons against Claude, GPT and others, and **98** include the prompt the creator shared (38 full prompts). Updated daily (last update: 2026-12-19).
+What creators on X had **Gemini 4** (Argon, Carbon, Hydrogen and other versions) **build in code**: 3D scenes, physics and material sims, machine cutaways, games, web pages and SVG. **460** works, each with 5,000+ views on the original post (25,378,968 in total); **257** are same-prompt comparisons against Claude, GPT and others, and **101** include the prompt the creator shared (38 full prompts). Updated daily (last update: 2026-12-22).
 
 Browse with playable videos, one-click copy and filters by version and rival model: **[jasonzhu.ai/en/prompts/gemini-4](https://jasonzhu.ai/en/prompts/gemini-4)**
 
@@ -21,14 +21,14 @@ Browse with playable videos, one-click copy and filters by version and rival mod
   </tr>
 </table>
 
-[3D scenes](#3d-scenes) (168) · [Physics & materials](#physics--materials) (28) · [Machines & cutaways](#machines--cutaways) (26) · [Games](#games) (44) · [Simulations](#simulations) (14) · [Websites & UI](#websites--ui) (71) · [SVG drawings](#svg-drawings) (19) · [Animation](#animation) (73)
+[3D scenes](#3d-scenes) (177) · [Physics & materials](#physics--materials) (28) · [Machines & cutaways](#machines--cutaways) (26) · [Games](#games) (44) · [Simulations](#simulations) (14) · [Websites & UI](#websites--ui) (72) · [SVG drawings](#svg-drawings) (21) · [Animation](#animation) (78)
 
-- **Versions** (a post naming several counts for each): Gemini 4 231 · Argon 114 · Carbon 66 · Hydrogen 36 · Krypton 19 · Pro 5
-- **Compared with**: Claude 212 · GPT 107 · DeepSeek 20 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
+- **Versions** (a post naming several counts for each): Gemini 4 241 · Argon 114 · Carbon 68 · Hydrogen 43 · Krypton 19 · Pro 5
+- **Compared with**: Claude 216 · GPT 113 · DeepSeek 20 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
 
 ## 3D scenes
 
-168 works · [full list](cases/scene3d.md)
+177 works · [full list](cases/scene3d.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -103,7 +103,7 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## Websites & UI
 
-71 works · [full list](cases/ui.md)
+72 works · [full list](cases/ui.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -118,37 +118,37 @@ Browse with playable videos, one-click copy and filters by version and rival mod
 
 ## SVG drawings
 
-19 works · [full list](cases/svg.md)
+21 works · [full list](cases/svg.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Pelican riding a bicycle](https://x.com/simonw/status/2123305131206967571) | Carbon / Hydrogen | — | [@simonw](https://x.com/simonw) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123305131206967571) |
 | [Pelican riding a zebra riding a horse](https://x.com/RezAIT00/status/2122353119749361808) | Hydrogen | Claude, GPT, Qwen | [@RezAIT00](https://x.com/RezAIT00) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2122353119749361808) |
+| [Pelican riding a bicycle animation](https://x.com/StatsWire/status/2133970865666830355) | Carbon / Hydrogen | — | [@StatsWire](https://x.com/StatsWire) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2133970865666830355) |
 | [Code-drawn illustrations in a reference art style](https://x.com/vamsibatchuk/status/2121788887823778297) | Hydrogen | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
+| [Pelican SVG drawing test](https://x.com/xueyu1125/status/2133980613023547559) | Gemini 4 | GPT | [@xueyu1125](https://x.com/xueyu1125) | — |
 | [Girl and cat tandem ride SVG](https://x.com/marcthecreatorr/status/2120956699951628637) | Hydrogen | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [Pelican vector drawing](https://x.com/simonw/status/2124217876777464269) | Hydrogen | — | [@simonw](https://x.com/simonw) | — |
 | [SVG Pelican on Bike: Gemini 4 vs Opus 5.5](https://x.com/LuminaBench/status/2106130557310468364) | Argon | Claude | [@LuminaBench](https://x.com/LuminaBench) | — |
-| [Drawing a strawberry comparison](https://x.com/AIMind_Ai/status/2123816445180088544) | Carbon | Claude | [@AIMind_Ai](https://x.com/AIMind_Ai) | — |
-| [Deterministic Python code-generated posters](https://x.com/_philschmid/status/2126383425858789528) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | — |
 
 ## Animation
 
-73 works · [full list](cases/motion.md)
+78 works · [full list](cases/motion.md)
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
 | [Giant Robot Anime Scene Model Comparison](https://x.com/SahilPanhotra/status/2117276551247278264) | Argon | Claude | [@SahilPanhotra](https://x.com/SahilPanhotra) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2117276551247278264) |
+| [Demon Slayer Tengen vs Gyutaro fight animation](https://x.com/0xCodder/status/2134766097513783781) | Gemini 4 | GPT | [@0xCodder](https://x.com/0xCodder) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2134766097513783781) |
 | [Singing ASCII art animation in pure code](https://x.com/chetaslua/status/2124460788501106722) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124460788501106722) |
 | [Claude vs Gemini roast battle](https://x.com/whydeso/status/2110649723497394405) | Argon | Claude | [@whydeso](https://x.com/whydeso) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2110649723497394405) |
 | [Zombie hand model comparison](https://x.com/noclipepe/status/2116445289468850366) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2116445289468850366) |
 | [Animated pixel art Matrix scene in code](https://x.com/majidmanzarpour/status/2129300901936746853) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2129300901936746853) |
 | [Cinematic film for a camera lens](https://x.com/karankendre/status/2126591745131786427) | Carbon / Hydrogen | — | [@karankendre](https://x.com/karankendre) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2126591745131786427) |
 | [64KB single-file code demo with generated music](https://x.com/Avenoxai/status/2123782371505999968) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123782371505999968) |
-| [Code-driven 20-second product launch film](https://x.com/shmidtqq/status/2126744146434269381) | Gemini 4 | — | [@shmidtqq](https://x.com/shmidtqq) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2126744146434269381) |
 
 ## What gets included
 
-- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-12-19).
+- The creator's own post, with the video or images attached, and at least 5,000 views on that post (snapshot: 2026-12-22).
 - The creator's own text says Gemini 4 made it; a mention only inside a quoted post doesn't count. Only things Gemini 4 built in code are listed; images and clips straight out of Nano Banana, Imagen or Veo are left out. Same-prompt comparisons are included.
 - Versions follow the creator's own words. **Model attribution is as stated by each creator and was not independently reproduced.**
 - Prompts come only from the creator: the post itself, their own reply, a screenshot in a reply, or a link they shared, kept verbatim. Works without a published prompt are still listed, with the prompt column left empty.

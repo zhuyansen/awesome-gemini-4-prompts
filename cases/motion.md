@@ -1,6 +1,6 @@
 # Animation
 
-73 works, 8 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+78 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@
 | [Ocarina of Time papercraft scrolling animation](https://x.com/xikhar/status/2124565795003105494) | Gemini 4 | — | [@xikhar](https://x.com/xikhar) | — |
 | [White tiger model comparison](https://x.com/kinderlayer/status/2112887335687749657) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [Gemini vs Opus elephant animation comparison](https://x.com/kinderlayer/status/2111760509372404142) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
+| [Demon Slayer Tengen vs Gyutaro fight animation](https://x.com/0xCodder/status/2134766097513783781) | Gemini 4 | GPT | [@0xCodder](https://x.com/0xCodder) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2134766097513783781) |
 | [Pure-code music video with synthesized singing](https://x.com/chetaslua/status/2124131378770182389) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Code-driven self-introduction motion graphics](https://x.com/chetaslua/status/2123219124260315301) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Pelican riding a bicycle animation](https://x.com/chetaslua/status/2121885449509851415) | Carbon / Hydrogen | — | [@chetaslua](https://x.com/chetaslua) | — |
@@ -38,6 +39,7 @@
 | [Smooth short motion video](https://x.com/369Serena/status/2124846677547004099) | Gemini 4 | — | [@369Serena](https://x.com/369Serena) | — |
 | [Tiny character animation comparison](https://x.com/0xPorterio/status/2116108534051905642) | Carbon | Claude | [@0xPorterio](https://x.com/0xPorterio) | — |
 | [Ink style animation comparison](https://x.com/renoiseai/status/2110290068514762969) | Argon | Claude | [@renoiseai](https://x.com/renoiseai) | — |
+| [60-second animated pelican short](https://x.com/chetaslua/status/2133962219369234707) | Hydrogen | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Holographic 3D parallax collectible card animation](https://x.com/DeepBlueX0/status/2124148150525128836) | Gemini 4 | GPT, Grok | [@DeepBlueX0](https://x.com/DeepBlueX0) | — |
 | [Code-generated animation side-by-side test](https://x.com/bebuu_ai/status/2129588817560830192) | Gemini 4 | — | [@bebuu_ai](https://x.com/bebuu_ai) | — |
 | [Teaser video with text and animations](https://x.com/Saboo_Shubham_/status/2126204647845335270) | Gemini 4 | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
@@ -49,6 +51,7 @@
 | [The world through a squirrel's eyes animation](https://x.com/DanielZambrini/status/2123832990598045903) | Gemini 4 | — | [@DanielZambrini](https://x.com/DanielZambrini) | — |
 | [4K pure 7-bit ASCII Iron Man scene](https://x.com/lyraxana/status/2125671539463078081) | Gemini 4 | — | [@lyraxana](https://x.com/lyraxana) | — |
 | [Animated Gojo domain expansion sketch](https://x.com/notjazii/status/2124917188742242616) | Gemini 4 | — | [@notjazii](https://x.com/notjazii) | — |
+| [C++ drone movie demo](https://x.com/studio_yebisu/status/2133976973949165741) | Carbon / Hydrogen | GPT | [@studio_yebisu](https://x.com/studio_yebisu) | — |
 | [News documentary short on Jensen Huang](https://x.com/369Serena/status/2125137350590374110) | Gemini 4 | — | [@369Serena](https://x.com/369Serena) | — |
 | [2D asset creation and rigging HTML demo](https://x.com/dextune/status/2130475013635784715) | Gemini 4 | — | [@dextune](https://x.com/dextune) | — |
 | [Animated pixel art Matrix scene in code](https://x.com/majidmanzarpour/status/2129300901936746853) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2129300901936746853) |
@@ -64,6 +67,8 @@
 | [3D stickman fight animation in Blender](https://x.com/chetaslua/status/2129804659716243940) | Krypton | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Promotional video style animation](https://x.com/hernes_vr/status/2123941250797908029) | Gemini 4 | — | [@hernes_vr](https://x.com/hernes_vr) | — |
 | [64KB single-file code demo with generated music](https://x.com/Avenoxai/status/2123782371505999968) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123782371505999968) |
+| [Pelican riding a bicycle movie trailer in Three.js](https://x.com/chetaslua/status/2134312500758028680) | Gemini 4 | Claude, GPT | [@chetaslua](https://x.com/chetaslua) | — |
+| [Animated short film about balloons](https://x.com/devteamdrew/status/2133977558504862017) | Gemini 4 | — | [@devteamdrew](https://x.com/devteamdrew) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2133977558504862017) |
 | [Wordless 3D digital paper visual story](https://x.com/techartist_/status/2130185383938003066) | Gemini 4 | — | [@techartist_](https://x.com/techartist_) | — |
 | [Motion graphics model comparison](https://x.com/deweytn/status/2118809236046246316) | Hydrogen | Claude | [@deweytn](https://x.com/deweytn) | — |
 | [Rhino image comparison: Gemini vs Opus](https://x.com/kinderlayer/status/2112514831362175151) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
