@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-22T07:59:59.056Z",
- "updated_at": "2026-12-22T08:06:08.587Z",
+ "stats_checked_at": "2026-12-23T09:38:00.372Z",
+ "updated_at": "2026-12-23T09:47:37.095Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -1123,6 +1123,48 @@
    ],
    "reference_assets": true,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2133977558504862017",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "纯代码编写的气球动画短片",
+    "en": "Animated short film about balloons in code"
+   },
+   "creator": {
+    "handle": "devteamdrew",
+    "name": "DreW"
+   },
+   "original_post_url": "https://x.com/devteamdrew/status/2133977558504862017",
+   "posted_at": "2026-12-18T17:27:51.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 14,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133977388430073858/img/PuWTls4zjowqOg2U.jpg"
+    }
+   ],
+   "views": 157082,
+   "likes": 395,
+   "bookmarks": 174,
+   "views_checked_at": "2026-12-23T09:38:00.372Z",
+   "tools_reported": [],
+   "reference_assets": true,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/devteamdrew/status/2133977558504862017",
+    "length": 48,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2133977558504862017"
+   },
    "resources": []
   },
   {
@@ -4374,6 +4416,42 @@
    "resources": []
   },
   {
+   "id": "2133943349426176353",
+   "category": "ui",
+   "versions": [
+    "hydrogen"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "前端页面设计测试",
+    "en": "Frontend page design tests"
+   },
+   "creator": {
+    "handle": "xiangning0",
+    "name": "相宁"
+   },
+   "original_post_url": "https://x.com/xiangning0/status/2133943349426176353",
+   "posted_at": "2026-12-18T15:11:55.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1200,
+     "duration_seconds": 12,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133943267356270592/img/er9VSiqNTf8DZSN9.jpg"
+    }
+   ],
+   "views": 60552,
+   "likes": 139,
+   "bookmarks": 17,
+   "views_checked_at": "2026-12-23T09:12:24.662Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2123229845274653112",
    "category": "scene3d",
    "versions": [
@@ -4782,6 +4860,47 @@
     "MedGemma 2",
     "Ollama",
     "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135102563020415126",
+   "category": "scene3d",
+   "versions": [
+    "hydrogen"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "多模型输出对比测试",
+    "en": "Multi-model output comparison test"
+   },
+   "creator": {
+    "handle": "AI_Screening",
+    "name": "Pranav Reddy"
+   },
+   "original_post_url": "https://x.com/AI_Screening/status/2135102563020415126",
+   "posted_at": "2026-12-21T19:58:13.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 3840,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135102478979153920/img/3VPbcFoedKYukQyn.jpg"
+    }
+   ],
+   "views": 55349,
+   "likes": 109,
+   "bookmarks": 30,
+   "views_checked_at": "2026-12-23T01:26:11.137Z",
+   "tools_reported": [
+    "Claude Sonnet 5.6",
+    "Claude Sonnet 5.5"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -7922,10 +8041,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133957325744394240/img/U46Xvyhigl1mf0gC.jpg"
     }
    ],
-   "views": 35957,
-   "likes": 402,
+   "views": 36004,
+   "likes": 400,
    "bookmarks": 34,
-   "views_checked_at": "2026-12-22T07:49:41.141Z",
+   "views_checked_at": "2026-12-23T09:38:00.372Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -8388,45 +8507,6 @@
    "tools_reported": [
     "Gemini 4 Argon",
     "Google Lyria 3.5"
-   ],
-   "reference_assets": false,
-   "prompt": null,
-   "resources": []
-  },
-  {
-   "id": "2134000924624646489",
-   "category": "scene3d",
-   "versions": [
-    "hydrogen"
-   ],
-   "compared_with": [],
-   "title": {
-    "zh": "维多利亚风格海滨码头场景",
-    "en": "Victorian seaside pier scene"
-   },
-   "creator": {
-    "handle": "Intelligence_ai",
-    "name": "Intelligence (DesignArena)"
-   },
-   "original_post_url": "https://x.com/Intelligence_ai/status/2134000924624646489",
-   "posted_at": "2026-12-18T19:00:42.000Z",
-   "language": "en",
-   "media": [
-    {
-     "type": "video",
-     "width": 1080,
-     "height": 1080,
-     "duration_seconds": 20,
-     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134000896531218432/img/2_KxWb8U3IWrf3CQ.jpg"
-    }
-   ],
-   "views": 32762,
-   "likes": 108,
-   "bookmarks": 27,
-   "views_checked_at": "2026-12-22T07:49:41.141Z",
-   "tools_reported": [
-    "Gemini Helium",
-    "Intelligence"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -9501,6 +9581,42 @@
    "resources": []
   },
   {
+   "id": "2133959560297955703",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "同提示词生成效果对比",
+    "en": "Same-prompt model output comparison"
+   },
+   "creator": {
+    "handle": "bebuu_ai",
+    "name": "bebu"
+   },
+   "original_post_url": "https://x.com/bebuu_ai/status/2133959560297955703",
+   "posted_at": "2026-12-18T16:16:20.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1914,
+     "height": 904,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133958697894473728/img/ubE9ODb831BEZYai.jpg"
+    }
+   ],
+   "views": 28225,
+   "likes": 250,
+   "bookmarks": 45,
+   "views_checked_at": "2026-12-23T09:38:00.372Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2126701842809995634",
    "category": "motion",
    "versions": [
@@ -9569,42 +9685,6 @@
    "likes": 515,
    "bookmarks": 435,
    "views_checked_at": "2026-11-24T11:11:12.811Z",
-   "tools_reported": [],
-   "reference_assets": false,
-   "prompt": null,
-   "resources": []
-  },
-  {
-   "id": "2133959560297955703",
-   "category": "scene3d",
-   "versions": [
-    "gemini-4"
-   ],
-   "compared_with": [],
-   "title": {
-    "zh": "视觉输出景深与色彩对比",
-    "en": "Visual output depth and color comparison"
-   },
-   "creator": {
-    "handle": "bebuu_ai",
-    "name": "bebu"
-   },
-   "original_post_url": "https://x.com/bebuu_ai/status/2133959560297955703",
-   "posted_at": "2026-12-18T16:16:20.000Z",
-   "language": "en",
-   "media": [
-    {
-     "type": "video",
-     "width": 1914,
-     "height": 904,
-     "duration_seconds": 20,
-     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133958697894473728/img/ubE9ODb831BEZYai.jpg"
-    }
-   ],
-   "views": 28126,
-   "likes": 249,
-   "bookmarks": 45,
-   "views_checked_at": "2026-12-22T07:49:41.141Z",
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
@@ -11250,6 +11330,48 @@
    "resources": []
   },
   {
+   "id": "2133976973949165741",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "gpt"
+   ],
+   "title": {
+    "zh": "C++ 无人机飞行短片演示",
+    "en": "C++ drone flythrough movie demo"
+   },
+   "creator": {
+    "handle": "studio_yebisu",
+    "name": "StudioYebisu"
+   },
+   "original_post_url": "https://x.com/studio_yebisu/status/2133976973949165741",
+   "posted_at": "2026-12-18T17:25:32.000Z",
+   "language": "ja",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 18,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133975893894901760/img/5NTyrvjkrPWYkK_M.jpg"
+    }
+   ],
+   "views": 23185,
+   "likes": 137,
+   "bookmarks": 48,
+   "views_checked_at": "2026-12-23T09:38:00.372Z",
+   "tools_reported": [
+    "Antigravity",
+    "Gemini work",
+    "GPT-6.3-Astra"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2112247645955895455",
    "category": "scene3d",
    "versions": [
@@ -11347,50 +11469,6 @@
     "pstack",
     "Fable 5.2",
     "SQLite"
-   ],
-   "reference_assets": false,
-   "prompt": null,
-   "resources": []
-  },
-  {
-   "id": "2133976973949165741",
-   "category": "motion",
-   "versions": [
-    "carbon",
-    "hydrogen"
-   ],
-   "compared_with": [
-    "gpt"
-   ],
-   "title": {
-    "zh": "C++无人机短片演示",
-    "en": "C++ drone movie demo"
-   },
-   "creator": {
-    "handle": "studio_yebisu",
-    "name": "StudioYebisu"
-   },
-   "original_post_url": "https://x.com/studio_yebisu/status/2133976973949165741",
-   "posted_at": "2026-12-18T17:25:32.000Z",
-   "language": "ja",
-   "media": [
-    {
-     "type": "video",
-     "width": 1920,
-     "height": 1080,
-     "duration_seconds": 18,
-     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133975893894901760/img/5NTyrvjkrPWYkK_M.jpg"
-    }
-   ],
-   "views": 22922,
-   "likes": 137,
-   "bookmarks": 48,
-   "views_checked_at": "2026-12-22T07:49:41.141Z",
-   "tools_reported": [
-    "C++",
-    "Antigravity",
-    "Gemini work",
-    "GPT-6.3-Astra"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -11944,7 +12022,7 @@
     "gpt"
    ],
    "title": {
-    "zh": "3D 场景生成对比",
+    "zh": "3D 场景生成效果对比",
     "en": "3D scene generation comparison"
    },
    "creator": {
@@ -11963,10 +12041,10 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133963558786351104/img/ag1WLrEKUFz1F-h5.jpg"
     }
    ],
-   "views": 21402,
+   "views": 21443,
    "likes": 121,
    "bookmarks": 23,
-   "views_checked_at": "2026-12-22T07:49:41.141Z",
+   "views_checked_at": "2026-12-23T09:38:00.372Z",
    "tools_reported": [
     "GPT-6.3 Astra"
    ],
@@ -14155,6 +14233,45 @@
    "resources": []
   },
   {
+   "id": "2133939160121749925",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "支持换色的八向像素精灵查看器",
+    "en": "8-direction pixel sprite viewer with color switching"
+   },
+   "creator": {
+    "handle": "Cayden970207",
+    "name": "Cayden 凯登"
+   },
+   "original_post_url": "https://x.com/Cayden970207/status/2133939160121749925",
+   "posted_at": "2026-12-18T14:55:17.000Z",
+   "language": "zh",
+   "media": [
+    {
+     "type": "video",
+     "width": 1556,
+     "height": 888,
+     "duration_seconds": 22,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133938239019102208/img/kkt2SLMvUXAEPv-M.jpg"
+    }
+   ],
+   "views": 16928,
+   "likes": 376,
+   "bookmarks": 300,
+   "views_checked_at": "2026-12-23T09:12:24.662Z",
+   "tools_reported": [
+    "Nano Banana 3",
+    "Antigravity"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2129804659716243940",
    "category": "motion",
    "versions": [
@@ -14395,6 +14512,46 @@
    "bookmarks": 37,
    "views_checked_at": "2026-11-16T17:58:53.900Z",
    "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2134007730323276242",
+   "category": "motion",
+   "versions": [
+    "hydrogen"
+   ],
+   "compared_with": [
+    "gpt"
+   ],
+   "title": {
+    "zh": "草原斑马骑手动画",
+    "en": "Animated zebra riders in a savanna"
+   },
+   "creator": {
+    "handle": "astropol0",
+    "name": "Astro Polo"
+   },
+   "original_post_url": "https://x.com/astropol0/status/2134007730323276242",
+   "posted_at": "2026-12-18T19:27:45.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 3262,
+     "duration_seconds": 17,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133990025536983040/img/4ZvcIxdwiX0M74Bk.jpg"
+    }
+   ],
+   "views": 16451,
+   "likes": 112,
+   "bookmarks": 14,
+   "views_checked_at": "2026-12-23T09:12:24.662Z",
+   "tools_reported": [
+    "GPT-6.1 Terra"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -14760,48 +14917,6 @@
    "resources": []
   },
   {
-   "id": "2133977558504862017",
-   "category": "motion",
-   "versions": [
-    "gemini-4"
-   ],
-   "compared_with": [],
-   "title": {
-    "zh": "纯代码气球主题动画短片",
-    "en": "Animated short film about balloons"
-   },
-   "creator": {
-    "handle": "devteamdrew",
-    "name": "DreW"
-   },
-   "original_post_url": "https://x.com/devteamdrew/status/2133977558504862017",
-   "posted_at": "2026-12-18T17:27:51.000Z",
-   "language": "en",
-   "media": [
-    {
-     "type": "video",
-     "width": 1920,
-     "height": 1080,
-     "duration_seconds": 14,
-     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133977388430073858/img/PuWTls4zjowqOg2U.jpg"
-    }
-   ],
-   "views": 15544,
-   "likes": 359,
-   "bookmarks": 160,
-   "views_checked_at": "2026-12-22T07:49:41.141Z",
-   "tools_reported": [],
-   "reference_assets": false,
-   "prompt": {
-    "kind": "brief",
-    "source": "post",
-    "source_url": "https://x.com/devteamdrew/status/2133977558504862017",
-    "length": 48,
-    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2133977558504862017"
-   },
-   "resources": []
-  },
-  {
    "id": "2110329593441796383",
    "category": "physics",
    "versions": [
@@ -15098,6 +15213,46 @@
    "resources": []
   },
   {
+   "id": "2133993273811206202",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "3D 体育场与城市天际线航拍场景",
+    "en": "3D stadium and skyline aerial flyover"
+   },
+   "creator": {
+    "handle": "ridark_eth",
+    "name": "Ridark"
+   },
+   "original_post_url": "https://x.com/ridark_eth/status/2133993273811206202",
+   "posted_at": "2026-12-18T18:30:18.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 720,
+     "height": 1280,
+     "duration_seconds": 20,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133992649786818560/img/D_CZqtmDxjqfb_yu.jpg"
+    }
+   ],
+   "views": 14787,
+   "likes": 104,
+   "bookmarks": 43,
+   "views_checked_at": "2026-12-23T09:38:00.372Z",
+   "tools_reported": [
+    "Claude Opus 5.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2129454770297688133",
    "category": "scene3d",
    "versions": [
@@ -15183,48 +15338,6 @@
    "tools_reported": [
     "Gemini 4 Argon",
     "Kimi K3.1"
-   ],
-   "reference_assets": false,
-   "prompt": null,
-   "resources": []
-  },
-  {
-   "id": "2133993273811206202",
-   "category": "scene3d",
-   "versions": [
-    "gemini-4"
-   ],
-   "compared_with": [
-    "claude",
-    "gpt"
-   ],
-   "title": {
-    "zh": "GBK 体育场 3D 航拍场景",
-    "en": "GBK stadium 3D flyover"
-   },
-   "creator": {
-    "handle": "ridark_eth",
-    "name": "Ridark"
-   },
-   "original_post_url": "https://x.com/ridark_eth/status/2133993273811206202",
-   "posted_at": "2026-12-18T18:30:18.000Z",
-   "language": "en",
-   "media": [
-    {
-     "type": "video",
-     "width": 720,
-     "height": 1280,
-     "duration_seconds": 20,
-     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133992649786818560/img/D_CZqtmDxjqfb_yu.jpg"
-    }
-   ],
-   "views": 14583,
-   "likes": 104,
-   "bookmarks": 43,
-   "views_checked_at": "2026-12-22T07:49:41.141Z",
-   "tools_reported": [
-    "Claude Opus 5.5",
-    "GPT-6.3 Astra"
    ],
    "reference_assets": false,
    "prompt": null,
@@ -15370,11 +15483,13 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133929711352836096/img/eWI5s2QnF0aSAApG.jpg"
     }
    ],
-   "views": 14413,
+   "views": 14446,
    "likes": 232,
    "bookmarks": 17,
-   "views_checked_at": "2026-12-22T07:49:41.141Z",
-   "tools_reported": [],
+   "views_checked_at": "2026-12-23T09:38:00.372Z",
+   "tools_reported": [
+    "Vertex AI"
+   ],
    "reference_assets": false,
    "prompt": null,
    "resources": []
@@ -16105,8 +16220,8 @@
    ],
    "compared_with": [],
    "title": {
-    "zh": "鹈鹕骑自行车动画",
-    "en": "Pelican riding a bicycle animation"
+    "zh": "骑自行车的鹈鹕动画",
+    "en": "Animated pelican riding a bicycle"
    },
    "creator": {
     "handle": "StatsWire",
@@ -16124,21 +16239,13 @@
      "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133965753518796800/img/x3RPg2mXe5tYrBko.jpg"
     }
    ],
-   "views": 12994,
+   "views": 13026,
    "likes": 124,
    "bookmarks": 26,
-   "views_checked_at": "2026-12-22T07:49:41.141Z",
-   "tools_reported": [
-    "Gemini Helium"
-   ],
+   "views_checked_at": "2026-12-23T09:38:00.372Z",
+   "tools_reported": [],
    "reference_assets": false,
-   "prompt": {
-    "kind": "brief",
-    "source": "post",
-    "source_url": "https://x.com/StatsWire/status/2133970865666830355",
-    "length": 24,
-    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2133970865666830355"
-   },
+   "prompt": null,
    "resources": []
   },
   {
@@ -17455,6 +17562,54 @@
    "tools_reported": [],
    "reference_assets": false,
    "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135035073749790824",
+   "category": "scene3d",
+   "versions": [
+    "carbon"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt"
+   ],
+   "title": {
+    "zh": "3D 雅加达欢迎碑场景",
+    "en": "Bundaran HI landmark in 3D"
+   },
+   "creator": {
+    "handle": "ridark_eth",
+    "name": "Ridark"
+   },
+   "original_post_url": "https://x.com/ridark_eth/status/2135035073749790824",
+   "posted_at": "2026-12-21T15:30:03.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1168,
+     "height": 1270,
+     "duration_seconds": 15,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135033408224968704/img/NcrGlAOuz_AArXSQ.jpg"
+    }
+   ],
+   "views": 9479,
+   "likes": 203,
+   "bookmarks": 57,
+   "views_checked_at": "2026-12-23T01:26:11.137Z",
+   "tools_reported": [
+    "Opus 5.5",
+    "Astra 6.3"
+   ],
+   "reference_assets": false,
+   "prompt": {
+    "kind": "brief",
+    "source": "post",
+    "source_url": "https://x.com/ridark_eth/status/2135035073749790824",
+    "length": 28,
+    "page_url": "https://jasonzhu.ai/en/prompts/gemini-4/2135035073749790824"
+   },
    "resources": []
   },
   {

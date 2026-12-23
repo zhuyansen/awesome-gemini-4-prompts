@@ -1,6 +1,6 @@
 # Websites & UI
 
-72 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+73 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@
 | [Interactive NBA player tracking and annotation app](https://x.com/jeffgrimes9/status/2131875217228304780) | Gemini 4 | Claude | [@jeffgrimes9](https://x.com/jeffgrimes9) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2131875217228304780) |
 | [Parallax scroll website](https://x.com/thtbee_/status/2130405009238139291) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [Multi-model same-prompt visual output comparison](https://x.com/JamesMalsawm/status/2123967133084516858) | Gemini 4 | Claude, GPT | [@JamesMalsawm](https://x.com/JamesMalsawm) | — |
+| [Frontend page design tests](https://x.com/xiangning0/status/2133943349426176353) | Hydrogen | — | [@xiangning0](https://x.com/xiangning0) | — |
 | [Animated UI components based on reference images](https://x.com/op7418/status/2123269503736070603) | Gemini 4 | Claude | [@op7418](https://x.com/op7418) | — |
 | [Offline family medical assistant app](https://x.com/ai_for_success/status/2129575728962482211) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [Ad-free personalized TV interface](https://x.com/Saboo_Shubham_/status/2122033244627689692) | Carbon | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |

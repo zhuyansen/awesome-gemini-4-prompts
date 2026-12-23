@@ -1,6 +1,6 @@
 # 3D scenes
 
-177 works, 49 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+178 works, 50 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -45,6 +45,7 @@
 | [Code-built 3D renders](https://x.com/ivanainai/status/2123507543544680797) | Gemini 4 | Claude, GPT | [@ivanainai](https://x.com/ivanainai) | — |
 | [Interactive 3D human eye and vision model](https://x.com/thebuggeddev/status/2124508873897726028) | Gemini 4 | — | [@thebuggeddev](https://x.com/thebuggeddev) | — |
 | [Frontier model matchup](https://x.com/RoundtableSpace/status/2116383410335907989) | Carbon | Claude, GPT | [@RoundtableSpace](https://x.com/RoundtableSpace) | — |
+| [Multi-model output comparison test](https://x.com/AI_Screening/status/2135102563020415126) | Hydrogen | Claude | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [Alpine landscape with cliffs and waterfall](https://x.com/EnvolDev/status/2123513643463815333) | Gemini 4 | Claude, GPT | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Pelican riding a bicycle side-by-side](https://x.com/leo114119/status/2116652334734332212) | Carbon | Claude | [@leo114119](https://x.com/leo114119) | — |
 | [3D castle scene benchmark](https://x.com/nemumusitocha/status/2134083947458126329) | Gemini 4 | — | [@nemumusitocha](https://x.com/nemumusitocha) | — |
@@ -79,7 +80,6 @@
 | [Side-by-side coding prompt output comparison](https://x.com/TimJayas/status/2129114951222731127) | Krypton | GPT | [@TimJayas](https://x.com/TimJayas) | — |
 | [3D grocery scene comparison](https://x.com/Avenoxai/status/2110249491140071834) | Argon | Claude | [@Avenoxai](https://x.com/Avenoxai) | — |
 | [High-dimensional fractal visualization](https://x.com/Yusui07579536/status/2133476405463666993) | Carbon | — | [@Yusui07579536](https://x.com/Yusui07579536) | — |
-| [Victorian seaside pier scene](https://x.com/Intelligence_ai/status/2134000924624646489) | Hydrogen | — | [@Intelligence_ai](https://x.com/Intelligence_ai) | — |
 | [Robotic eye 3D animation comparison](https://x.com/noclipepe/status/2115728069398757827) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
 | [A pixel wizard's world](https://x.com/thtbee_/status/2123279727935033355) | Gemini 4 | Claude | [@thtbee_](https://x.com/thtbee_) | — |
 | [Tidewater Abbey ray-traced voxel film](https://x.com/IamEmily2050/status/2124497953016656155) | Gemini 4 | — | [@IamEmily2050](https://x.com/IamEmily2050) | — |
@@ -93,7 +93,7 @@
 | [Multi-model cassette tape 3D effect test](https://x.com/ann_nnng/status/2110345498028810390) | Argon | Claude, GPT, Meta Muse | [@ann_nnng](https://x.com/ann_nnng) | — |
 | [3D helicopter build side-by-side comparison](https://x.com/LuminaBench/status/2113963313591705768) | Carbon | Claude | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [Three.js test across three models](https://x.com/AI_Screening/status/2113184121883435047) | Carbon | Claude, GPT | [@AI_Screening](https://x.com/AI_Screening) | — |
-| [Visual output depth and color comparison](https://x.com/bebuu_ai/status/2133959560297955703) | Gemini 4 | — | [@bebuu_ai](https://x.com/bebuu_ai) | — |
+| [Same-prompt model output comparison](https://x.com/bebuu_ai/status/2133959560297955703) | Gemini 4 | — | [@bebuu_ai](https://x.com/bebuu_ai) | — |
 | [Multi-model cyberpunk character comparison](https://x.com/gtanczyk/status/2111932183946449162) | Argon | Claude, GPT, Grok, Meta Muse | [@gtanczyk](https://x.com/gtanczyk) | — |
 | [Up house build test across four models](https://x.com/noclipepe/status/2121326233044537688) | Carbon / Hydrogen | Claude | [@noclipepe](https://x.com/noclipepe) | — |
 | [T-rex trying to ride a bicycle](https://x.com/olezhavich/status/2116973463378248107) | Argon / Carbon | Claude, GPT | [@olezhavich](https://x.com/olezhavich) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2116973463378248107) |
@@ -140,9 +140,9 @@
 | [Holographic material rendering comparison](https://x.com/higgsfield_ai/status/2110526612500623718) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Eiffel Tower model comparison](https://x.com/Bhavani_00007/status/2113749929395114129) | Argon | Claude, GPT, Kimi | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2113749929395114129) |
 | [Emperor Qin Shi Huang kiddie ride 3D scene](https://x.com/Dav338876/status/2130134503737987146) | Krypton / Pro | GPT | [@Dav338876](https://x.com/Dav338876) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2130134503737987146) |
+| [3D stadium and skyline aerial flyover](https://x.com/ridark_eth/status/2133993273811206202) | Gemini 4 | Claude | [@ridark_eth](https://x.com/ridark_eth) | — |
 | [Rainy ramen alley 3D Gaussian Splatting diorama](https://x.com/teddyaisi/status/2129454770297688133) | Carbon | Claude, GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2129454770297688133) |
 | [Three-model Arena output comparison](https://x.com/AI_Screening/status/2113321010913292308) | Argon / Carbon | Claude, Kimi | [@AI_Screening](https://x.com/AI_Screening) | — |
-| [GBK stadium 3D flyover](https://x.com/ridark_eth/status/2133993273811206202) | Gemini 4 | Claude, GPT | [@ridark_eth](https://x.com/ridark_eth) | — |
 | [Wabi-sabi ink-wash 3D floorplan walkthrough](https://x.com/Untethered_X/status/2131298731412914196) | Gemini 4 | — | [@Untethered_X](https://x.com/Untethered_X) | — |
 | [3D car model](https://x.com/Mr_Salio/status/2133929758798889097) | Gemini 4 | — | [@Mr_Salio](https://x.com/Mr_Salio) | — |
 | [High-detail visual coding comparison](https://x.com/jony_palino/status/2131494008824246490) | Carbon | GPT | [@jony_palino](https://x.com/jony_palino) | — |
@@ -162,6 +162,7 @@
 | [Exploding photoreal mechanical chronograph](https://x.com/RezAIT00/status/2124923926522614078) | Gemini 4 | GPT | [@RezAIT00](https://x.com/RezAIT00) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2124923926522614078) |
 | [First-person 3D bike ride scene](https://x.com/SahilPanhotra/status/2131733931049492583) | Carbon | GPT | [@SahilPanhotra](https://x.com/SahilPanhotra) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2131733931049492583) |
 | [Battered scavenged AK-47 model built in Blender](https://x.com/maxt3chno/status/2124290043481338317) | Gemini 4 | — | [@maxt3chno](https://x.com/maxt3chno) | — |
+| [Bundaran HI landmark in 3D](https://x.com/ridark_eth/status/2135035073749790824) | Carbon | Claude, GPT | [@ridark_eth](https://x.com/ridark_eth) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2135035073749790824) |
 | [Vehicle build with synthesized engine sound](https://x.com/HarshithLucky3/status/2124205275272097970) | Gemini 4 | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
 | [Same-prompt one-shot model comparison](https://x.com/Haleeeemahh/status/2113243268569870459) | Argon / Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [Game-style 3D scene from iterative loop](https://x.com/thtbee_/status/2130746289814139134) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |

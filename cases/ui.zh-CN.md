@@ -1,6 +1,6 @@
 # 网页与界面
 
-共 72 个作品，其中 11 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 73 个作品，其中 11 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@
 | [交互式 NBA 球员追踪与标注应用](https://x.com/jeffgrimes9/status/2131875217228304780) | Gemini 4 | Claude | [@jeffgrimes9](https://x.com/jeffgrimes9) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2131875217228304780) |
 | [视差滚动网页](https://x.com/thtbee_/status/2130405009238139291) | Gemini 4 | — | [@thtbee_](https://x.com/thtbee_) | — |
 | [多模型同提示词输出效果对比](https://x.com/JamesMalsawm/status/2123967133084516858) | Gemini 4 | Claude, GPT | [@JamesMalsawm](https://x.com/JamesMalsawm) | — |
+| [前端页面设计测试](https://x.com/xiangning0/status/2133943349426176353) | Hydrogen | — | [@xiangning0](https://x.com/xiangning0) | — |
 | [基于参考图制作的动态界面组件](https://x.com/op7418/status/2123269503736070603) | Gemini 4 | Claude | [@op7418](https://x.com/op7418) | — |
 | [离线家庭医疗助手应用](https://x.com/ai_for_success/status/2129575728962482211) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [无广告个性化电视界面](https://x.com/Saboo_Shubham_/status/2122033244627689692) | Carbon | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
