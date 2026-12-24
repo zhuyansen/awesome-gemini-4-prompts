@@ -1,6 +1,6 @@
 # 游戏
 
-共 45 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 46 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@
 | [支持换色的八向像素精灵查看器](https://x.com/Cayden970207/status/2133939160121749925) | Gemini 4 | — | [@Cayden970207](https://x.com/Cayden970207) | — |
 | [从零训练学习玩贪吃蛇的神经网络](https://x.com/bebuu_ai/status/2131626560931410431) | Gemini 4 | GPT | [@bebuu_ai](https://x.com/bebuu_ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2131626560931410431) |
 | [3D 耐力赛车游戏](https://x.com/vamsibatchuk/status/2124254359831691388) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
+| [星球大战前线 2 游戏重制版](https://x.com/Ali_F_Dev/status/2135498363810267403) | Gemini 4 | — | [@Ali_F_Dev](https://x.com/Ali_F_Dev) | — |
 | [GTA 风格开放世界城市游戏](https://x.com/ivanainai/status/2124273127614017837) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |
 | [Minecraft房屋与羊驼搭建对比](https://x.com/nik_akki/status/2110807768550764628) | Argon | Claude | [@nik_akki](https://x.com/nik_akki) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2110807768550764628) |
 | [双浏览器窗口 Chrome 恐龙改版游戏](https://x.com/LOOKMOM/status/2127839456808071490) | Gemini 4 | — | [@LOOKMOM](https://x.com/LOOKMOM) | — |

@@ -1,6 +1,6 @@
 # Games
 
-45 works, 6 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+46 works, 6 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@
 | [8-direction pixel sprite viewer with color switching](https://x.com/Cayden970207/status/2133939160121749925) | Gemini 4 | — | [@Cayden970207](https://x.com/Cayden970207) | — |
 | [Neural network learning to play Snake](https://x.com/bebuu_ai/status/2131626560931410431) | Gemini 4 | GPT | [@bebuu_ai](https://x.com/bebuu_ai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2131626560931410431) |
 | [3D endurance racing game](https://x.com/vamsibatchuk/status/2124254359831691388) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
+| [Star Wars Battlefront II game remaster](https://x.com/Ali_F_Dev/status/2135498363810267403) | Gemini 4 | — | [@Ali_F_Dev](https://x.com/Ali_F_Dev) | — |
 | [GTA-style open-world city game](https://x.com/ivanainai/status/2124273127614017837) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |
 | [Minecraft house and llama build comparison](https://x.com/nik_akki/status/2110807768550764628) | Argon | Claude | [@nik_akki](https://x.com/nik_akki) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2110807768550764628) |
 | [Chrome Dino remix across two browser windows](https://x.com/LOOKMOM/status/2127839456808071490) | Gemini 4 | — | [@LOOKMOM](https://x.com/LOOKMOM) | — |
