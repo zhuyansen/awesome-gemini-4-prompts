@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-24T01:18:16.935Z",
- "updated_at": "2026-12-24T02:19:42.705Z",
+ "stats_checked_at": "2026-12-25T01:20:28.303Z",
+ "updated_at": "2026-12-25T04:11:02.620Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -6680,6 +6680,45 @@
     "Blender"
    ],
    "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135631512007750132",
+   "category": "ui",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "语音控制绘图与视频生成应用",
+    "en": "Voice-controlled diagram and video generator app"
+   },
+   "creator": {
+    "handle": "Saboo_Shubham_",
+    "name": "Shubham Saboo"
+   },
+   "original_post_url": "https://x.com/Saboo_Shubham_/status/2135631512007750132",
+   "posted_at": "2026-12-23T07:00:05.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1792,
+     "height": 1080,
+     "duration_seconds": 87,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135630350433030145/img/MLMwyEupwMJao6wL.jpg"
+    }
+   ],
+   "views": 43128,
+   "likes": 712,
+   "bookmarks": 674,
+   "views_checked_at": "2026-12-25T01:20:28.303Z",
+   "tools_reported": [
+    "Gemini Live",
+    "Antigravity"
+   ],
+   "reference_assets": false,
    "prompt": null,
    "resources": []
   },
@@ -18161,6 +18200,42 @@
    "resources": []
   },
   {
+   "id": "2135887007943463152",
+   "category": "svg",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "DualSense 游戏手柄矢量插画",
+    "en": "PlayStation DualSense controller SVG illustration"
+   },
+   "creator": {
+    "handle": "Inmerson",
+    "name": "Inmersion"
+   },
+   "original_post_url": "https://x.com/Inmerson/status/2135887007943463152",
+   "posted_at": "2026-12-23T23:55:20.000Z",
+   "language": "de",
+   "media": [
+    {
+     "type": "photo",
+     "width": 1661,
+     "height": 1140,
+     "duration_seconds": null,
+     "thumbnail_url": "https://pbs.twimg.com/media/HaQxv_jXUAAcOjT?format=jpg&name=small"
+    }
+   ],
+   "views": 8908,
+   "likes": 128,
+   "bookmarks": 10,
+   "views_checked_at": "2026-12-25T01:20:28.303Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2130342123832791311",
    "category": "svg",
    "versions": [
@@ -19370,6 +19445,47 @@
    "views_checked_at": "2026-11-18T08:55:04.095Z",
    "tools_reported": [
     "Blender"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2135788903709733143",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude"
+   ],
+   "title": {
+    "zh": "单文件 Three.js 游戏演示",
+    "en": "Single-file Three.js game demo"
+   },
+   "creator": {
+    "handle": "ivanainai",
+    "name": "Ivana"
+   },
+   "original_post_url": "https://x.com/ivanainai/status/2135788903709733143",
+   "posted_at": "2026-12-23T17:25:30.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 27,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135785238122909696/img/EcC8g5QZw1vg82cf.jpg"
+    }
+   ],
+   "views": 5797,
+   "likes": 100,
+   "bookmarks": 19,
+   "views_checked_at": "2026-12-25T01:20:28.303Z",
+   "tools_reported": [
+    "Claude",
+    "Three.js"
    ],
    "reference_assets": false,
    "prompt": null,

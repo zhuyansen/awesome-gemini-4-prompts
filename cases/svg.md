@@ -1,6 +1,6 @@
 # SVG drawings
 
-21 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+22 works, 2 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@
 | [Code drawing in Google Sheets](https://x.com/vamsibatchuk/status/2122818435381948724) | Hydrogen | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [SVG controller model comparison](https://x.com/marcthecreatorr/status/2116148349791346698) | Carbon | Claude | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [SVG portrait comparison](https://x.com/dummerspast39/status/2122306306409107677) | Krypton | Claude | [@dummerspast39](https://x.com/dummerspast39) | — |
+| [PlayStation DualSense controller SVG illustration](https://x.com/Inmerson/status/2135887007943463152) | Gemini 4 | — | [@Inmerson](https://x.com/Inmerson) | — |
 | [Models painting user avatar stroke by stroke](https://x.com/YunYouJun/status/2130342123832791311) | Gemini 4 | Claude, GPT | [@YunYouJun](https://x.com/YunYouJun) | — |
 | [Pure code sketch](https://x.com/chetaslua/status/2121909995533205543) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Sonnet 5.5 vs Gemini 4 Argon SVG drawing test](https://x.com/notjazii/status/2110423328016220179) | Argon | Claude | [@notjazii](https://x.com/notjazii) | — |

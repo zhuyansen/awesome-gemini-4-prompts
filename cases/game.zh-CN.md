@@ -1,6 +1,6 @@
 # 游戏
 
-共 46 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 47 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -50,3 +50,4 @@
 | [受 GTA 启发的浏览器开放世界游戏](https://x.com/btn0s/status/2127595681909186616) | Gemini 4 | — | [@btn0s](https://x.com/btn0s) | — |
 | [二维沙盒村庄游戏](https://x.com/marcthecreatorr/status/2122266495216459841) | Hydrogen | Qwen | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [交互式 3D 机器人工程学习游戏](https://x.com/0xCarnagee/status/2129662227028525319) | Gemini 4 | — | [@0xCarnagee](https://x.com/0xCarnagee) | — |
+| [单文件 Three.js 游戏演示](https://x.com/ivanainai/status/2135788903709733143) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |

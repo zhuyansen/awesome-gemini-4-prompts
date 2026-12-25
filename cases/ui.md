@@ -1,6 +1,6 @@
 # Websites & UI
 
-73 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+74 works, 11 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -31,6 +31,7 @@
 | [Illustration layer decomposition and export tool](https://x.com/notoro_ai/status/2127046283684962727) | Gemini 4 | — | [@notoro_ai](https://x.com/notoro_ai) | — |
 | [Interactive 808, synth, and looper live set](https://x.com/Kakiaraara/status/2129823579730751826) | Gemini 4 | — | [@Kakiaraara](https://x.com/Kakiaraara) | — |
 | [Procedural normal map and PBR material generator](https://x.com/WrongNebula/status/2124037902594387991) | Gemini 4 | — | [@WrongNebula](https://x.com/WrongNebula) | — |
+| [Voice-controlled diagram and video generator app](https://x.com/Saboo_Shubham_/status/2135631512007750132) | Gemini 4 | — | [@Saboo_Shubham_](https://x.com/Saboo_Shubham_) | — |
 | [Pinch to change text detail](https://x.com/illscience/status/2123565303384932712) | Gemini 4 | — | [@illscience](https://x.com/illscience) | — |
 | [Local preference voting app for visuals](https://x.com/_philschmid/status/2131239567093305809) | Gemini 4 | — | [@_philschmid](https://x.com/_philschmid) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2131239567093305809) |
 | [Interactive visualization of a preStep workflow](https://x.com/antiAIvo/status/2122886670240669809) | Hydrogen | DeepSeek | [@antiAIvo](https://x.com/antiAIvo) | — |

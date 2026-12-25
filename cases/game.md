@@ -1,6 +1,6 @@
 # Games
 
-46 works, 6 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+47 works, 6 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -50,3 +50,4 @@
 | [Browser open-world game inspired by GTA](https://x.com/btn0s/status/2127595681909186616) | Gemini 4 | — | [@btn0s](https://x.com/btn0s) | — |
 | [2D sandbox village game](https://x.com/marcthecreatorr/status/2122266495216459841) | Hydrogen | Qwen | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [Interactive 3D robotics engineering game](https://x.com/0xCarnagee/status/2129662227028525319) | Gemini 4 | — | [@0xCarnagee](https://x.com/0xCarnagee) | — |
+| [Single-file Three.js game demo](https://x.com/ivanainai/status/2135788903709733143) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |
