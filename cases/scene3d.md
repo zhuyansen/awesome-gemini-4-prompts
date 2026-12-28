@@ -1,6 +1,6 @@
 # 3D scenes
 
-178 works, 50 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+179 works, 50 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -152,6 +152,7 @@
 | [Playable 3D world from Monet water lilies painting](https://x.com/tigerjpeg/status/2126614550221062304) | Gemini 4 | Claude | [@tigerjpeg](https://x.com/tigerjpeg) | — |
 | [Same-prompt output comparison](https://x.com/TimJayas/status/2131263131334938732) | Carbon / Krypton | — | [@TimJayas](https://x.com/TimJayas) | — |
 | [Sunset gondola ride on Grand Canal](https://x.com/teddyaisi/status/2124190810900140286) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124190810900140286) |
+| [3D scene from 1h 40m iteration](https://x.com/itsprakhar_/status/2136866264677253570) | Gemini 4 | — | [@itsprakhar_](https://x.com/itsprakhar_) | — |
 | [Opus and Gemini benchmark comparison](https://x.com/Haleeeemahh/status/2116813166009106935) | Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [Soft meadow with grass and wildflowers](https://x.com/GlitterPixely/status/2122469864505798795) | Carbon | — | [@GlitterPixely](https://x.com/GlitterPixely) | — |
 | [Rigged and animated 3D dog behavior](https://x.com/ziwenxu_/status/2130060247033401853) | Gemini 4 | — | [@ziwenxu_](https://x.com/ziwenxu_) | — |

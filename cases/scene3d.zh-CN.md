@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 178 个作品，其中 50 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 179 个作品，其中 50 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -152,6 +152,7 @@
 | [莫奈睡莲名画可交互 3D 世界](https://x.com/tigerjpeg/status/2126614550221062304) | Gemini 4 | Claude | [@tigerjpeg](https://x.com/tigerjpeg) | — |
 | [同提示词生成效果对比](https://x.com/TimJayas/status/2131263131334938732) | Carbon / Krypton | — | [@TimJayas](https://x.com/TimJayas) | — |
 | [威尼斯大运河日落贡多拉场景](https://x.com/teddyaisi/status/2124190810900140286) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124190810900140286) |
+| [耗时 1 小时 40 分迭代生成的 3D 场景](https://x.com/itsprakhar_/status/2136866264677253570) | Gemini 4 | — | [@itsprakhar_](https://x.com/itsprakhar_) | — |
 | [Opus 与 Gemini 效果对比](https://x.com/Haleeeemahh/status/2116813166009106935) | Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [带有草地与野花的柔和草甸](https://x.com/GlitterPixely/status/2122469864505798795) | Carbon | — | [@GlitterPixely](https://x.com/GlitterPixely) | — |
 | [3D 小狗骨骼绑定与动作动画](https://x.com/ziwenxu_/status/2130060247033401853) | Gemini 4 | — | [@ziwenxu_](https://x.com/ziwenxu_) | — |
