@@ -37,8 +37,8 @@
 | [3D voxel sports car assembly animation](https://x.com/atomic_chat_hq/status/2110145714659664275) | Argon | Claude | [@atomic_chat_hq](https://x.com/atomic_chat_hq) | — |
 | [Side-by-side model output comparison](https://x.com/Haleeeemahh/status/2115819373973708975) | Carbon | Claude | [@Haleeeemahh](https://x.com/Haleeeemahh) | — |
 | [LEGO Ghostbusters Ecto-1 car model](https://x.com/noclipepe/status/2129518774395015464) | Gemini 4 | Qwen, MiniMax | [@noclipepe](https://x.com/noclipepe) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2129518774395015464) |
-| [Huge haunted vampire cathedral](https://x.com/jan_volad/status/2123205954649100424) | Gemini 4 | GPT | [@jan_volad](https://x.com/jan_volad) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123205954649100424) |
 | [Side-by-side model output comparison](https://x.com/xKaka1456/status/2121623349386477877) | Krypton | Claude | [@xKaka1456](https://x.com/xKaka1456) | — |
+| [Huge haunted vampire cathedral](https://x.com/jan_volad/status/2123205954649100424) | Gemini 4 | GPT | [@jan_volad](https://x.com/jan_volad) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123205954649100424) |
 | [Alpine Gold visual scene](https://x.com/EnvolDev/status/2122432152340209964) | Argon | Claude, GPT, Qwen | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Bluetooth electric toothbrush circuit design](https://x.com/seveibar/status/2123229845274653112) | Gemini 4 | Claude, GPT | [@seveibar](https://x.com/seveibar) | — |
 | [3D train model at dusk](https://x.com/AiNamanari33743/status/2127356821560250475) | Gemini 4 | Claude | [@AiNamanari33743](https://x.com/AiNamanari33743) | — |
@@ -88,9 +88,9 @@
 | [Lighting comparison: Gemini 4 Argon vs Claude Haiku 5.5](https://x.com/Da7_Tech/status/2110073840424358377) | Argon | Claude | [@Da7_Tech](https://x.com/Da7_Tech) | — |
 | [Voxel Pagoda: Gemini 4 Argon vs Opus 5.5](https://x.com/LuminaBench/status/2106156060163620924) | Argon | Claude | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [Evening train and landscape 3D scene](https://x.com/AiNamanari33743/status/2128232741754097700) | Gemini 4 | — | [@AiNamanari33743](https://x.com/AiNamanari33743) | — |
+| [Multi-model cassette tape 3D effect test](https://x.com/ann_nnng/status/2110345498028810390) | Argon | Claude, GPT, Meta Muse | [@ann_nnng](https://x.com/ann_nnng) | — |
 | [3D pelican converted from a 2D drawing](https://x.com/chetaslua/status/2122705177203642485) | Carbon / Hydrogen | Claude | [@chetaslua](https://x.com/chetaslua) | — |
 | [Up house 3D scene comparison](https://x.com/noclipepe/status/2121890724136227182) | Carbon / Hydrogen / Krypton | — | [@noclipepe](https://x.com/noclipepe) | — |
-| [Multi-model cassette tape 3D effect test](https://x.com/ann_nnng/status/2110345498028810390) | Argon | Claude, GPT, Meta Muse | [@ann_nnng](https://x.com/ann_nnng) | — |
 | [3D helicopter build side-by-side comparison](https://x.com/LuminaBench/status/2113963313591705768) | Carbon | Claude | [@LuminaBench](https://x.com/LuminaBench) | — |
 | [Three.js test across three models](https://x.com/AI_Screening/status/2113184121883435047) | Carbon | Claude, GPT | [@AI_Screening](https://x.com/AI_Screening) | — |
 | [Same-prompt model output comparison](https://x.com/bebuu_ai/status/2133959560297955703) | Gemini 4 | — | [@bebuu_ai](https://x.com/bebuu_ai) | — |

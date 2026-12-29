@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写代码**做出来的作品：3D 场景、物理与材质模拟、机械剖面、游戏、网页和 SVG。共 **469** 个，原帖播放都过 5,000，合计 25,733,612 次播放；其中 **261** 个是和 Claude、GPT 等模型的同题对比，**101** 个附作者公开的提示词（38 条完整提示词）。每天自动更新（最近一次：2026-12-28）。
+X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写代码**做出来的作品：3D 场景、物理与材质模拟、机械剖面、游戏、网页和 SVG。共 **473** 个，原帖播放都过 5,000，合计 26,362,917 次播放；其中 **261** 个是和 Claude、GPT 等模型的同题对比，**101** 个附作者公开的提示词（38 条完整提示词）。每天自动更新（最近一次：2026-12-29）。
 
 在线浏览（视频直接播放、提示词一键复制、按版本和对比对象筛选）：**[jasonzhu.ai/zh/prompts/gemini-4](https://jasonzhu.ai/zh/prompts/gemini-4)**
 
@@ -21,9 +21,9 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
   </tr>
 </table>
 
-[3D 场景](#3d-场景)（179） · [物理与材质](#物理与材质)（28） · [机械原理](#机械原理)（26） · [游戏](#游戏)（47） · [模拟系统](#模拟系统)（14） · [网页与界面](#网页与界面)（74） · [SVG 绘图](#svg-绘图)（22） · [动画短片](#动画短片)（79）
+[3D 场景](#3d-场景)（179） · [物理与材质](#物理与材质)（28） · [机械原理](#机械原理)（26） · [游戏](#游戏)（50） · [模拟系统](#模拟系统)（14） · [网页与界面](#网页与界面)（74） · [SVG 绘图](#svg-绘图)（22） · [动画短片](#动画短片)（80）
 
-- **版本**（一个帖子写了几个版本就各算一次）：Gemini 4 248 · Argon 114 · Carbon 68 · Hydrogen 44 · Krypton 19 · Pro 5
+- **版本**（一个帖子写了几个版本就各算一次）：Gemini 4 252 · Argon 114 · Carbon 68 · Hydrogen 44 · Krypton 19 · Pro 5
 - **同题对比的对象**：Claude 219 · GPT 114 · DeepSeek 20 · Grok 13 · Kimi 7 · Meta Muse 7 · Qwen 6 · MiniMax 6
 
 ## 3D 场景
@@ -73,7 +73,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 游戏
 
-47 个作品 · [完整清单](cases/game.zh-CN.md)
+50 个作品 · [完整清单](cases/game.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -83,8 +83,8 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 | [医院夜班保安打僵尸游戏](https://x.com/luccacerf/status/2131196313026920475) | Gemini 4 | Claude, GPT | [@luccacerf](https://x.com/luccacerf) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2131196313026920475) |
 | [从零训练学习玩贪吃蛇的神经网络](https://x.com/bebuu_ai/status/2131626560931410431) | Gemini 4 | GPT | [@bebuu_ai](https://x.com/bebuu_ai) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2131626560931410431) |
 | [Minecraft房屋与羊驼搭建对比](https://x.com/nik_akki/status/2110807768550764628) | Argon | Claude | [@nik_akki](https://x.com/nik_akki) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2110807768550764628) |
-| [月抛模拟器 2.0 网页游戏](https://x.com/GeminiMeowMeow/status/2131205998043934890) | Gemini 4 | — | [@GeminiMeowMeow](https://x.com/GeminiMeowMeow) | — |
-| [堆叠精灵图伪 3D 像素游戏](https://x.com/_ryu15_/status/2123597998097899653) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
+| [用神经网络实现的自动通关超级马里奥](https://x.com/will_echols/status/2137054072922345874) | Gemini 4 | — | [@will_echols](https://x.com/will_echols) | — |
+| [在超级马里奥中运行的量化 Transformer](https://x.com/will_echols/status/2137311387705622532) | Gemini 4 | — | [@will_echols](https://x.com/will_echols) | — |
 
 ## 模拟系统
 
@@ -133,7 +133,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 动画短片
 
-79 个作品 · [完整清单](cases/motion.zh-CN.md)
+80 个作品 · [完整清单](cases/motion.zh-CN.md)
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -148,7 +148,7 @@ X 上的创作者让 **Gemini 4**（Argon、Carbon、Hydrogen 等版本）**写�
 
 ## 收录标准
 
-- 创作者本人的原帖，视频或图片是原帖自带的，原帖播放不低于 5,000（快照 2026-12-28）。
+- 创作者本人的原帖，视频或图片是原帖自带的，原帖播放不低于 5,000（快照 2026-12-29）。
 - 作者自己写的正文说用了 Gemini 4，只在引用别人帖子里提到的不算。只收 Gemini 4 写代码做出来的东西；Nano Banana、Imagen、Veo 直接出的图和视频不收。同题对比照收。
 - 版本按作者的写法标注。**模型归属以作者自述为准，没有逐条复现。**
 - 提示词只收作者本人公开的：原帖正文、作者自己的回复、回复里的截图、作者给的链接，原文照录。没公开提示词的作品照常收录，提示词一栏留空。

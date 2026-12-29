@@ -1,9 +1,11 @@
 # 游戏
 
-共 47 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 50 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
+| [用神经网络实现的自动通关超级马里奥](https://x.com/will_echols/status/2137054072922345874) | Gemini 4 | — | [@will_echols](https://x.com/will_echols) | — |
+| [在超级马里奥中运行的量化 Transformer](https://x.com/will_echols/status/2137311387705622532) | Gemini 4 | — | [@will_echols](https://x.com/will_echols) | — |
 | [月抛模拟器 2.0 网页游戏](https://x.com/GeminiMeowMeow/status/2131205998043934890) | Gemini 4 | — | [@GeminiMeowMeow](https://x.com/GeminiMeowMeow) | — |
 | [恐龙三轮车暴雨狂飙 3D 游戏演示](https://x.com/ZondarkAI/status/2130165779635286437) | Krypton | — | [@ZondarkAI](https://x.com/ZondarkAI) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2130165779635286437) |
 | [堆叠精灵图伪 3D 像素游戏](https://x.com/_ryu15_/status/2123597998097899653) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
@@ -19,8 +21,8 @@
 | [战术第一人称射击网页游戏](https://x.com/vamsibatchuk/status/2122509308797579477) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [Chrome 恐龙游戏模型对比](https://x.com/noclipepe/status/2119927838321328577) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
 | [可游玩的网页塔防游戏](https://x.com/kevin_t_ngo/status/2125706215699460335) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2125706215699460335) |
-| [折纸风平台跳跃游戏](https://x.com/huang18825/status/2125076324536762753) | Gemini 4 | — | [@huang18825](https://x.com/huang18825) | — |
 | [水下3D世界构建模型对比](https://x.com/higgsfield_ai/status/2110505799042929035) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
+| [折纸风平台跳跃游戏](https://x.com/huang18825/status/2125076324536762753) | Gemini 4 | — | [@huang18825](https://x.com/huang18825) | — |
 | [动作角色扮演游戏原型](https://x.com/MobWeth/status/2130658474787037457) | Hydrogen | — | [@MobWeth](https://x.com/MobWeth) | — |
 | [Three.js 战斗游戏原型](https://x.com/majidmanzarpour/status/2130851204565483679) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [塔防游戏](https://x.com/DeryaTR_/status/2123276863481254210) | Gemini 4 | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
@@ -48,6 +50,7 @@
 | [Three.js 动作游戏特效演示片段](https://x.com/majidmanzarpour/status/2127380436171035107) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [Unity 机甲动作连招原型](https://x.com/ShadeLurk/status/2124017427914911930) | Carbon | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
 | [受 GTA 启发的浏览器开放世界游戏](https://x.com/btn0s/status/2127595681909186616) | Gemini 4 | — | [@btn0s](https://x.com/btn0s) | — |
+| [支持多点部位破坏的太空空战游戏](https://x.com/Ali_F_Dev/status/2137269852905820443) | Gemini 4 | — | [@Ali_F_Dev](https://x.com/Ali_F_Dev) | — |
 | [二维沙盒村庄游戏](https://x.com/marcthecreatorr/status/2122266495216459841) | Hydrogen | Qwen | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [交互式 3D 机器人工程学习游戏](https://x.com/0xCarnagee/status/2129662227028525319) | Gemini 4 | — | [@0xCarnagee](https://x.com/0xCarnagee) | — |
 | [单文件 Three.js 游戏演示](https://x.com/ivanainai/status/2135788903709733143) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |

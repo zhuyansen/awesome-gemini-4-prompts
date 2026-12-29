@@ -1,6 +1,6 @@
 # Animation
 
-79 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+80 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -70,10 +70,11 @@
 | [64KB single-file code demo with generated music](https://x.com/Avenoxai/status/2123782371505999968) | Gemini 4 | Claude | [@Avenoxai](https://x.com/Avenoxai) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2123782371505999968) |
 | [Animated zebra riders in a savanna](https://x.com/astropol0/status/2134007730323276242) | Hydrogen | GPT | [@astropol0](https://x.com/astropol0) | — |
 | [Pelican riding a bicycle movie trailer in Three.js](https://x.com/chetaslua/status/2134312500758028680) | Gemini 4 | Claude, GPT | [@chetaslua](https://x.com/chetaslua) | — |
-| [Wordless 3D digital paper visual story](https://x.com/techartist_/status/2130185383938003066) | Gemini 4 | — | [@techartist_](https://x.com/techartist_) | — |
 | [Motion graphics model comparison](https://x.com/deweytn/status/2118809236046246316) | Hydrogen | Claude | [@deweytn](https://x.com/deweytn) | — |
+| [Wordless 3D digital paper visual story](https://x.com/techartist_/status/2130185383938003066) | Gemini 4 | — | [@techartist_](https://x.com/techartist_) | — |
 | [Rhino image comparison: Gemini vs Opus](https://x.com/kinderlayer/status/2112514831362175151) | Argon | Claude | [@kinderlayer](https://x.com/kinderlayer) | — |
 | [60-second conceptual promo film](https://x.com/likka_ailive/status/2123978932336881882) | Gemini 4 | DeepSeek | [@likka_ailive](https://x.com/likka_ailive) | — |
+| [Apple 2026 recap style motion graphics film](https://x.com/HarshithLucky3/status/2137054520119308705) | Gemini 4 | — | [@HarshithLucky3](https://x.com/HarshithLucky3) | — |
 | [Automated layered image decomposition and animation](https://x.com/noukin_AIgori/status/2131175191774691419) | Gemini 4 | — | [@noukin_AIgori](https://x.com/noukin_AIgori) | — |
 | [Text-only code animation of AI benchmarks](https://x.com/chetaslua/status/2130325821785272785) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Code-driven 20-second product launch film](https://x.com/shmidtqq/status/2126744146434269381) | Gemini 4 | — | [@shmidtqq](https://x.com/shmidtqq) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2126744146434269381) |

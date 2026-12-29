@@ -1,9 +1,11 @@
 # Games
 
-47 works, 6 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+50 works, 6 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
+| [Self-playing Super Mario Bros via neural network](https://x.com/will_echols/status/2137054072922345874) | Gemini 4 | — | [@will_echols](https://x.com/will_echols) | — |
+| [Quantized Transformer running inside Super Mario Bros](https://x.com/will_echols/status/2137311387705622532) | Gemini 4 | — | [@will_echols](https://x.com/will_echols) | — |
 | [Midnight Gamble 2.0 browser simulation game](https://x.com/GeminiMeowMeow/status/2131205998043934890) | Gemini 4 | — | [@GeminiMeowMeow](https://x.com/GeminiMeowMeow) | — |
 | [Dinosaur Tricycle Rain-Race 3D Game Demo](https://x.com/ZondarkAI/status/2130165779635286437) | Krypton | — | [@ZondarkAI](https://x.com/ZondarkAI) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2130165779635286437) |
 | [Stacked-sprite pseudo-3D pixel game](https://x.com/_ryu15_/status/2123597998097899653) | Gemini 4 | — | [@_ryu15_](https://x.com/_ryu15_) | — |
@@ -19,8 +21,8 @@
 | [Tactical FPS browser game](https://x.com/vamsibatchuk/status/2122509308797579477) | Carbon | — | [@vamsibatchuk](https://x.com/vamsibatchuk) | — |
 | [Chrome Dino model comparison](https://x.com/noclipepe/status/2119927838321328577) | Carbon | Claude, GPT | [@noclipepe](https://x.com/noclipepe) | — |
 | [Playable browser tower defense game](https://x.com/kevin_t_ngo/status/2125706215699460335) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2125706215699460335) |
-| [Origami-style platformer game](https://x.com/huang18825/status/2125076324536762753) | Gemini 4 | — | [@huang18825](https://x.com/huang18825) | — |
 | [Underwater 3D world comparison test](https://x.com/higgsfield_ai/status/2110505799042929035) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
+| [Origami-style platformer game](https://x.com/huang18825/status/2125076324536762753) | Gemini 4 | — | [@huang18825](https://x.com/huang18825) | — |
 | [Action RPG gameplay prototype](https://x.com/MobWeth/status/2130658474787037457) | Hydrogen | — | [@MobWeth](https://x.com/MobWeth) | — |
 | [Three.js combat game prototype](https://x.com/majidmanzarpour/status/2130851204565483679) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [Tower defense game](https://x.com/DeryaTR_/status/2123276863481254210) | Gemini 4 | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
@@ -48,6 +50,7 @@
 | [Three.js action game vertical slice with VFX](https://x.com/majidmanzarpour/status/2127380436171035107) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
 | [Mecha action combat prototype in Unity](https://x.com/ShadeLurk/status/2124017427914911930) | Carbon | — | [@ShadeLurk](https://x.com/ShadeLurk) | — |
 | [Browser open-world game inspired by GTA](https://x.com/btn0s/status/2127595681909186616) | Gemini 4 | — | [@btn0s](https://x.com/btn0s) | — |
+| [Space dogfight game with multi-point ship destruction](https://x.com/Ali_F_Dev/status/2137269852905820443) | Gemini 4 | — | [@Ali_F_Dev](https://x.com/Ali_F_Dev) | — |
 | [2D sandbox village game](https://x.com/marcthecreatorr/status/2122266495216459841) | Hydrogen | Qwen | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [Interactive 3D robotics engineering game](https://x.com/0xCarnagee/status/2129662227028525319) | Gemini 4 | — | [@0xCarnagee](https://x.com/0xCarnagee) | — |
 | [Single-file Three.js game demo](https://x.com/ivanainai/status/2135788903709733143) | Gemini 4 | Claude | [@ivanainai](https://x.com/ivanainai) | — |
