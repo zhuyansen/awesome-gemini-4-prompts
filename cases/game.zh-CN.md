@@ -1,6 +1,6 @@
 # 游戏
 
-共 50 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 51 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@
 | [折纸风平台跳跃游戏](https://x.com/huang18825/status/2125076324536762753) | Gemini 4 | — | [@huang18825](https://x.com/huang18825) | — |
 | [动作角色扮演游戏原型](https://x.com/MobWeth/status/2130658474787037457) | Hydrogen | — | [@MobWeth](https://x.com/MobWeth) | — |
 | [Three.js 战斗游戏原型](https://x.com/majidmanzarpour/status/2130851204565483679) | Gemini 4 | — | [@majidmanzarpour](https://x.com/majidmanzarpour) | — |
+| [亚的斯亚贝巴 3D 驾驶游戏](https://x.com/eandualem/status/2137510623651172603) | Gemini 4 | Claude, GPT | [@eandualem](https://x.com/eandualem) | — |
 | [塔防游戏](https://x.com/DeryaTR_/status/2123276863481254210) | Gemini 4 | — | [@DeryaTR_](https://x.com/DeryaTR_) | — |
 | [龙珠红绸军同人游戏演示片段](https://x.com/aniketjart/status/2126186809902440836) | Gemini 4 | — | [@aniketjart](https://x.com/aniketjart) | — |
 | [动漫格斗游戏开发对比测试](https://x.com/higgsfield_ai/status/2110449758439723292) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |

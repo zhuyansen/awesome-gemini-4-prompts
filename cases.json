@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-29T01:20:01.505Z",
- "updated_at": "2026-12-29T04:02:34.281Z",
+ "stats_checked_at": "2026-12-30T01:19:49.333Z",
+ "updated_at": "2026-12-30T04:02:29.391Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -9567,6 +9567,49 @@
    "resources": []
   },
   {
+   "id": "2137510623651172603",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "claude",
+    "gpt"
+   ],
+   "title": {
+    "zh": "亚的斯亚贝巴 3D 驾驶游戏",
+    "en": "3D driving game set in Addis Ababa"
+   },
+   "creator": {
+    "handle": "eandualem",
+    "name": "Elias | Agent Interface"
+   },
+   "original_post_url": "https://x.com/eandualem/status/2137510623651172603",
+   "posted_at": "2026-12-28T11:27:00.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 37,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137498645905768448/img/B-jv29FZt24AIJ-N.jpg"
+    }
+   ],
+   "views": 29081,
+   "likes": 368,
+   "bookmarks": 181,
+   "views_checked_at": "2026-12-30T01:19:49.333Z",
+   "tools_reported": [
+    "Agent Interface",
+    "Claude Opus 5.6",
+    "GPT-6.3 Astra"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2126259162061631516",
    "category": "motion",
    "versions": [
@@ -16182,6 +16225,42 @@
    "resources": []
   },
   {
+   "id": "2137635904038592862",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 3D 核糖体与分子实验室",
+    "en": "Interactive 3D ribosome and molecular lab"
+   },
+   "creator": {
+    "handle": "0xWast3",
+    "name": "wast3"
+   },
+   "original_post_url": "https://x.com/0xWast3/status/2137635904038592862",
+   "posted_at": "2026-12-28T19:44:49.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 2692,
+     "duration_seconds": 22,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137635154982051840/img/1Pb93LdzCz4DdepT.jpg"
+    }
+   ],
+   "views": 13434,
+   "likes": 185,
+   "bookmarks": 170,
+   "views_checked_at": "2026-12-30T01:19:49.333Z",
+   "tools_reported": [],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2127839456808071490",
    "category": "game",
    "versions": [
@@ -18384,6 +18463,47 @@
    "resources": []
   },
   {
+   "id": "2137673745024045311",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "gpt"
+   ],
+   "title": {
+    "zh": "Blender 重建猩红腐败前的盖利德",
+    "en": "Caelid before Scarlet Rot in Blender"
+   },
+   "creator": {
+    "handle": "evi77ain",
+    "name": "Eidzoku"
+   },
+   "original_post_url": "https://x.com/evi77ain/status/2137673745024045311",
+   "posted_at": "2026-12-28T22:15:11.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1280,
+     "height": 536,
+     "duration_seconds": 45,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137673503847452672/img/P9tMCoYWPEXz_rpg.jpg"
+    }
+   ],
+   "views": 8872,
+   "likes": 119,
+   "bookmarks": 47,
+   "views_checked_at": "2026-12-30T01:19:49.333Z",
+   "tools_reported": [
+    "Blender Cycles",
+    "GPT-6.3 Astra"
+   ],
+   "reference_assets": true,
+   "prompt": null,
+   "resources": []
+  },
+  {
    "id": "2137269852905820443",
    "category": "game",
    "versions": [
@@ -18900,6 +19020,45 @@
    "resources": [
     "https://cloud.typingmind.com/share/42cd4cc3-9e8c-40d0-9718-ae0ade5c1ae5"
    ]
+  },
+  {
+   "id": "2137409828213666112",
+   "category": "motion",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "纯 Python 代码制作的广告动画",
+    "en": "Commercial animation coded in pure Python"
+   },
+   "creator": {
+    "handle": "PhilipLloyd07",
+    "name": "Philip"
+   },
+   "original_post_url": "https://x.com/PhilipLloyd07/status/2137409828213666112",
+   "posted_at": "2026-12-28T04:46:28.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 28,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137409500084846592/img/AsP0CNNTJ5-iVRQa.jpg"
+    }
+   ],
+   "views": 7716,
+   "likes": 108,
+   "bookmarks": 41,
+   "views_checked_at": "2026-12-30T01:19:49.333Z",
+   "tools_reported": [
+    "Antigravity",
+    "Python"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
   },
   {
    "id": "2132977644698251526",

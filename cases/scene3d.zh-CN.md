@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 179 个作品，其中 50 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 181 个作品，其中 50 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -150,6 +150,7 @@
 | [视频录制 3D 工作室](https://x.com/ai_for_success/status/2127795005586845900) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [冰之大教堂场景](https://x.com/EnvolDev/status/2122105333887934810) | Carbon / Hydrogen | GPT, Meta Muse | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [莫奈睡莲名画可交互 3D 世界](https://x.com/tigerjpeg/status/2126614550221062304) | Gemini 4 | Claude | [@tigerjpeg](https://x.com/tigerjpeg) | — |
+| [交互式 3D 核糖体与分子实验室](https://x.com/0xWast3/status/2137635904038592862) | Gemini 4 | — | [@0xWast3](https://x.com/0xWast3) | — |
 | [同提示词生成效果对比](https://x.com/TimJayas/status/2131263131334938732) | Carbon / Krypton | — | [@TimJayas](https://x.com/TimJayas) | — |
 | [威尼斯大运河日落贡多拉场景](https://x.com/teddyaisi/status/2124190810900140286) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124190810900140286) |
 | [耗时 1 小时 40 分迭代生成的 3D 场景](https://x.com/itsprakhar_/status/2136866264677253570) | Gemini 4 | — | [@itsprakhar_](https://x.com/itsprakhar_) | — |
@@ -171,6 +172,7 @@
 | [低多边形日式车站立体场景对比](https://x.com/vib3coded/status/2111965632338292943) | Argon | Claude | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2111965632338292943) |
 | [同一提示词四模型并排对比](https://x.com/hsprafrique/status/2112184729307091130) | Argon | Claude, GPT | [@hsprafrique](https://x.com/hsprafrique) | — |
 | [马林昆当纸艺立体微缩场景](https://x.com/paisalrvldo/status/2129544906272334246) | Gemini 4 | — | [@paisalrvldo](https://x.com/paisalrvldo) | — |
+| [Blender 重建猩红腐败前的盖利德](https://x.com/evi77ain/status/2137673745024045311) | Gemini 4 | GPT | [@evi77ain](https://x.com/evi77ain) | — |
 | [Gemini与Opus的3D渲染对比](https://x.com/xikhar/status/2110525248257089589) | Argon | Claude | [@xikhar](https://x.com/xikhar) | — |
 | [海洋泻湖浏览器场景多模型对比](https://x.com/vib3coded/status/2111888587360792982) | Argon | Claude, GPT | [@vib3coded](https://x.com/vib3coded) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2111888587360792982) |
 | [维多利亚式水晶玻璃植物温室漫步](https://x.com/teddyaisi/status/2124721602856354005) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [一句话指令](https://jasonzhu.ai/zh/prompts/gemini-4/2124721602856354005) |

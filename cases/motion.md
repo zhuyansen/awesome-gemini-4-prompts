@@ -1,6 +1,6 @@
 # Animation
 
-80 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+81 works, 10 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -82,5 +82,6 @@
 | [AI model jet dogfight comparison](https://x.com/RafaCrackYT/status/2112929520239996946) | Argon | Claude, DeepSeek, MiniMax | [@RafaCrackYT](https://x.com/RafaCrackYT) | — |
 | [Code-generated animated ASCII art](https://x.com/chetaslua/status/2124157978425294867) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Bicycle glissando in a custom MIDI editor](https://x.com/alexanderchen/status/2122337187970879968) | Carbon | — | [@alexanderchen](https://x.com/alexanderchen) | — |
+| [Commercial animation coded in pure Python](https://x.com/PhilipLloyd07/status/2137409828213666112) | Gemini 4 | — | [@PhilipLloyd07](https://x.com/PhilipLloyd07) | — |
 | [Week-in-review meme animation on Nvidia CEO news](https://x.com/chetaslua/status/2124922352698073593) | Gemini 4 | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Code-generated VFX showcase](https://x.com/nuvolore/status/2132352987737817166) | Gemini 4 | GPT | [@nuvolore](https://x.com/nuvolore) | — |

@@ -1,6 +1,6 @@
 # 3D scenes
 
-179 works, 50 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+181 works, 50 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -150,6 +150,7 @@
 | [3D video recording studio](https://x.com/ai_for_success/status/2127795005586845900) | Gemini 4 | — | [@ai_for_success](https://x.com/ai_for_success) | — |
 | [Ice cathedral scene](https://x.com/EnvolDev/status/2122105333887934810) | Carbon / Hydrogen | GPT, Meta Muse | [@EnvolDev](https://x.com/EnvolDev) | — |
 | [Playable 3D world from Monet water lilies painting](https://x.com/tigerjpeg/status/2126614550221062304) | Gemini 4 | Claude | [@tigerjpeg](https://x.com/tigerjpeg) | — |
+| [Interactive 3D ribosome and molecular lab](https://x.com/0xWast3/status/2137635904038592862) | Gemini 4 | — | [@0xWast3](https://x.com/0xWast3) | — |
 | [Same-prompt output comparison](https://x.com/TimJayas/status/2131263131334938732) | Carbon / Krypton | — | [@TimJayas](https://x.com/TimJayas) | — |
 | [Sunset gondola ride on Grand Canal](https://x.com/teddyaisi/status/2124190810900140286) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124190810900140286) |
 | [3D scene from 1h 40m iteration](https://x.com/itsprakhar_/status/2136866264677253570) | Gemini 4 | — | [@itsprakhar_](https://x.com/itsprakhar_) | — |
@@ -171,6 +172,7 @@
 | [Low-poly Japanese railway station diorama](https://x.com/vib3coded/status/2111965632338292943) | Argon | Claude | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2111965632338292943) |
 | [Same prompt, four models side by side](https://x.com/hsprafrique/status/2112184729307091130) | Argon | Claude, GPT | [@hsprafrique](https://x.com/hsprafrique) | — |
 | [Malin Kundang paper diorama](https://x.com/paisalrvldo/status/2129544906272334246) | Gemini 4 | — | [@paisalrvldo](https://x.com/paisalrvldo) | — |
+| [Caelid before Scarlet Rot in Blender](https://x.com/evi77ain/status/2137673745024045311) | Gemini 4 | GPT | [@evi77ain](https://x.com/evi77ain) | — |
 | [3D render comparison Gemini vs Opus](https://x.com/xikhar/status/2110525248257089589) | Argon | Claude | [@xikhar](https://x.com/xikhar) | — |
 | [Marine lagoon browser scene, model comparison](https://x.com/vib3coded/status/2111888587360792982) | Argon | Claude, GPT | [@vib3coded](https://x.com/vib3coded) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2111888587360792982) |
 | [Victorian glass botanical conservatory walk](https://x.com/teddyaisi/status/2124721602856354005) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Brief](https://jasonzhu.ai/en/prompts/gemini-4/2124721602856354005) |
