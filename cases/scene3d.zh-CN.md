@@ -1,6 +1,6 @@
 # 3D 场景
 
-共 181 个作品，其中 50 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 182 个作品，其中 50 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -117,6 +117,7 @@
 | [雨后清晨京都千本鸟居与竹林漫步](https://x.com/teddyaisi/status/2123627618146959641) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [完整提示词](https://jasonzhu.ai/zh/prompts/gemini-4/2123627618146959641) |
 | [3D 场景生成效果对比](https://x.com/marcthecreatorr/status/2133963721550557608) | Hydrogen | GPT | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [贝克街 221B 号纸艺风格 3D 场景](https://x.com/xikhar/status/2128263478398095670) | Gemini 4 | — | [@xikhar](https://x.com/xikhar) | — |
+| [交互式 3D 核糖体拼装器](https://x.com/0xWast3/status/2138008315003359406) | Gemini 4 | — | [@0xWast3](https://x.com/0xWast3) | — |
 | [基于原画与三视图的 3D 角色模型精修](https://x.com/huang18825/status/2133027607193264194) | Gemini 4 | GPT | [@huang18825](https://x.com/huang18825) | — |
 | [战斗机3D建模对比](https://x.com/higgsfield_ai/status/2110416198085345694) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [3D 胶片相机收藏建模](https://x.com/trondw/status/2126375249201783194) | Gemini 4 | — | [@trondw](https://x.com/trondw) | — |

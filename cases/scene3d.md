@@ -1,6 +1,6 @@
 # 3D scenes
 
-181 works, 50 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+182 works, 50 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -117,6 +117,7 @@
 | [Dawn walk through Kyoto Torii path and bamboo grove](https://x.com/teddyaisi/status/2123627618146959641) | Gemini 4 | GPT | [@teddyaisi](https://x.com/teddyaisi) | [Full prompt](https://jasonzhu.ai/en/prompts/gemini-4/2123627618146959641) |
 | [3D scene generation comparison](https://x.com/marcthecreatorr/status/2133963721550557608) | Hydrogen | GPT | [@marcthecreatorr](https://x.com/marcthecreatorr) | — |
 | [221B Baker Street papercraft 3D scene](https://x.com/xikhar/status/2128263478398095670) | Gemini 4 | — | [@xikhar](https://x.com/xikhar) | — |
+| [Interactive 3D ribosome builder](https://x.com/0xWast3/status/2138008315003359406) | Gemini 4 | — | [@0xWast3](https://x.com/0xWast3) | — |
 | [3D character model refinement from concept art](https://x.com/huang18825/status/2133027607193264194) | Gemini 4 | GPT | [@huang18825](https://x.com/huang18825) | — |
 | [3D fighter jet model comparison](https://x.com/higgsfield_ai/status/2110416198085345694) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [3D film camera collection](https://x.com/trondw/status/2126375249201783194) | Gemini 4 | — | [@trondw](https://x.com/trondw) | — |

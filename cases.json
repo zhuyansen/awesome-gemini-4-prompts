@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-30T01:19:49.333Z",
- "updated_at": "2026-12-31T01:54:37.002Z",
+ "stats_checked_at": "2026-12-31T01:19:37.322Z",
+ "updated_at": "2027-01-01T04:03:16.394Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -12359,6 +12359,44 @@
    "tools_reported": [
     "Antigravity",
     "Magnific MCP"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2138008315003359406",
+   "category": "scene3d",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [],
+   "title": {
+    "zh": "交互式 3D 核糖体拼装器",
+    "en": "Interactive 3D ribosome builder"
+   },
+   "creator": {
+    "handle": "0xWast3",
+    "name": "wast3"
+   },
+   "original_post_url": "https://x.com/0xWast3/status/2138008315003359406",
+   "posted_at": "2026-12-29T20:24:39.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 2160,
+     "height": 2700,
+     "duration_seconds": 23,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138007366960373760/img/kFj1UO2TKQZonL3H.jpg"
+    }
+   ],
+   "views": 20869,
+   "likes": 325,
+   "bookmarks": 209,
+   "views_checked_at": "2026-12-31T01:19:37.322Z",
+   "tools_reported": [
+    "Spline Arena"
    ],
    "reference_assets": false,
    "prompt": null,
