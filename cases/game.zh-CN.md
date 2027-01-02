@@ -1,6 +1,6 @@
 # 游戏
 
-共 51 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
+共 52 个作品，其中 6 个附提示词，按原帖播放量排。标题链接到 X 原帖，提示词链接到带原文和出处的页面。
 
 | 作品 | 版本 | 同题对比 | 创作者 | 提示词 |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@
 | [龙珠红绸军同人游戏演示片段](https://x.com/aniketjart/status/2126186809902440836) | Gemini 4 | — | [@aniketjart](https://x.com/aniketjart) | — |
 | [动漫格斗游戏开发对比测试](https://x.com/higgsfield_ai/status/2110449758439723292) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [可玩小游戏原型](https://x.com/PlayAstrocade/status/2127837074363674715) | Gemini 4 | Claude, GPT | [@PlayAstrocade](https://x.com/PlayAstrocade) | — |
+| [宝可梦黑 Unity 版战斗系统更新](https://x.com/JasonTurco/status/2138777562868228319) | Gemini 4 | GPT | [@JasonTurco](https://x.com/JasonTurco) | — |
 | [体素堆叠帆船游戏](https://x.com/chetaslua/status/2122264764319666388) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [支持手柄操作的游戏](https://x.com/marktechson/status/2129316531108467042) | Gemini 4 | — | [@marktechson](https://x.com/marktechson) | — |
 | [单个 HTML 文件的着色器渲染网页游戏](https://x.com/kevin_t_ngo/status/2125001629850345678) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |

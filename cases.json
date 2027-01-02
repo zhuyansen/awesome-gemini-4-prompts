@@ -4,8 +4,8 @@
  "released": "2026-10-14T00:00:00Z",
  "inclusion_rule": "Original post by the creator, media attached, >= 5000 views on that post, and the creator's own text says Gemini 4 (Argon, Carbon, Hydrogen, Krypton, Pro...) built it in code; same-prompt comparisons against other models included. Seeded on 2026-11-16 from the Claude 5.5 library. Later posts that embed another account's upload are excluded.",
  "views_threshold": 5000,
- "stats_checked_at": "2026-12-31T01:19:37.322Z",
- "updated_at": "2027-01-01T04:03:16.394Z",
+ "stats_checked_at": "2027-01-02T01:18:10.321Z",
+ "updated_at": "2027-01-02T01:42:32.794Z",
  "model_attribution": "As stated by each creator; not independently reproduced.",
  "cases": [
   {
@@ -11294,6 +11294,47 @@
    "views_checked_at": "2026-12-01T17:28:30.765Z",
    "tools_reported": [
     "Claude Opus 5.5"
+   ],
+   "reference_assets": false,
+   "prompt": null,
+   "resources": []
+  },
+  {
+   "id": "2138777562868228319",
+   "category": "game",
+   "versions": [
+    "gemini-4"
+   ],
+   "compared_with": [
+    "gpt"
+   ],
+   "title": {
+    "zh": "宝可梦黑 Unity 版战斗系统更新",
+    "en": "Pokemon Black Unity battle system update"
+   },
+   "creator": {
+    "handle": "JasonTurco",
+    "name": "Jason Turco"
+   },
+   "original_post_url": "https://x.com/JasonTurco/status/2138777562868228319",
+   "posted_at": "2026-12-31T23:21:22.000Z",
+   "language": "en",
+   "media": [
+    {
+     "type": "video",
+     "width": 1920,
+     "height": 1080,
+     "duration_seconds": 69,
+     "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138777406542434304/img/R5TDv2CQbdB-BFot.jpg"
+    }
+   ],
+   "views": 23672,
+   "likes": 560,
+   "bookmarks": 168,
+   "views_checked_at": "2027-01-02T01:18:10.321Z",
+   "tools_reported": [
+    "Unity",
+    "Astra 6.3"
    ],
    "reference_assets": false,
    "prompt": null,

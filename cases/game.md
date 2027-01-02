@@ -1,6 +1,6 @@
 # Games
 
-51 works, 6 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
+52 works, 6 with a prompt, by views on the original post. Titles link to the original post on X; prompt links open the page with the original text and its source.
 
 | Work | Version | Compared with | Creator | Prompt |
 |---|---|---|---|---|
@@ -30,6 +30,7 @@
 | [Dragon Ball Red Ribbon fan game clip](https://x.com/aniketjart/status/2126186809902440836) | Gemini 4 | — | [@aniketjart](https://x.com/aniketjart) | — |
 | [Anime combat game dev comparison](https://x.com/higgsfield_ai/status/2110449758439723292) | Argon | Claude | [@higgsfield_ai](https://x.com/higgsfield_ai) | — |
 | [Interactive game prototype](https://x.com/PlayAstrocade/status/2127837074363674715) | Gemini 4 | Claude, GPT | [@PlayAstrocade](https://x.com/PlayAstrocade) | — |
+| [Pokemon Black Unity battle system update](https://x.com/JasonTurco/status/2138777562868228319) | Gemini 4 | GPT | [@JasonTurco](https://x.com/JasonTurco) | — |
 | [Voxel-stacked sailing game](https://x.com/chetaslua/status/2122264764319666388) | Carbon | — | [@chetaslua](https://x.com/chetaslua) | — |
 | [Game built with controller support](https://x.com/marktechson/status/2129316531108467042) | Gemini 4 | — | [@marktechson](https://x.com/marktechson) | — |
 | [Shader-rendered browser game in one HTML file](https://x.com/kevin_t_ngo/status/2125001629850345678) | Gemini 4 | — | [@kevin_t_ngo](https://x.com/kevin_t_ngo) | — |
